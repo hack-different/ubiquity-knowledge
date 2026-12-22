@@ -1,6 +1,7 @@
 """Build a portable, offline index from the fetch.py cache."""
 import csv
 import json
+import re
 import sys
 from collections import defaultdict
 from datetime import date
@@ -102,7 +103,14 @@ def build(cache, snapshot, out=ROOT):
             old.unlink()
     (out / "README.md").write_text("\n".join(lines))
     for slug, content in histories.items():
-        (history / (slug + ".md")).write_text(content)
+        path = history / (slug + ".md")
+        if path.exists():
+            # Keep the previous date if only the snapshot timestamp changed.
+            previous = re.sub(r"(?m)(^\[All devices\].* · )\d{4}-\d{2}-\d{2}$",
+                              rf"\g<1>{snapshot}", path.read_text(), count=1)
+            if previous == content:
+                continue
+        path.write_text(content)
     write_csv(out / "devices.csv", "slug model name family category source listings latest published", devices)
     write_csv(out / "mappings.csv", "slug release_id", mappings)
     write_csv(out / "firmware.csv", "release_id version published title filename notes url feed_ids",

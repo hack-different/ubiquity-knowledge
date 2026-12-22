@@ -25,7 +25,7 @@ Hack Different’s collection of Ubiquiti and UniFi research. Each directory kee
 
 ### Refresh
 
-[Refresh device and firmware index](https://github.com/hack-different/ubiquity-knowledge/actions/workflows/refresh-index.yml) runs daily at 06:23 UTC. You can also select **Run workflow** on `main`. It validates the rebuilt index and commits only `index/` to `main` when the CSV data changes. The snapshot date records the last published refresh.
+[Refresh device and firmware index](https://github.com/hack-different/ubiquity-knowledge/actions/workflows/refresh-index.yml) runs daily at 06:23 UTC. You can also select **Run workflow** on `main`. It validates the rebuilt index and commits only `index/` to `main` when the CSV data changes. The catalog date records the last published refresh. Each model history shows when its contents last changed.
 
 Use Python 3.9+ and curl from the repository root. Keep hand-written notes outside the generated `index/` tree. Use a fresh cache for each snapshot and reuse it to resume an interrupted fetch.
 
