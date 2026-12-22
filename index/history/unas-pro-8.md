@@ -1,0 +1,20 @@
+# UNAS-Pro-8 · UNAS-Pro-8
+
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/unas-pro-8) · 2026-12-22
+
+| Published | Version | Release | Notes | File |
+| --- | --- | --- | --- | --- |
+| 2026-12-02 | 6.0.20 | 5037 | [Notes](<https://community.ui.com/releases/r/unaspro8/6.0.20>) | [f562-UNASPRO8-6.0.20-41042a29-476c-5f0a-94c5-64704a3791c6.bin](<https://fw-download.ubnt.com/data/unifi-drive/f562-UNASPRO8-6.0.20-41042a29-476c-5f0a-94c5-64704a3791c6.bin>) |
+| 2026-11-26 | 6.0.19 | 4995 | [Notes](<https://community.ui.com/releases/r/unaspro8/6.0.19>) | [571c-UNASPRO-6.0.18-28928510-2ecb-4344-b85b-10eb6212b875.bin](<https://fw-download.ubnt.com/data/unifi-drive/571c-UNASPRO-6.0.18-28928510-2ecb-4344-b85b-10eb6212b875.bin>) |
+| 2026-11-13 | 6.0.18 | 4979 | [Notes](<https://community.ui.com/releases/r/unaspro8/6.0.18>) | [571c-UNASPRO-6.0.18-28928510-2ecb-4344-b85b-10eb6212b875.bin](<https://fw-download.ubnt.com/data/unifi-drive/571c-UNASPRO-6.0.18-28928510-2ecb-4344-b85b-10eb6212b875.bin>) |
+| 2026-10-12 | 6.0.11 | 4874 | [Notes](<https://community.ui.com/releases/r/unaspro8/6.0.11>) | [ec54-UNASPRO8-6.0.11-66b9a39a-92f2-4e83-b7a0-3af65a77c08a.bin](<https://fw-download.ubnt.com/data/unifi-drive/ec54-UNASPRO8-6.0.11-66b9a39a-92f2-4e83-b7a0-3af65a77c08a.bin>) |
+| 2026-09-10 | 5.1.33 | 4812 | [Notes](<https://community.ui.com/releases/r/unaspro8/5.1.33>) | [f0b4-UNASPRO8-5.1.33-26828aad-6594-4ff3-99c0-3ad77f4e4c35.bin](<https://fw-download.ubnt.com/data/unifi-drive/f0b4-UNASPRO8-5.1.33-26828aad-6594-4ff3-99c0-3ad77f4e4c35.bin>) |
+| 2026-08-25 | 5.1.32 | 4763 | [Notes](<https://community.ui.com/releases/r/unaspro8/5.1.32>) | [d98b-UNASPRO8-5.1.32-e6530a82-06b4-4ae9-a038-1d3632e5d429.bin](<https://fw-download.ubnt.com/data/unifi-drive/d98b-UNASPRO8-5.1.32-e6530a82-06b4-4ae9-a038-1d3632e5d429.bin>) |
+| 2026-07-27 | 5.1.25 | 4690 | [Notes](<https://community.ui.com/releases/r/unaspro8/5.1.25>) | [e846-UNASPRO8-5.1.25-476754e9-4d22-4884-9287-b0eb8f77bdb5.bin](<https://fw-download.ubnt.com/data/unifi-drive/e846-UNASPRO8-5.1.25-476754e9-4d22-4884-9287-b0eb8f77bdb5.bin>) |
+| 2026-06-18 | 5.1.19 | 4635 | [Notes](<https://community.ui.com/releases/r/unaspro8/5.1.19>) | [648a-UNASPRO8-5.1.19-713846ad-39a4-4c6f-9bd3-4320547dffee.bin](<https://fw-download.ubnt.com/data/unifi-drive/648a-UNASPRO8-5.1.19-713846ad-39a4-4c6f-9bd3-4320547dffee.bin>) |
+| 2026-06-08 | 5.1.16 | 4613 | [Notes](<https://community.ui.com/releases/r/unaspro8/5.1.16>) | [773a-UNASPRO8-5.1.16-34cd2301-e9e3-44f3-8593-d1b33c90db87.bin](<https://fw-download.ubnt.com/data/unifi-drive/773a-UNASPRO8-5.1.16-34cd2301-e9e3-44f3-8593-d1b33c90db87.bin>) |
+| 2026-05-21 | 5.1.10 | 4536 | [Notes](<https://community.ui.com/releases/r/unaspro8/5.1.10>) | [1762-UNASPRO8-5.1.10-a5c5aae7-1b4c-4f4c-bd7b-1193fa9e58ba.bin](<https://fw-download.ubnt.com/data/unifi-drive/1762-UNASPRO8-5.1.10-a5c5aae7-1b4c-4f4c-bd7b-1193fa9e58ba.bin>) |
+| 2026-05-07 | 5.1.8 | 4492 | [Notes](<https://community.ui.com/releases/r/unaspro8/5.1.8>) | [05fa-UNASPRO8-5.1.8-3cf52af6-1307-401f-89a2-dca5a3d6f368.bin](<https://fw-download.ubnt.com/data/unifi-drive/05fa-UNASPRO8-5.1.8-3cf52af6-1307-401f-89a2-dca5a3d6f368.bin>) |
+| 2026-03-30 | 5.0.17 | 4433 | [Notes](<https://community.ui.com/releases/r/unaspro8/5.0.17>) | [42f0-UNASPRO8-5.0.17-751f8e55-2254-4dcf-9448-e106d517b4aa.bin](<https://fw-download.ubnt.com/data/unifi-drive/42f0-UNASPRO8-5.0.17-751f8e55-2254-4dcf-9448-e106d517b4aa.bin>) |
+| 2026-02-09 | 5.0.12 | 4330 | [Notes](<https://community.ui.com/releases/r/unaspro8/5.0.12>) | [0c6a-UNASPRO8-5.0.12-8da9cd16-e912-4dfc-aefe-02079cff160d.bin](<https://fw-download.ubnt.com/data/unifi-drive/0c6a-UNASPRO8-5.0.12-8da9cd16-e912-4dfc-aefe-02079cff160d.bin>) |
+| 2025-10-10 | 4.4.4 | 4171 | [Notes](<https://community.ui.com/releases/r/unaspro8/4.4.4>) | [8a80-UNASPRO8-4.4.4-09797562-f21a-4646-81da-0b2496c18b77.bin](<https://fw-download.ubnt.com/data/unifi-drive/8a80-UNASPRO8-4.4.4-09797562-f21a-4646-81da-0b2496c18b77.bin>) |

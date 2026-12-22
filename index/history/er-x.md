@@ -1,0 +1,42 @@
+# ER-X · EdgeRouter X
+
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/er-x) · 2026-12-22
+
+| Published | Version | Release | Notes | File |
+| --- | --- | --- | --- | --- |
+| 2025-10-30 | 3.0.1 | 4211 | [Notes](<https://community.ui.com/releases/EdgeRouter-3-0-1/7fe6b39d-baea-4ce6-87a0-5dcdc9538c3a>) | [ER-e50.v3.0.1.5862409.tar](<https://dl.ui.com/firmwares/edgemax/3.0.1/ER-e50.v3.0.1.5862409.tar>) |
+| 2025-07-29 | 3.0.0 | 4073 | [Notes](<https://community.ui.com/releases/EdgeRouter-3-0-0/33ee3852-b5db-453e-ad14-430bc218c02f>) | [ER-e50.v3.0.0.5842787.tar](<https://dl.ui.com/firmwares/edgemax/3.0.0/ER-e50.v3.0.0.5842787.tar>) |
+| 2023-08-01 | v2.0.9-hotfix.7 | 3412 | — | [ER-e50.v2.0.9-hotfix.7.5622731.tar](<https://dl.ubnt.com/firmwares/edgemax/v2.0.9-hotfix.7/ER-e50.v2.0.9-hotfix.7.5622731.tar>) |
+| 2023-01-23 | v2.0.9-hotfix.6 | 3289 | — | [ER-e50.v2.0.9-hotfix.6.5574651.tar](<https://dl.ubnt.com/firmwares/edgemax/v2.0.9-hotfix.6/ER-e50.v2.0.9-hotfix.6.5574651.tar>) |
+| 2022-12-21 | v2.0.9-hotfix.5 | 3271 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v2.0.9-hotfix.5/changelog.txt>) | [ER-e50.v2.0.9-hotfix.5.5554172.tar](<https://dl.ubnt.com/firmwares/edgemax/v2.0.9-hotfix.5/ER-e50.v2.0.9-hotfix.5.5554172.tar>) |
+| 2022-07-18 | v2.0.9-hotfix.4 | 3145 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v2.0.9-hotfix.4/changelog.txt>) | [ER-e50.v2.0.9-hotfix.4.5521907.tar](<https://dl.ubnt.com/firmwares/edgemax/v2.0.9-hotfix.4/ER-e50.v2.0.9-hotfix.4.5521907.tar>) |
+| 2021-06-14 | v2.0.9-hotfix.2 | 2833 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v2.0.9-hotfix.2/changelog.txt>) | [ER-e50.v2.0.9-hotfix.2.5402463.tar](<https://dl.ubnt.com/firmwares/edgemax/v2.0.9-hotfix.2/ER-e50.v2.0.9-hotfix.2.5402463.tar>) |
+| 2021-02-03 | v2.0.9-hotfix.1 | 2751 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v2.0.9-hotfix.1/changelog.txt>) | [ER-e50.v2.0.9-hotfix.1.5371034.tar](<https://dl.ubnt.com/firmwares/edgemax/v2.0.9-hotfix.1/ER-e50.v2.0.9-hotfix.1.5371034.tar>) |
+| 2020-11-19 | v2.0.9 | 2656 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v2.0.9/changenotes-v2.0.9.txt>) | [ER-e50.v2.0.9.5346345.tar](<https://dl.ubnt.com/firmwares/edgemax/v2.0.9/ER-e50.v2.0.9.5346345.tar>) |
+| 2020-03-11 | v1.10.11 | 2432 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v1.10.11/changelog.v1.10.11.txt>) | [ER-e50.v1.10.11.5274269.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.10.11/ER-e50.v1.10.11.5274269.tar>) |
+| 2020-03-10 | v2.0.8-hotfix.1 | 2417 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v2.0.8-hotfix.1/changelog.v2.0.8-hotfix.1.txt>) | [ER-e50.v2.0.8-hotfix.1.5278088.tar](<https://dl.ubnt.com/firmwares/edgemax/v2.0.8-hotfix.1/ER-e50.v2.0.8-hotfix.1.5278088.tar>) |
+| 2019-12-05 | v2.0.8 | 2359 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v2.0.8/changelog.v2.0.8.txt>) | [ER-e50.v2.0.8.5247496.tar](<https://dl.ubnt.com/firmwares/edgemax/v2.0.8/ER-e50.v2.0.8.5247496.tar>) |
+| 2019-07-17 | v2.0.6 | 2173 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v2.0.x/changelog.v2.0.6.txt>) | [ER-e50.v2.0.6.5208541.tar](<https://dl.ubnt.com/firmwares/edgemax/v2.0.x/ER-e50.v2.0.6.5208541.tar>) |
+| 2019-07-16 | v1.10.10 | 2188 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/changelog.v1.10.10.txt>) | [ER-e50.v1.10.10.5210345.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/ER-e50.v1.10.10.5210345.tar>) |
+| 2019-06-25 | v2.0.4 | 2146 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v2.0.x/changelog.v2.0.4.txt>) | [ER-e50.v2.0.4.5199165.tar](<https://dl.ubnt.com/firmwares/edgemax/v2.0.x/ER-e50.v2.0.4.5199165.tar>) |
+| 2019-05-31 | v2.0.3 | 2107 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v2.0.x/changelog.v2.0.3.txt>) | [ER-e50.v2.0.3.5189349.tar](<https://dl.ubnt.com/firmwares/edgemax/v2.0.x/ER-e50.v2.0.3.5189349.tar>) |
+| 2019-03-04 | v1.10.9 | 2006 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/changelog.v1.10.9.txt>) | [ER-e50.v1.10.9.5166958.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/ER-e50.v1.10.9.5166958.tar>) |
+| 2018-11-29 | v1.10.8 | 1899 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/changelog.v1.10.8.txt>) | [ER-e50.v1.10.8.5142457.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/ER-e50.v1.10.8.5142457.tar>) |
+| 2018-10-03 | v1.10.7 | 1865 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/changelog.v1.10.7.txt>) | [ER-e50.v1.10.7.5127989.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/ER-e50.v1.10.7.5127989.tar>) |
+| 2018-08-28 | v1.10.6 | 1817 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/changelog.v1.10.6.txt>) | [ER-e50.v1.10.6.5112725.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/ER-e50.v1.10.6.5112725.tar>) |
+| 2018-06-28 | v1.10.5 | 1763 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/changelog.v1.10.5.txt>) | [ER-e50.v1.10.5.5098943.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/ER-e50.v1.10.5.5098943.tar>) |
+| 2018-05-14 | v1.10.3 | 1733 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/changelog.v1.10.3.txt>) | [ER-e50.v1.10.3.5082555.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/ER-e50.v1.10.3.5082555.tar>) |
+| 2018-03-21 | v1.10.1 | 1671 | [Notes](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/changelog.v1.10.1.txt>) | [ER-e50.v1.10.1.5067582.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/ER-e50.v1.10.1.5067582.tar>) |
+| 2018-02-15 | v1.10.0 | 1622 | [Notes](<https://community.ubnt.com/t5/EdgeMAX-Updates-Blog/EdgeMAX-EdgeRouter-software-security-release-v1-10-0/ba-p/2233263>) | [ER-e50.v1.10.0.5056246.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.10.x/ER-e50.v1.10.0.5056246.tar>) |
+| 2017-10-12 | v1.9.7+hotfix.4 | 1434 | [Notes](<https://community.ubnt.com/t5/EdgeMAX-Updates-Blog/EdgeMAX-EdgeRouter-software-security-release-v1-9-7-hotfix-4/ba-p/2093666>) | [ER-e50.v1.9.7+hotfix.4.5024279.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.9.7/ER-e50.v1.9.7+hotfix.4.5024279.tar>) |
+| 2017-09-06 | v1.9.7+hotfix.3 | 1380 | [Notes](<https://community.ubnt.com/t5/EdgeMAX-Updates-Blog/EdgeMAX-EdgeRouter-software-security-release-v1-9-7-hotfix-3/ba-p/2054117>) | [ER-e50.v1.9.7+hotfix.3.5013617.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.9.7/ER-e50.v1.9.7+hotfix.3.5013617.tar>) |
+| 2017-08-22 | v1.9.7+hotfix.2 | 1363 | [Notes](<https://community.ubnt.com/t5/EdgeMAX-Updates-Blog/EdgeMAX-EdgeRouter-software-security-release-v1-9-7-hotfix-2/ba-p/2036708>) | [ER-e50.v1.9.7+hotfix.2.5010181.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.9.7/ER-e50.v1.9.7+hotfix.2.5010181.tar>) |
+| 2017-08-09 | v1.9.7+hotfix.1 | 1345 | [Notes](<https://community.ubnt.com/t5/EdgeMAX-Updates-Blog/EdgeMAX-EdgeRouter-software-security-release-v1-9-7-hotfix-1/ba-p/2019161>) | [ER-e50.v1.9.7+hotfix.1.5005851.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.9.7/ER-e50.v1.9.7+hotfix.1.5005851.tar>) |
+| 2017-07-24 | v1.9.7 | 1324 | [Notes](<https://community.ubnt.com/t5/EdgeMAX-Updates-Blog/EdgeMAX-EdgeRouter-software-release-v1-9-7/ba-p/2002586>) | [ER-e50.v1.9.7.5001797.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.9.7/ER-e50.v1.9.7.5001797.tar>) |
+| 2017-04-28 | v1.9.1.1 | 1238 | [Notes](<https://community.ubnt.com/t5/EdgeMAX-Updates-Blog/EdgeMAX-EdgeRouter-software-release-v1-9-1-1/ba-p/1910524>) | [ER-e50.v1.9.1.1.4977602.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.9.1.1/ER-e50.v1.9.1.1.4977602.tar>) |
+| 2016-12-22 | v1.9.1 | 1052 | [Notes](<https://community.ubnt.com/t5/EdgeMAX-Updates-Blog/EdgeMAX-EdgeRouter-software-release-v1-9-1/ba-p/1766160>) | [ER-e50.v1.9.1.4939092.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.9.1/ER-e50.v1.9.1.4939092.tar>) |
+| 2016-08-08 | v1.9.0 | 945 | — | [ER-e50.v1.9.0.4901118.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.9.0/ER-e50.v1.9.0.4901118.tar>) |
+| 2016-06-13 | v1.8.5 | 915 | [Notes](<https://community.ubnt.com/t5/EdgeMAX-Updates-Blog/EdgeMAX-EdgeRouter-software-release-v1-8-5/ba-p/1591710>) | [ER-e50.v1.8.5.4884695.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.8.5/ER-e50.v1.8.5.4884695.tar>) |
+| 2016-02-26 | v1.8.0 | 770 | — | [ER-e50.v1.8.0.4853089.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.8.0/ER-e50.v1.8.0.4853089.tar>) |
+| 2015-06-29 | v1.7.0 | 609 | — | [ER-e50.v1.7.0.4783374.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.7.0/ER-e50.v1.7.0.4783374.tar>) |
+| 2015-04-14 | v1.6.6 | 528 | — | [ER-e50.v1.6.6.4749363.tar](<https://dl.ubnt.com/firmwares/edgemax/v1.6.6/ER-e50.v1.6.6.4749363.tar>) |

@@ -1,0 +1,17 @@
+# E7-Audience · E7 Audience
+
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/e7-audience) · 2026-12-22
+
+| Published | Version | Release | Notes | File |
+| --- | --- | --- | --- | --- |
+| 2026-12-08 | 8.8.16 | 5067 | [Notes](<https://community.ui.com/releases/UniFi-Access-Point-and-Wireless-Bridge-8-8-16/2e9b1243-f6ec-4287-ab47-5f6046d44e9e>) | [BZ.ipq95xx_8.8.16+20189.261123.0851.bin](<https://dl.ui.com/unifi/firmware/E7A/8.8.16.20189/BZ.ipq95xx_8.8.16+20189.261123.0851.bin>) |
+| 2026-11-18 | 8.8.14 | 4987 | [Notes](<https://community.ui.com/releases/UniFi-Access-Point-and-Wireless-Bridge-8-8-14/2ceaf2a8-4a64-4146-b939-10de910ceac5>) | [BZ.ipq95xx_8.8.14+20179.261030.1306.bin](<https://dl.ui.com/unifi/firmware/E7A/8.8.14.20179/BZ.ipq95xx_8.8.14+20179.261030.1306.bin>) |
+| 2026-08-31 | 8.7.11 | 4779 | [Notes](<https://community.ui.com/releases/UniFi-Access-Point-all-U7-and-E7-models-8-7-11/42b6f9d9-3dba-4cda-bde1-b8157edc1299>) | [BZ.ipq95xx_8.7.11+19419.260709.1228.bin](<https://dl.ui.com/unifi/firmware/E7A/8.7.11.19419/BZ.ipq95xx_8.7.11+19419.260709.1228.bin>) |
+| 2026-06-10 | 8.6.11 | 4616 | [Notes](<https://community.ui.com/releases/UniFi-Access-Point-all-U7-and-E7-models-8-6-11/0d476b79-b684-4370-96af-ccb21ce35cbd>) | [BZ.ipq95xx_8.6.11+18870.260526.1140.bin](<https://dl.ui.com/unifi/firmware/E7A/8.6.11.18870/BZ.ipq95xx_8.6.11+18870.260526.1140.bin>) |
+| 2026-05-18 | 8.6.10 | 4516 | [Notes](<https://community.ui.com/releases/UniFi-Access-Point-all-U7-and-E7-models-8-6-10/6cfd2afd-d990-4e77-8251-f7f31bae1bd1>) | [BZ.ipq95xx_8.6.10+18869.260513.1306.bin](<https://dl.ui.com/unifi/firmware/E7A/8.6.10.18869/BZ.ipq95xx_8.6.10+18869.260513.1306.bin>) |
+| 2026-04-13 | 8.5.21 | 4463 | [Notes](<https://community.ui.com/releases/UniFi-Access-Point-all-U7-and-E7-models-8-5-21/ba1bacba-86ec-424e-96b5-90701c9eaf95>) | [BZ.ipq95xx_8.5.21+18681.260330.1558.bin](<https://dl.ui.com/unifi/firmware/E7A/8.5.21.18681/BZ.ipq95xx_8.5.21+18681.260330.1558.bin>) |
+| 2026-01-26 | 8.4.6 | 4325 | [Notes](<https://community.ui.com/releases/UniFi-Access-Point-all-U7-and-E7-models-8-4-6/a2e0cac9-f769-48ff-828b-7a6f76c13c53>) | [BZ.ipq95xx_8.4.6+18068.260111.0707.bin](<https://dl.ui.com/unifi/firmware/E7A/8.4.6.18068/BZ.ipq95xx_8.4.6+18068.260111.0707.bin>) |
+| 2025-12-19 | 8.3.2 | 4285 | [Notes](<https://community.ui.com/releases/UniFi-Access-Point-all-U7-and-E7-models-8-3-2/16511e59-e4ef-4b3a-98bf-426f174733e7>) | [BZ.ipq95xx_8.3.2+18064.251210.1650.bin](<https://dl.ui.com/unifi/firmware/E7A/8.3.2.18064/BZ.ipq95xx_8.3.2+18064.251210.1650.bin>) |
+| 2025-10-16 | 8.2.17 | 4201 | [Notes](<https://community.ui.com/releases/UniFi-Access-Point-U7-and-E7-models-8-2-17/9186227d-14c5-4935-a764-7faa17400bd3>) | [BZ.ipq95xx_8.2.17+17828.251011.0555.bin](<https://dl.ui.com/unifi/firmware/E7A/8.2.17.17828/BZ.ipq95xx_8.2.17+17828.251011.0555.bin>) |
+| 2025-06-27 | 8.0.49 | 4032 | [Notes](<https://community.ui.com/releases/UniFi-Access-Point-all-U7-and-E7-models-8-0-49/d560c28b-8625-4535-938f-a50867597f3b>) | [BZ.ipq95xx_8.0.49+16814.250620.0343.bin](<https://dl.ui.com/unifi/firmware/E7A/8.0.49.16814/BZ.ipq95xx_8.0.49+16814.250620.0343.bin>) |
+| 2025-06-13 | 8.0.47 | 4023 | [Notes](<https://community.ui.com/releases/UniFi-Access-Point-E7-Audience-8-0-47/1f26d559-7645-4c53-bc11-6b3ad01d516d>) | [BZ.ipq95xx_8.0.47+16812.250611.1322.bin](<https://dl.ui.com/unifi/firmware/E7A/8.0.47.16812/BZ.ipq95xx_8.0.47+16812.250611.1322.bin>) |

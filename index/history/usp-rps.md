@@ -1,0 +1,27 @@
+# USP-RPS · Power Backup
+
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/usp-rps) · 2026-12-22
+
+| Published | Version | Release | Notes | File |
+| --- | --- | --- | --- | --- |
+| 2025-10-16 | 7.2.123 | 4194 | [Notes](<https://community.ui.com/releases/r/usw/7.2.123>) | [US.mt7621_7.2.123+16565.251002.0656.bin](<https://dl.ui.com/unifi/firmware/USF5P/7.2.123.16565/US.mt7621_7.2.123+16565.251002.0656.bin>) |
+| 2025-09-08 | 7.2.120 | 4138 | [Notes](<https://community.ui.com/releases/r/usw/7.2.120>) | [US.mt7621_7.2.120+16556.250819.2311.bin](<https://dl.ui.com/unifi/firmware/USF5P/7.2.120.16556/US.mt7621_7.2.120+16556.250819.2311.bin>) |
+| 2024-10-14 | 7.1.26 | 3794 | [Notes](<https://community.ui.com/releases/r/usw/7.1.26>) | [US.mt7621_7.1.26+15869.240926.1436.bin](<https://dl.ui.com/unifi/firmware/USF5P/7.1.26.15869/US.mt7621_7.1.26+15869.240926.1436.bin>) |
+| 2024-05-08 | 7.0.50 | 3631 | [Notes](<https://community.ui.com/releases/r/usw/7.0.50>) | [US.mt7621_7.0.50+15613.240329.0237.bin](<https://dl.ui.com/unifi/firmware/USF5P/7.0.50.15613/US.mt7621_7.0.50+15613.240329.0237.bin>) |
+| 2024-03-20 | 7.0.44 | 3587 | [Notes](<https://community.ui.com/releases/r/usw/7.0.44>) | [US.mt7621_7.0.44+15586.240224.1850.bin](<https://dl.ui.com/unifi/firmware/USF5P/7.0.44.15586/US.mt7621_7.0.44+15586.240224.1850.bin>) |
+| 2024-01-29 | 6.6.61 | 3541 | [Notes](<https://community.ui.com/releases/r/usw/6.6.61>) | [US.mt7621_6.6.61+15179.240103.2212.bin](<https://dl.ui.com/unifi/firmware/USF5P/6.6.61.15179/US.mt7621_6.6.61+15179.240103.2212.bin>) |
+| 2023-12-18 | 6.6.53 | 3485 | [Notes](<https://community.ui.com/releases/r/usw/6.6.53>) | [US.mt7621_6.6.53+15174.231115.1336.bin](<https://dl.ui.com/unifi/firmware/USF5P/6.6.53.15174/US.mt7621_6.6.53+15174.231115.1336.bin>) |
+| 2023-07-20 | 6.5.59 | 3383 | [Notes](<https://community.ui.com/releases/r/usw/6.5.59>) | [US.mt7621_6.5.59+14777.230615.0221.bin](<https://dl.ubnt.com/unifi/firmware/USF5P/6.5.59.14777/US.mt7621_6.5.59+14777.230615.0221.bin>) |
+| 2023-03-07 | 6.5.32 | 3320 | [Notes](<https://community.ui.com/releases/r/usw/6.5.32>) | [US.mt7621_6.5.32+14509.230207.0928.bin](<https://dl.ubnt.com/unifi/firmware/USF5P/6.5.32.14509/US.mt7621_6.5.32+14509.230207.0928.bin>) |
+| 2022-12-26 | 6.4.18 | 3276 | [Notes](<https://community.ui.com/releases/75009803-7d15-4f94-ba2e-e6d3764da54b>) | [US.mt7621_6.4.18+14328.221213.1324.bin](<https://dl.ubnt.com/unifi/firmware/USF5P/6.4.18.14328/US.mt7621_6.4.18+14328.221213.1324.bin>) |
+| 2022-10-03 | 6.3.13 | 3211 | [Notes](<https://community.ui.com/releases/7bde49e8-390c-4468-a223-8360d75dc63f>) | [US.mt7621_6.3.13+14104.220902.0945.bin](<https://dl.ubnt.com/unifi/firmware/USF5P/6.3.13.14104/US.mt7621_6.3.13+14104.220902.0945.bin>) |
+| 2022-08-31 | 6.3.11 | 3178 | [Notes](<https://community.ui.com/releases/6f1ae59f-dafe-4651-a2e9-4524f3990376>) | [US.mt7621_6.3.11+14082.220812.0924.bin](<https://dl.ubnt.com/unifi/firmware/USF5P/6.3.11.14082/US.mt7621_6.3.11+14082.220812.0924.bin>) |
+| 2022-04-25 | 6.2.14 | 3070 | [Notes](<https://community.ui.com/releases/a948d474-2c08-4d4d-a81e-9ff144fd9b4d>) | [US.mt7621_6.2.14+13855.220408.1447.bin](<https://dl.ubnt.com/unifi/firmware/USF5P/6.2.14.13855/US.mt7621_6.2.14+13855.220408.1447.bin>) |
+| 2022-03-30 | 6.2.11 | 3046 | [Notes](<https://community.ui.com/releases/USW-Firmware-6-2-11/e036810f-5853-4ee5-afac-78c9d93b9ddd>) | [US.mt7621_6.2.11+13822.220314.0751.bin](<https://dl.ubnt.com/unifi/firmware/USF5P/6.2.11.13822/US.mt7621_6.2.11+13822.220314.0751.bin>) |
+| 2021-11-18 | 5.76.7 | 2957 | [Notes](<https://community.ui.com/releases/f7e1e857-d281-4067-ada8-f867533976aa>) | [US.mt7621_5.76.7+13442.211117.0720.bin](<https://dl.ubnt.com/unifi/firmware/USF5P/5.76.7.13442/US.mt7621_5.76.7+13442.211117.0720.bin>) |
+| 2021-11-05 | 5.76.6 | 2927 | [Notes](<https://community.ui.com/releases/7d24a554-9604-43c2-87a8-5cb40fe2940f>) | [US.mt7621_5.76.6+13439.211029.1036.bin](<https://dl.ubnt.com/unifi/firmware/USF5P/5.76.6.13439/US.mt7621_5.76.6+13439.211029.1036.bin>) |
+| 2021-07-15 | 5.64.8 | 2851 | [Notes](<https://community.ui.com/releases/USW-Firmware-5-64-8/c2f999a4-2135-4c9d-a9aa-075acf2c0547>) | [US.mt7621_5.64.8+13083.210706.1043.bin](<https://dl.ubnt.com/unifi/firmware/USF5P/5.64.8.13083/US.mt7621_5.64.8+13083.210706.1043.bin>) |
+| 2021-05-04 | 5.43.36 | 2807 | [Notes](<https://community.ui.com/releases/1cd1d139-9308-4dcf-b49c-2f2cb1ecf882>) | [US.mt7621_5.43.36+12724.210416.1607.bin](<https://dl.ubnt.com/unifi/firmware/USF5P/5.43.36.12724/US.mt7621_5.43.36+12724.210416.1607.bin>) |
+| 2021-04-07 | 5.43.35 | 2783 | [Notes](<https://community.ui.com/releases/USW-Firmware-5-43-35/ac7a47a9-172d-4754-a6fa-a39909718008>) | [US.mt7621_5.43.35+12698.210326.0446.bin](<https://dl.ubnt.com/unifi/firmware/USF5P/5.43.35.12698/US.mt7621_5.43.35+12698.210326.0446.bin>) |
+| 2021-01-22 | 5.43.23.12533 | 2740 | [Notes](<https://community.ui.com/releases/UAP-USW-Firmware-5-43-23/ec50ac66-97cc-4cb7-b619-8cf3f71ba72f>) | [US.mt7621_5.43.23+12533.201222.2019.bin](<https://dl.ubnt.com/unifi/firmware/USF5P/5.43.23.12533/US.mt7621_5.43.23+12533.201222.2019.bin>) |
+| 2020-12-02 | 5.43.18.12487 | 2668 | [Notes](<https://community.ui.com/releases/USW-Firmware-5-43-18-12487/6ac8f4b5-e82c-47f0-8aee-e59b576f719e>) | [US.mt7621_5.43.18+12487.201130.1603.bin](<https://dl.ubnt.com/unifi/firmware/USF5P/5.43.18.12487/US.mt7621_5.43.18+12487.201130.1603.bin>) |

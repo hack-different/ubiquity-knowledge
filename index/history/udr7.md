@@ -1,0 +1,24 @@
+# UDR7 · Dream Router 7
+
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udr7) · 2026-12-22
+
+| Published | Version | Release | Notes | File |
+| --- | --- | --- | --- | --- |
+| 2026-11-26 | 6.0.19 | 5007 | [Notes](<https://community.ui.com/releases/r/udr7/6.0.19>) | [e076-UDR7-6.0.19-126c655c-5451-5eab-88c9-949a1a6d1901.bin](<https://fw-download.ubnt.com/data/unifi-dream/e076-UDR7-6.0.19-126c655c-5451-5eab-88c9-949a1a6d1901.bin>) |
+| 2026-11-10 | 6.0.17 | 4957 | [Notes](<https://community.ui.com/releases/r/udr7/6.0.17>) | [6334-UDR7-6.0.17-5faa3cf1-26c9-465b-a776-69fcd45d32fb.bin](<https://fw-download.ubnt.com/data/unifi-dream/6334-UDR7-6.0.17-5faa3cf1-26c9-465b-a776-69fcd45d32fb.bin>) |
+| 2026-11-04 | 5.1.35 | 4916 | [Notes](<https://community.ui.com/releases/r/udr7/5.1.35>) | [11ea-UDR7-5.1.35-6d0f05cb-d145-4d0f-86ff-fc526711851a.bin](<https://fw-download.ubnt.com/data/unifi-dream/11ea-UDR7-5.1.35-6d0f05cb-d145-4d0f-86ff-fc526711851a.bin>) |
+| 2026-10-28 | 5.1.34 | 4906 | [Notes](<https://community.ui.com/releases/r/udr7/5.1.34>) | [aff2-UDR7-5.1.34-da4cf374-9e40-4f70-a7aa-e9e2b121cd2f.bin](<https://fw-download.ubnt.com/data/unifi-dream/aff2-UDR7-5.1.34-da4cf374-9e40-4f70-a7aa-e9e2b121cd2f.bin>) |
+| 2026-09-10 | 5.1.33 | 4819 | [Notes](<https://community.ui.com/releases/r/udr7/5.1.33>) | [2721-UDR7-5.1.33-fbbbe76e-966d-4882-a97c-68aa4c0f66e3.bin](<https://fw-download.ubnt.com/data/unifi-dream/2721-UDR7-5.1.33-fbbbe76e-966d-4882-a97c-68aa4c0f66e3.bin>) |
+| 2026-08-24 | 5.1.31 | 4755 | [Notes](<https://community.ui.com/releases/r/udr7/5.1.31>) | [f2d6-UDR7-5.1.31-952b4e20-5fcd-480f-9908-dcf9df9d3d9c.bin](<https://fw-download.ubnt.com/data/unifi-dream/f2d6-UDR7-5.1.31-952b4e20-5fcd-480f-9908-dcf9df9d3d9c.bin>) |
+| 2026-06-18 | 5.1.19 | 4641 | [Notes](<https://community.ui.com/releases/r/udr7/5.1.19>) | [3eb0-UDR7-5.1.19-954403c3-5871-4d28-87b9-4eda0580c6ff.bin](<https://fw-download.ubnt.com/data/unifi-dream/3eb0-UDR7-5.1.19-954403c3-5871-4d28-87b9-4eda0580c6ff.bin>) |
+| 2026-06-03 | 5.1.15 | 4584 | [Notes](<https://community.ui.com/releases/r/udr7/5.1.15>) | [9a7e-UDR7-5.1.15-62726aa2-a2a6-4f19-826e-dafcfb90275f.bin](<https://fw-download.ubnt.com/data/unifi-dream/9a7e-UDR7-5.1.15-62726aa2-a2a6-4f19-826e-dafcfb90275f.bin>) |
+| 2026-05-21 | 5.1.12 | 4548 | [Notes](<https://community.ui.com/releases/r/udr7/5.1.12>) | [a033-UDR7-5.1.12-cc370382-3f47-45cf-b43c-023cb6c51cea.bin](<https://fw-download.ubnt.com/data/unifi-dream/a033-UDR7-5.1.12-cc370382-3f47-45cf-b43c-023cb6c51cea.bin>) |
+| 2026-03-19 | 5.0.16 | 4415 | [Notes](<https://community.ui.com/releases/r/udr7/5.0.16>) | [c5aa-UDR7-5.0.16-87852325-26de-484b-a337-5d697dc9a2c1.bin](<https://fw-download.ubnt.com/data/unifi-dream/c5aa-UDR7-5.0.16-87852325-26de-484b-a337-5d697dc9a2c1.bin>) |
+| 2026-01-20 | 4.4.11 | 4303 | [Notes](<https://community.ui.com/releases/r/udr7/4.4.11>) | [419c-UDR7-4.4.11-2983cb08-cd86-4366-9c44-6b3d05e71dc9.bin](<https://fw-download.ubnt.com/data/unifi-dream/419c-UDR7-4.4.11-2983cb08-cd86-4366-9c44-6b3d05e71dc9.bin>) |
+| 2025-08-04 | 4.3.9 | 4089 | [Notes](<https://community.ui.com/releases/r/udr7/4.3.9>) | [6265-UDR7-4.3.9-326c9cb1-c6d5-466b-bb0e-fdd25686b14e.bin](<https://fw-download.ubnt.com/data/unifi-dream/6265-UDR7-4.3.9-326c9cb1-c6d5-466b-bb0e-fdd25686b14e.bin>) |
+| 2025-07-02 | 4.2.15 | 4036 | [Notes](<https://community.ui.com/releases/r/udr7/4.2.15>) | [c14a-UDR7-4.2.15-23eaf6f0-d430-44bb-a23c-c3ddb5300fe0.bin](<https://fw-download.ubnt.com/data/unifi-dream/c14a-UDR7-4.2.15-23eaf6f0-d430-44bb-a23c-c3ddb5300fe0.bin>) |
+| 2025-06-18 | 4.2.14 | 4025 | [Notes](<https://community.ui.com/releases/r/udr7/4.2.14>) | [cb6c-UDR7-4.2.14-05d8bdaa-068e-4884-ab31-a8f470d499d9.bin](<https://fw-download.ubnt.com/data/unifi-dream/cb6c-UDR7-4.2.14-05d8bdaa-068e-4884-ab31-a8f470d499d9.bin>) |
+| 2025-05-22 | 4.2.12 | 3999 | [Notes](<https://community.ui.com/releases/r/udr7/4.2.12>) | [0522-UDR7-4.2.12-9a0bec15-05bd-4fd9-a2b7-b82d81fd7485.bin](<https://fw-download.ubnt.com/data/unifi-dream/0522-UDR7-4.2.12-9a0bec15-05bd-4fd9-a2b7-b82d81fd7485.bin>) |
+| 2025-04-14 | 4.1.22 | 3942 | [Notes](<https://community.ui.com/releases/r/udr7/4.1.22>) | [60ba-UDR7-4.1.22-e17f8dd9-794a-4cf6-81ca-56d74e7a9c1f.bin](<https://fw-download.ubnt.com/data/unifi-dream/60ba-UDR7-4.1.22-e17f8dd9-794a-4cf6-81ca-56d74e7a9c1f.bin>) |
+| 2025-03-19 | 4.1.21 | 3932 | [Notes](<https://community.ui.com/releases/r/udr7/4.1.21>) | [4908-UDR7-4.1.21-4faf5c7e-44a1-4b1d-b0e0-fa57b99eed86.bin](<https://fw-download.ubnt.com/data/unifi-dream/4908-UDR7-4.1.21-4faf5c7e-44a1-4b1d-b0e0-fa57b99eed86.bin>) |
+| 2025-02-26 | 4.1.18 | 3915 | [Notes](<https://community.ui.com/releases/r/udr7/4.1.18>) | [8157-UDR7-4.1.18-2ffe4162-df29-4dca-b654-5d4d2149e979.bin](<https://fw-download.ubnt.com/data/unifi-dream/8157-UDR7-4.1.18-2ffe4162-df29-4dca-b654-5d4d2149e979.bin>) |

@@ -1,0 +1,29 @@
+# ACB-AC · airCube Home WiFi AP
+
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/acb-ac) · 2026-12-22
+
+| Published | Version | Release | Notes | File |
+| --- | --- | --- | --- | --- |
+| 2026-10-23 | 2.8.15 | 4887 | [Notes](<https://uisp.community.ui.com/releases/airCube-2-8-15/7266cf6d-c821-4fab-8b4b-0fcf20d1ea1d>) | [ACB.ar934x.v2.8.15.cb8082a675.261022.0622.bin](<https://dl.ubnt.com/firmwares/airCube/v2.8.15/ACB.ar934x.v2.8.15.cb8082a675.261022.0622.bin>) |
+| 2026-08-04 | 2.8.14 | 4707 | [Notes](<https://uisp.community.ui.com/releases/airCube-2-8-14/11066bee-e267-440a-a081-92c737df7ef9>) | [ACB.ar934x.v2.8.14.176dfc7396.260616.1229.bin](<https://dl.ubnt.com/firmwares/airCube/v2.8.14/ACB.ar934x.v2.8.14.176dfc7396.260616.1229.bin>) |
+| 2026-03-10 | 2.8.12 | 4388 | [Notes](<https://community.ui.com/releases/airCube-2-8-12/f4008868-6a62-4cea-8b5d-05bb8a938abd>) | [ACB.ar934x.v2.8.12.1fa140bfb2.260216.0805.bin](<https://dl.ubnt.com/firmwares/airCube/v2.8.12/ACB.ar934x.v2.8.12.1fa140bfb2.260216.0805.bin>) |
+| 2023-03-14 | v2.8.8 | 3330 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.8.8/CHANGELOG.md>) | [ACB.ar934x.v2.8.8.67db926343.230220.0849.bin](<https://dl.ubnt.com/firmwares/airCube/v2.8.8/ACB.ar934x.v2.8.8.67db926343.230220.0849.bin>) |
+| 2022-08-22 | v2.8.5 | 3170 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.8.5/CHANGELOG.md>) | [ACB.ar934x.v2.8.5.7acde68181.220711.0948.bin](<https://dl.ubnt.com/firmwares/airCube/v2.8.5/ACB.ar934x.v2.8.5.7acde68181.220711.0948.bin>) |
+| 2021-10-08 | v2.8.3 | 2900 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.8.3/CHANGELOG.md>) | [ACB.ar934x.v2.8.3.f1a1344.210726.1457.bin](<https://dl.ubnt.com/firmwares/airCube/v2.8.3/ACB.ar934x.v2.8.3.f1a1344.210726.1457.bin>) |
+| 2021-04-21 | v2.8.2 | 2804 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.8.2/CHANGELOG.md>) | [ACB.ar934x.v2.8.2.21e8bbf.210415.1015.bin](<https://dl.ubnt.com/firmwares/airCube/v2.8.2/ACB.ar934x.v2.8.2.21e8bbf.210415.1015.bin>) |
+| 2021-03-03 | v2.8.0 | 2799 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.8.0/CHANGELOG.md>) | [ACB.ar934x.v2.8.0.19ccf2b.210219.1426.bin](<https://dl.ubnt.com/firmwares/airCube/v2.8.0/ACB.ar934x.v2.8.0.19ccf2b.210219.1426.bin>) |
+| 2020-03-25 | v2.7.1 | 2452 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.7.1/CHANGELOG.md>) | [ACB.ar934x.v2.7.1.b0839ff.200324.1101.bin](<https://dl.ubnt.com/firmwares/airCube/v2.7.1/ACB.ar934x.v2.7.1.b0839ff.200324.1101.bin>) |
+| 2020-02-19 | v2.7.0 | 2409 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.7.0/CHANGELOG.md>) | [ACB.ar934x.v2.7.0.0824dd6.200212.1712.bin](<https://dl.ubnt.com/firmwares/airCube/v2.7.0/ACB.ar934x.v2.7.0.0824dd6.200212.1712.bin>) |
+| 2019-12-17 | v2.6.2 | 2364 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.6.2/changelog.txt>) | [ACB.ar934x.v2.6.2.697ea73.191217.1539.bin](<https://dl.ubnt.com/firmwares/airCube/v2.6.2/ACB.ar934x.v2.6.2.697ea73.191217.1539.bin>) |
+| 2019-11-13 | v2.6.1 | 2330 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.6.1/changelog.txt>) | [ACB.ar934x.v2.6.1.93662e9.191112.1638.bin](<https://dl.ubnt.com/firmwares/airCube/v2.6.1/ACB.ar934x.v2.6.1.93662e9.191112.1638.bin>) |
+| 2019-08-29 | v2.6.0 | 2234 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.6.0/changelog.txt>) | [ACB.ar934x.v2.6.0.9469b08.190827.1642.bin](<https://dl.ubnt.com/firmwares/airCube/v2.6.0/ACB.ar934x.v2.6.0.9469b08.190827.1642.bin>) |
+| 2019-05-22 | v2.5.0 | 2077 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.5.0/changelog.txt>) | [ACB.ar934x.v2.5.0.be3e459.190520.1449.bin](<https://dl.ubnt.com/firmwares/airCube/v2.5.0/ACB.ar934x.v2.5.0.be3e459.190520.1449.bin>) |
+| 2019-03-24 | v2.4.3 | 2026 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.4.3/changelog>) | [ACB.ar934x.v2.4.3.8b93de1.190322.0941.bin](<https://dl.ubnt.com/firmwares/airCube/v2.4.3/ACB.ar934x.v2.4.3.8b93de1.190322.0941.bin>) |
+| 2019-02-21 | v2.4.2 | 2011 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.4.2/changelog>) | [ACB.ar934x.v2.4.2.e9c4ddd.190221.1856.bin](<https://dl.ubnt.com/firmwares/airCube/v2.4.2/ACB.ar934x.v2.4.2.e9c4ddd.190221.1856.bin>) |
+| 2018-09-04 | v2.4.0 | 1825 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.4.0/changelog.txt>) | [ACB.ar934x.v2.4.0.cb22320.180904.1044.bin](<https://dl.ubnt.com/firmwares/airCube/v2.4.0/ACB.ar934x.v2.4.0.cb22320.180904.1044.bin>) |
+| 2018-06-28 | v2.3.1 | 1768 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.3.1/changelog.txt>) | [ACB.ar934x.v2.3.1.65d0016.180626.1612.bin](<https://dl.ubnt.com/firmwares/airCube/v2.3.1/ACB.ar934x.v2.3.1.65d0016.180626.1612.bin>) |
+| 2018-06-20 | v2.3.0 | 1753 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.3.0/changelog.txt>) | [ACB.ar934x.v2.3.0.4177c95.180614.1532.bin](<https://dl.ubnt.com/firmwares/airCube/v2.3.0/ACB.ar934x.v2.3.0.4177c95.180614.1532.bin>) |
+| 2018-05-14 | v2.2.0 | 1732 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.2.0/changelog.txt>) | [ACB.ar934x.v2.2.0.01b3ee7.180507.1340.bin](<https://dl.ubnt.com/firmwares/airCube/v2.2.0/ACB.ar934x.v2.2.0.01b3ee7.180507.1340.bin>) |
+| 2018-04-04 | v2.1.0 | 1679 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.1.0/changelog.txt>) | [ACB.ar934x.v2.1.0.decfe89.180404.1031.bin](<https://dl.ubnt.com/firmwares/airCube/v2.1.0/ACB.ar934x.v2.1.0.decfe89.180404.1031.bin>) |
+| 2018-02-15 | v2.0.1 | 1608 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v2.0.1/changelog.txt>) | [ACB.ar934x.v2.0.1.cd8f71c.180215.1401.bin](<https://dl.ubnt.com/firmwares/airCube/v2.0.1/ACB.ar934x.v2.0.1.cd8f71c.180215.1401.bin>) |
+| 2017-12-22 | v1.1.2 | 1543 | [Notes](<https://dl.ubnt.com/firmwares/airCube/v1.1.2/changelog.txt>) | [ACB.ar934x.v1.1.2.1df584efad.171220.1334.bin](<https://dl.ubnt.com/firmwares/airCube/v1.1.2/ACB.ar934x.v1.1.2.1df584efad.171220.1334.bin>) |

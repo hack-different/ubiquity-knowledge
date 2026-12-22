@@ -1,0 +1,22 @@
+# UX7 · Express 7
+
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ux7) · 2026-12-22
+
+| Published | Version | Release | Notes | File |
+| --- | --- | --- | --- | --- |
+| 2026-12-01 | 5.2.17 | 5035 | [Notes](<https://community.ui.com/releases/r/uxmax/5.2.17>) | [59f2-UXMAX-5.2.17-12fa8f8e-a4a4-5337-b7e3-62c9b5f4585a.bin](<https://fw-download.ubnt.com/data/unifi-dream/59f2-UXMAX-5.2.17-12fa8f8e-a4a4-5337-b7e3-62c9b5f4585a.bin>) |
+| 2026-11-13 | 5.2.15 | 4984 | [Notes](<https://community.ui.com/releases/r/uxmax/5.2.15>) | [db7e-UXMAX-5.2.15-59da8a2f-e03d-49b4-946a-b84431859512.bin](<https://fw-download.ubnt.com/data/unifi-dream/db7e-UXMAX-5.2.15-59da8a2f-e03d-49b4-946a-b84431859512.bin>) |
+| 2026-09-15 | 5.2.10 | 4849 | [Notes](<https://community.ui.com/releases/r/uxmax/5.2.10>) | [d8ac-UXMAX-5.2.10-31591d5a-1824-4275-86bb-14f4d8cadb1d.bin](<https://fw-download.ubnt.com/data/unifi-dream/d8ac-UXMAX-5.2.10-31591d5a-1824-4275-86bb-14f4d8cadb1d.bin>) |
+| 2026-09-03 | 5.2.9 | 4795 | [Notes](<https://community.ui.com/releases/r/uxmax/5.2.9>) | [f29c-UXMAX-5.2.9-c64a7f41-30a1-4a4c-ad68-ffa403df2d0b.bin](<https://fw-download.ubnt.com/data/unifi-dream/f29c-UXMAX-5.2.9-c64a7f41-30a1-4a4c-ad68-ffa403df2d0b.bin>) |
+| 2026-08-24 | 5.1.31 | 4759 | [Notes](<https://community.ui.com/releases/r/uxmax/5.1.31>) | [e368-UXMAX-5.1.31-7c41c653-c16a-47b6-927f-24a44c451b35.bin](<https://fw-download.ubnt.com/data/unifi-dream/e368-UXMAX-5.1.31-7c41c653-c16a-47b6-927f-24a44c451b35.bin>) |
+| 2026-06-18 | 5.1.19 | 4625 | [Notes](<https://community.ui.com/releases/r/uxmax/5.1.19>) | [e928-UXMAX-5.1.19-2c00cbc3-56bc-4d01-9325-65e71b76afd4.bin](<https://fw-download.ubnt.com/data/unifi-dream/e928-UXMAX-5.1.19-2c00cbc3-56bc-4d01-9325-65e71b76afd4.bin>) |
+| 2026-06-03 | 5.1.15 | 4588 | [Notes](<https://community.ui.com/releases/r/uxmax/5.1.15>) | [1fe4-UXMAX-5.1.15-6badf0ff-8b85-45b4-b7ce-f4b3ae8fe730.bin](<https://fw-download.ubnt.com/data/unifi-dream/1fe4-UXMAX-5.1.15-6badf0ff-8b85-45b4-b7ce-f4b3ae8fe730.bin>) |
+| 2026-05-21 | 5.1.12 | 4546 | [Notes](<https://community.ui.com/releases/r/uxmax/5.1.12>) | [c9d4-UXMAX-5.1.12-c27e6192-6897-40fc-9add-c710bf774b5d.bin](<https://fw-download.ubnt.com/data/unifi-dream/c9d4-UXMAX-5.1.12-c27e6192-6897-40fc-9add-c710bf774b5d.bin>) |
+| 2026-03-24 | 5.0.16 | 4427 | [Notes](<https://community.ui.com/releases/r/uxmax/5.0.16>) | [f406-UXMAX-5.0.16-98fa5546-be53-45ce-802f-1a00549561b0.bin](<https://fw-download.ubnt.com/data/unifi-dream/f406-UXMAX-5.0.16-98fa5546-be53-45ce-802f-1a00549561b0.bin>) |
+| 2026-01-21 | 4.4.11 | 4304 | [Notes](<https://community.ui.com/releases/r/uxmax/4.4.11>) | [ecfe-UXMAX-4.4.11-d8243b00-dec1-4f36-b93b-8a8addb2ff93.bin](<https://fw-download.ubnt.com/data/unifi-dream/ecfe-UXMAX-4.4.11-d8243b00-dec1-4f36-b93b-8a8addb2ff93.bin>) |
+| 2025-08-27 | 4.3.9 | 4125 | [Notes](<https://community.ui.com/releases/r/uxmax/4.3.9>) | [36d4-UXMAX-4.3.9-bdd51056-2226-492b-b739-a8804478f49f.bin](<https://fw-download.ubnt.com/data/unifi-dream/36d4-UXMAX-4.3.9-bdd51056-2226-492b-b739-a8804478f49f.bin>) |
+| 2025-07-02 | 4.2.15 | 4034 | [Notes](<https://community.ui.com/releases/r/uxmax/4.2.15>) | [c78e-UXMAX-4.2.15-2eac140f-7855-4ced-be87-e4ffa68c64b5.bin](<https://fw-download.ubnt.com/data/unifi-dream/c78e-UXMAX-4.2.15-2eac140f-7855-4ced-be87-e4ffa68c64b5.bin>) |
+| 2025-06-23 | 4.2.14 | 4026 | [Notes](<https://community.ui.com/releases/r/uxmax/4.2.14>) | [c0f3-UXMAX-4.2.14-59016bab-6a4a-4ae0-93cf-4925524043fd.bin](<https://fw-download.ubnt.com/data/unifi-dream/c0f3-UXMAX-4.2.14-59016bab-6a4a-4ae0-93cf-4925524043fd.bin>) |
+| 2025-04-14 | 4.1.22 | 3954 | [Notes](<https://community.ui.com/releases/r/uxmax/4.1.22>) | [9708-UXMAX-4.1.22-8803be20-c3e7-40d9-98e6-a0d90c711a04.bin](<https://fw-download.ubnt.com/data/unifi-dream/9708-UXMAX-4.1.22-8803be20-c3e7-40d9-98e6-a0d90c711a04.bin>) |
+| 2025-03-19 | 4.1.20 | 3931 | [Notes](<https://community.ui.com/releases/r/uxmax/4.1.20>) | [ecd7-UXMAX-4.1.20-e6c26216-1510-4937-bb1b-b62bfb20eb17.bin](<https://fw-download.ubnt.com/data/unifi-dream/ecd7-UXMAX-4.1.20-e6c26216-1510-4937-bb1b-b62bfb20eb17.bin>) |
+| 2025-02-26 | 4.1.18 | 3916 | [Notes](<https://community.ui.com/releases/r/uxmax/4.1.18>) | [3c1e-UXMAX-4.1.18-7af33d44-bc12-45fd-8c90-f2d5f597e875.bin](<https://fw-download.ubnt.com/data/unifi-dream/3c1e-UXMAX-4.1.18-7af33d44-bc12-45fd-8c90-f2d5f597e875.bin>) |

@@ -1,0 +1,26 @@
+# USW-EnterpriseXG-24 · Enterprise XG 24
+
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/usw-enterprisexg-24) · 2026-12-22
+
+| Published | Version | Release | Notes | File |
+| --- | --- | --- | --- | --- |
+| 2026-11-23 | 7.6.11 | 5033 | [Notes](<https://community.ui.com/releases/UniFi-Switch-7-6-11/8d0d0873-3fc3-4341-bda3-ee52167b5a83>) | [US.bcm5617x_7.6.11+17272.261026.1353.bin](<https://dl.ui.com/unifi/firmware/USAGGPRO/7.6.11.17272/US.bcm5617x_7.6.11+17272.261026.1353.bin>) |
+| 2026-09-08 | 7.5.15 | 4806 | [Notes](<https://community.ui.com/releases/r/usw/7.5.15>) | [US.bcm5617x_7.5.15+17146.260825.0129.bin](<https://dl.ui.com/unifi/firmware/USAGGPRO/7.5.15.17146/US.bcm5617x_7.5.15+17146.260825.0129.bin>) |
+| 2026-04-07 | 7.4.1 | 4450 | [Notes](<https://community.ui.com/releases/r/usw/7.4.1>) | [US.bcm5617x_7.4.1+16850.260311.1148.bin](<https://dl.ui.com/unifi/firmware/USAGGPRO/7.4.1.16850/US.bcm5617x_7.4.1+16850.260311.1148.bin>) |
+| 2025-10-16 | 7.2.123 | 4188 | [Notes](<https://community.ui.com/releases/r/usw/7.2.123>) | [US.bcm5617x_7.2.123+16565.251002.0656.bin](<https://dl.ui.com/unifi/firmware/USAGGPRO/7.2.123.16565/US.bcm5617x_7.2.123+16565.251002.0656.bin>) |
+| 2025-09-08 | 7.2.120 | 4144 | [Notes](<https://community.ui.com/releases/r/usw/7.2.120>) | [US.bcm5617x_7.2.120+16556.250819.2307.bin](<https://dl.ui.com/unifi/firmware/USAGGPRO/7.2.120.16556/US.bcm5617x_7.2.120+16556.250819.2307.bin>) |
+| 2024-10-14 | 7.1.26 | 3800 | [Notes](<https://community.ui.com/releases/r/usw/7.1.26>) | [US.bcm5617x_7.1.26+15869.240926.1428.bin](<https://dl.ui.com/unifi/firmware/USAGGPRO/7.1.26.15869/US.bcm5617x_7.1.26+15869.240926.1428.bin>) |
+| 2024-05-08 | 7.0.50 | 3637 | [Notes](<https://community.ui.com/releases/r/usw/7.0.50>) | [US.bcm5617x_7.0.50+15613.240328.2044.bin](<https://dl.ui.com/unifi/firmware/USAGGPRO/7.0.50.15613/US.bcm5617x_7.0.50+15613.240328.2044.bin>) |
+| 2024-03-20 | 7.0.44 | 3594 | [Notes](<https://community.ui.com/releases/r/usw/7.0.44>) | [US.bcm5617x_7.0.44+15586.240224.1851.bin](<https://dl.ui.com/unifi/firmware/USAGGPRO/7.0.44.15586/US.bcm5617x_7.0.44+15586.240224.1851.bin>) |
+| 2024-01-29 | 6.6.61 | 3534 | [Notes](<https://community.ui.com/releases/r/usw/6.6.61>) | [US.bcm5617x_6.6.61+15179.240104.0503.bin](<https://dl.ui.com/unifi/firmware/USAGGPRO/6.6.61.15179/US.bcm5617x_6.6.61+15179.240104.0503.bin>) |
+| 2023-12-18 | 6.6.53 | 3489 | [Notes](<https://community.ui.com/releases/r/usw/6.6.53>) | [US.bcm5617x_6.6.53+15174.231115.1336.bin](<https://dl.ui.com/unifi/firmware/USAGGPRO/6.6.53.15174/US.bcm5617x_6.6.53+15174.231115.1336.bin>) |
+| 2023-07-20 | 6.5.59 | 3387 | [Notes](<https://community.ui.com/releases/r/usw/6.5.59>) | [US.bcm5617x_6.5.59+14777.230615.0221.bin](<https://dl.ubnt.com/unifi/firmware/USAGGPRO/6.5.59.14777/US.bcm5617x_6.5.59+14777.230615.0221.bin>) |
+| 2023-03-07 | 6.5.32 | 3324 | [Notes](<https://community.ui.com/releases/r/usw/6.5.32>) | [US.bcm5617x_6.5.32+14509.230207.0924.bin](<https://dl.ubnt.com/unifi/firmware/USAGGPRO/6.5.32.14509/US.bcm5617x_6.5.32+14509.230207.0924.bin>) |
+| 2023-01-05 | 6.4.18 | 3280 | [Notes](<https://community.ui.com/releases/75009803-7d15-4f94-ba2e-e6d3764da54b>) | [US.bcm5617x_6.4.18+14328.221213.1321.bin](<https://dl.ubnt.com/unifi/firmware/USAGGPRO/6.4.18.14328/US.bcm5617x_6.4.18+14328.221213.1321.bin>) |
+| 2022-10-03 | 6.3.13 | 3209 | [Notes](<https://community.ui.com/releases/7bde49e8-390c-4468-a223-8360d75dc63f>) | [US.bcm5617x_6.3.13+14104.220902.0945.bin](<https://dl.ubnt.com/unifi/firmware/USAGGPRO/6.3.13.14104/US.bcm5617x_6.3.13+14104.220902.0945.bin>) |
+| 2022-08-31 | 6.3.11 | 3180 | [Notes](<https://community.ui.com/releases/6f1ae59f-dafe-4651-a2e9-4524f3990376>) | [US.bcm5617x_6.3.11+14082.220812.0922.bin](<https://dl.ubnt.com/unifi/firmware/USAGGPRO/6.3.11.14082/US.bcm5617x_6.3.11+14082.220812.0922.bin>) |
+| 2022-04-25 | 6.2.14 | 3072 | [Notes](<https://community.ui.com/releases/a948d474-2c08-4d4d-a81e-9ff144fd9b4d>) | [US.bcm5617x_6.2.14+13855.220408.1445.bin](<https://dl.ubnt.com/unifi/firmware/USAGGPRO/6.2.14.13855/US.bcm5617x_6.2.14+13855.220408.1445.bin>) |
+| 2022-03-30 | 6.2.11 | 3048 | [Notes](<https://community.ui.com/releases/USW-Firmware-6-2-11/e036810f-5853-4ee5-afac-78c9d93b9ddd>) | [US.bcm5617x_6.2.11+13822.220314.0747.bin](<https://dl.ubnt.com/unifi/firmware/USAGGPRO/6.2.11.13822/US.bcm5617x_6.2.11+13822.220314.0747.bin>) |
+| 2021-11-18 | 5.76.7 | 2959 | [Notes](<https://community.ui.com/releases/f7e1e857-d281-4067-ada8-f867533976aa>) | [US.bcm5617x_5.76.7+13442.211117.0720.bin](<https://dl.ubnt.com/unifi/firmware/USAGGPRO/5.76.7.13442/US.bcm5617x_5.76.7+13442.211117.0720.bin>) |
+| 2021-11-05 | 5.76.6 | 2929 | [Notes](<https://community.ui.com/releases/7d24a554-9604-43c2-87a8-5cb40fe2940f>) | [US.bcm5617x_5.76.6+13439.211029.1035.bin](<https://dl.ubnt.com/unifi/firmware/USAGGPRO/5.76.6.13439/US.bcm5617x_5.76.6+13439.211029.1035.bin>) |
+| 2021-07-15 | 5.64.8 | 2853 | [Notes](<https://community.ui.com/releases/USW-Firmware-5-64-8/c2f999a4-2135-4c9d-a9aa-075acf2c0547>) | [US.bcm5617x_5.64.8+13083.210706.1046.bin](<https://dl.ubnt.com/unifi/firmware/USAGGPRO/5.64.8.13083/US.bcm5617x_5.64.8+13083.210706.1046.bin>) |

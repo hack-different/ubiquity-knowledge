@@ -1,0 +1,24 @@
+# UCG-Fiber · Cloud Gateway Fiber
+
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ucg-fiber) · 2026-12-22
+
+| Published | Version | Release | Notes | File |
+| --- | --- | --- | --- | --- |
+| 2026-11-26 | 6.0.19 | 5018 | [Notes](<https://community.ui.com/releases/r/ucgf/6.0.19>) | [6f2e-UCGF-6.0.19-3ee992eb-17be-5eb0-99e9-a756eb76b19c.bin](<https://fw-download.ubnt.com/data/unifi-dream/6f2e-UCGF-6.0.19-3ee992eb-17be-5eb0-99e9-a756eb76b19c.bin>) |
+| 2026-11-10 | 6.0.17 | 4946 | [Notes](<https://community.ui.com/releases/r/ucgf/6.0.17>) | [b1d0-UCGF-6.0.17-282ac4ec-5a77-4e25-81be-db42a151fe45.bin](<https://fw-download.ubnt.com/data/unifi-dream/b1d0-UCGF-6.0.17-282ac4ec-5a77-4e25-81be-db42a151fe45.bin>) |
+| 2026-11-04 | 5.1.35 | 4920 | [Notes](<https://community.ui.com/releases/r/ucgf/5.1.35>) | [14e2-UCGF-5.1.35-93aded3f-08cd-4361-99c5-b53e7fe134dd.bin](<https://fw-download.ubnt.com/data/unifi-dream/14e2-UCGF-5.1.35-93aded3f-08cd-4361-99c5-b53e7fe134dd.bin>) |
+| 2026-10-28 | 5.1.34 | 4902 | [Notes](<https://community.ui.com/releases/r/ucgf/5.1.34>) | [1f9a-UCGF-5.1.34-304b38f6-aaea-4122-888d-cfca35d11609.bin](<https://fw-download.ubnt.com/data/unifi-dream/1f9a-UCGF-5.1.34-304b38f6-aaea-4122-888d-cfca35d11609.bin>) |
+| 2026-09-10 | 5.1.33 | 4823 | [Notes](<https://community.ui.com/releases/r/ucgf/5.1.33>) | [fe0a-UCGF-5.1.33-0014fdc3-c8d2-4e2b-8410-152c5fc3aa44.bin](<https://fw-download.ubnt.com/data/unifi-dream/fe0a-UCGF-5.1.33-0014fdc3-c8d2-4e2b-8410-152c5fc3aa44.bin>) |
+| 2026-08-24 | 5.1.31 | 4751 | [Notes](<https://community.ui.com/releases/r/ucgf/5.1.31>) | [0e28-UCGF-5.1.31-98fec72b-e1b2-4f87-8e04-01d712d35e0b.bin](<https://fw-download.ubnt.com/data/unifi-dream/0e28-UCGF-5.1.31-98fec72b-e1b2-4f87-8e04-01d712d35e0b.bin>) |
+| 2026-06-18 | 5.1.19 | 4648 | [Notes](<https://community.ui.com/releases/r/ucgf/5.1.19>) | [0b7a-UCGF-5.1.19-aa9acd86-1e16-479b-9a84-cf7e21e3662a.bin](<https://fw-download.ubnt.com/data/unifi-dream/0b7a-UCGF-5.1.19-aa9acd86-1e16-479b-9a84-cf7e21e3662a.bin>) |
+| 2026-06-03 | 5.1.15 | 4582 | [Notes](<https://community.ui.com/releases/r/ucgf/5.1.15>) | [0922-UCGF-5.1.15-a206cc66-22a9-4d2a-9cb5-2484e5333663.bin](<https://fw-download.ubnt.com/data/unifi-dream/0922-UCGF-5.1.15-a206cc66-22a9-4d2a-9cb5-2484e5333663.bin>) |
+| 2026-05-21 | 5.1.12 | 4550 | [Notes](<https://community.ui.com/releases/r/ucgf/5.1.12>) | [f1e6-UCGF-5.1.12-7f0e2939-dc57-4196-8895-3dc2cc531ad5.bin](<https://fw-download.ubnt.com/data/unifi-dream/f1e6-UCGF-5.1.12-7f0e2939-dc57-4196-8895-3dc2cc531ad5.bin>) |
+| 2026-03-19 | 5.0.16 | 4413 | [Notes](<https://community.ui.com/releases/r/ucgf/5.0.16>) | [ca3a-UCGF-5.0.16-109206e5-e71e-4be4-b9c8-a4d4ae2ac799.bin](<https://fw-download.ubnt.com/data/unifi-dream/ca3a-UCGF-5.0.16-109206e5-e71e-4be4-b9c8-a4d4ae2ac799.bin>) |
+| 2026-02-09 | 5.0.12 | 4349 | [Notes](<https://community.ui.com/releases/r/ucgf/5.0.12>) | [912c-UCGF-5.0.12-9dc17554-ef3b-44e4-b324-7c0ee4a87fe9.bin](<https://fw-download.ubnt.com/data/unifi-dream/912c-UCGF-5.0.12-9dc17554-ef3b-44e4-b324-7c0ee4a87fe9.bin>) |
+| 2025-11-27 | 4.4.9 | 4249 | [Notes](<https://community.ui.com/releases/r/ucgf/4.4.9>) | [21fd-UCGF-4.4.9-fd3c2db0-00c1-49f2-bc6e-4fefe380a9f1.bin](<https://fw-download.ubnt.com/data/unifi-dream/21fd-UCGF-4.4.9-fd3c2db0-00c1-49f2-bc6e-4fefe380a9f1.bin>) |
+| 2025-11-12 | 4.4.7 | 4235 | [Notes](<https://community.ui.com/releases/r/ucgf/4.4.7>) | [756d-UCGF-4.4.7-0e647014-1c35-4587-90a0-4587fddf5074.bin](<https://fw-download.ubnt.com/data/unifi-dream/756d-UCGF-4.4.7-0e647014-1c35-4587-90a0-4587fddf5074.bin>) |
+| 2025-08-04 | 4.3.9 | 4092 | [Notes](<https://community.ui.com/releases/r/ucg/4.3.9>) | [2643-UCGF-4.3.9-52bc2af7-b3ec-403f-8060-44096312aad4.bin](<https://fw-download.ubnt.com/data/unifi-dream/2643-UCGF-4.3.9-52bc2af7-b3ec-403f-8060-44096312aad4.bin>) |
+| 2025-07-16 | 4.3.6 | 4060 | [Notes](<https://community.ui.com/releases/r/ucg/4.3.6>) | [bbcb-UCGF-4.3.6-d06225ef-17cd-487e-b9ca-8302c30608d2.bin](<https://fw-download.ubnt.com/data/unifi-dream/bbcb-UCGF-4.3.6-d06225ef-17cd-487e-b9ca-8302c30608d2.bin>) |
+| 2025-05-22 | 4.2.12 | 3994 | [Notes](<https://community.ui.com/releases/r/ucg/4.2.12>) | [47e4-UCGF-4.2.12-d6d4bee0-c27c-4a77-a2ed-6137e44a183c.bin](<https://fw-download.ubnt.com/data/unifi-dream/47e4-UCGF-4.2.12-d6d4bee0-c27c-4a77-a2ed-6137e44a183c.bin>) |
+| 2025-04-14 | 4.1.22 | 3948 | [Notes](<https://community.ui.com/releases/r/ucg/4.1.22>) | [9b7d-UCGF-4.1.22-ba293e6b-d895-48cd-821f-a6137635e0c3.bin](<https://fw-download.ubnt.com/data/unifi-dream/9b7d-UCGF-4.1.22-ba293e6b-d895-48cd-821f-a6137635e0c3.bin>) |
+| 2025-02-26 | 4.1.16 | 3917 | [Notes](<https://community.ui.com/releases/r/ucg/4.1.16>) | [0fea-UCGF-4.1.16-6da94b22-0398-4e7e-bb04-e9b5efefc778.bin](<https://fw-download.ubnt.com/data/unifi-dream/0fea-UCGF-4.1.16-6da94b22-0398-4e7e-bb04-e9b5efefc778.bin>) |

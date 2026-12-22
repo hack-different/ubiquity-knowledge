@@ -1,0 +1,550 @@
+slug,model,name,family,category,source,listings,latest,published
+acb-ac,ACB-AC,airCube Home WiFi AP,Accessories,,https://ui.com/download/software/acb-ac,23,2.8.15,2026-10-23
+acb-isp,ACB-ISP,airCube ISP AP,Accessories,,https://ui.com/download/software/acb-isp,23,2.8.15,2026-10-23
+af-11,AF-11,airFiber 11,airFiber®,,https://ui.com/download/software/af-11,10,v4.1.0,2020-03-24
+af-11fx,AF-11FX,airFiber® AF-11FX,airFiber®,,https://ui.com/download/software/af-11fx,10,v4.1.0,2020-03-24
+af-11g35,AF-11G35,"airFiber X Antenna 11GHz, 35dBi",airFiber®,,https://ui.com/download/software/af-11g35,0,,
+af-2g24-s45,AF-2G24-S45,"airFiber X 2.4 GHz, 24 dBi, Slant 45",airFiber®,,https://ui.com/download/software/af-2g24-s45,0,,
+af-2x,AF-2X,airFiber 2X,airFiber®,,https://ui.com/download/software/af-2x,11,v4.1.0,2020-03-24
+af-3g26-s45,AF-3G26-S45,"airFiber 3 GHz, 26 dBi Slant 45",airFiber®,,https://ui.com/download/software/af-3g26-s45,0,,
+af-3x,AF-3X,airFiber 3 GHz Radio,airFiber®,,https://ui.com/download/software/af-3x,11,v4.1.0,2020-03-24
+af-4x,AF-4X,airFiber 4X,airFiber®,,https://ui.com/download/software/af-4x,9,v4.1.0,2020-03-24
+af-5g23-s45,AF-5G23-S45,"airFiber 5 GHz, 23 dBi, Slant 45",airFiber®,,https://ui.com/download/software/af-5g23-s45,0,,
+af-5g30-s45,AF-5G30-S45,"airFiber 5 GHz, 30 dBi, Slant 45",airFiber®,,https://ui.com/download/software/af-5g30-s45,0,,
+af-5g34-s45,AF-5G34-S45,"airFiber X 5 GHz, 34 dBi, Slant 45",airFiber®,,https://ui.com/download/software/af-5g34-s45,0,,
+af5x,AF-5X,"airFiber 5X PoE Injector, 24VDC, 24W",airFiber®,,https://ui.com/download/software/af5x,14,v4.1.0,2020-03-24
+af-5xhd,AF-5XHD,airFiber 5XHD,airFiber®,,https://ui.com/download/software/af-5xhd,14,1.5.7,2026-10-12
+af-mpx4,AF-MPx4,airFiber 4x4 MIMO Multiplexer,airFiber®,,https://ui.com/download/software/af-mpx4,0,,
+af-mpx8,AF-MPx8,airFiber 8x8 MIMO Multiplexer,airFiber®,,https://ui.com/download/software/af-mpx8,0,,
+af24,AF24,24GHz Point-to-Point Gigabit Radio,airFiber®,,https://ui.com/download/software/af24,16,v4.1.0,2020-03-24
+af24hd,AF24HD,airFiber 24 Hi-Density,airFiber®,,https://ui.com/download/software/af24hd,13,v4.1.0,2020-03-24
+af5,AF5,5 GHz Point-to-Point Gigabit Radio,airFiber®,,https://ui.com/download/software/af5,14,v4.1.0,2020-03-24
+af5u,AF5U,5 GHz Point-to-Point Gigabit Radio,airFiber®,,https://ui.com/download/software/af5u,14,v4.1.0,2020-03-24
+af60,AF60,airFiber 60,airFiber®,AIRFIBER,https://ui.com/download/software/af60,14,2.6.8,2025-12-17
+af60-hd,AF60-HD,airFiber 60 HD,airFiber®,AIRFIBER,https://ui.com/download/software/af60-hd,12,1.2.5,2026-09-17
+af60-lr,AF60-LR,airFiber 60 Long-Range,airFiber®,AIRFIBER,https://ui.com/download/software/af60-lr,13,2.6.8,2025-12-17
+af60-xg,AF60-XG,airFiber 60 XG,airFiber®,AIRFIBER,https://ui.com/download/software/af60-xg,12,1.2.5,2026-09-17
+af60-xr,AF60-XR,airFiber 60 Xtreme-Range,airFiber®,AIRFIBER,https://ui.com/download/software/af60-xr,6,2.0.1,2025-09-29
+ag-2g16-xm,AG-2G16,AirGrid M2 (XM),airMax M,AIRMAX,https://ui.com/download/software/ag-2g16-xm,12,6.3.26,2026-09-11
+ag-2g20-xm,AG-2G20,AirGrid M2 (XM),airMax M,AIRMAX,https://ui.com/download/software/ag-2g20-xm,12,6.3.26,2026-09-11
+ag-5g23-xm,AG-5G23,AirGrid M5 (XM),airMax M,AIRMAX,https://ui.com/download/software/ag-5g23-xm,12,6.3.26,2026-09-11
+ag-5g27-xm,AG-5G27,AirGrid M5 (XM),airMax M,AIRMAX,https://ui.com/download/software/ag-5g27-xm,12,6.3.26,2026-09-11
+aghp2g16-xm,AG-HP-2G16,AirGrid M2 HP (XM),airMax M,AIRMAX,https://ui.com/download/software/aghp2g16-xm,34,6.3.26,2026-09-11
+aghp2g20-xm,AG-HP-2G20,AirGrid M2 HP (XM),airMax M,AIRMAX,https://ui.com/download/software/aghp2g20-xm,34,6.3.26,2026-09-11
+ag-hp-5g23-xw,AG-HP-5G23,AirGrid M5 HP (XW),airMax M,AIRMAX,https://ui.com/download/software/ag-hp-5g23-xw,33,6.3.26,2026-09-11
+aghp5g23-xm,AG-HP-5G23,AirGrid M5 HP (XM),airMax M,AIRMAX,https://ui.com/download/software/aghp5g23-xm,34,6.3.26,2026-09-11
+ag-hp-5g27-xw,AG-HP-5G27,AirGrid M5 HP (XW),airMax M,AIRMAX,https://ui.com/download/software/ag-hp-5g27-xw,33,6.3.26,2026-09-11
+aghp5g27-xm,AG-HP-5G27,AirGrid M5 HP (XM),airMax M,AIRMAX,https://ui.com/download/software/aghp5g27-xm,34,6.3.26,2026-09-11
+aircam,airCam™,airCam,airVision®,,https://ui.com/download/software/aircam,3,,2016-03-04
+aircam-dome,airCam™ Dome,airCam Dome,airVision®,,https://ui.com/download/software/aircam-dome,3,,2016-03-04
+aircam-mini,airCam™ Mini,airCam Mini,airVision®,,https://ui.com/download/software/aircam-mini,3,,2016-03-04
+airgrid-m,airGrid M,AirGrid M (XM),airMax M,AIRMAX,https://ui.com/download/software/airgrid-m,34,6.3.26,2026-09-11
+airgrid-m2,airGrid M2,AirGrid M2 (XM),airMax M,AIRMAX,https://ui.com/download/software/airgrid-m2,34,6.3.26,2026-09-11
+airgrid-m5,airGrid M5,AirGrid M5 (XM),airMax M,AIRMAX,https://ui.com/download/software/airgrid-m5,34,6.3.26,2026-09-11
+am2g15120,AM-2G15-120,"airMAX 2.4 GHz, 15 dBi, 120º Sector",airMAX®,,https://ui.com/download/software/am2g15120,0,,
+am2g1690,AM-2G16-90,"airMAX 2.4 GHz, 16 dBi, 90º Sector",airMAX®,,https://ui.com/download/software/am2g1690,0,,
+am3g18120,AM-3G18-120,3 GHz 2x2 MIMO BaseStation Sector Antenna,airMAX®,,https://ui.com/download/software/am3g18120,0,,
+am-5ac21-60,AM-5AC21-60,"airMAX AC 5 GHz, 21 dBi, 60º Sector",airMAX®,,https://ui.com/download/software/am-5ac21-60,0,,
+am-5ac22-45,AM-5AC22-45,"airMAX AC 5 GHz, 22 dBi, 45º Sector",airMAX®,,https://ui.com/download/software/am-5ac22-45,0,,
+am5g16120,AM-5G16-120,"airMAX 5 GHz, 16 dBi, 120º Sector",airMAX®,,https://ui.com/download/software/am5g16120,0,,
+am5g1790,AM-5G17-90,"airMAX 5 GHz, 17 dBi, 90º Sector",airMAX®,,https://ui.com/download/software/am5g1790,0,,
+am5g19120,AM-5G19-120,"airMAX 5 GHz, 19 dBi, 120º Sector",airMAX®,,https://ui.com/download/software/am5g19120,0,,
+am5g2090,AM-5G20-90,"airMAX 5 GHz, 20 dBi, 90º Sector",airMAX®,,https://ui.com/download/software/am5g2090,0,,
+am9m13,AM-9M13,900 MHz 2x2 MIMO BaseStation Sector Antenna,airMAX®,,https://ui.com/download/software/am9m13,0,,
+ammv5gti,AM-M-V5G-Ti,5 GHz Mid-Gain Variable Beamwidth Antenna,airMAX®,,https://ui.com/download/software/ammv5gti,0,,
+amv2gti,AM-V2G-Ti,2.4 GHz Variable Beamwidth Antenna,airMAX®,,https://ui.com/download/software/amv2gti,0,,
+amv5gti,AM-V5G-Ti,5 GHz Variable Beamwidth Antenna,airMAX®,,https://ui.com/download/software/amv5gti,0,,
+amo2g10,AMO-2G10,"airMAX 2.4 GHz, 10 dBi, Omni",airMAX®,,https://ui.com/download/software/amo2g10,0,,
+amo2g13,AMO-2G13,"airMAX 2.4 GHz, 13 dBi, Omni",airMAX®,,https://ui.com/download/software/amo2g13,0,,
+amo3g12,AMO-3G12,3 GHz 2x2 MIMO Omni Antenna,airMAX®,,https://ui.com/download/software/amo3g12,0,,
+amo5g10,AMO-5G10,"airMAX 5 GHz, 10 dBi, Omni",airMAX®,,https://ui.com/download/software/amo5g10,0,,
+amo5g13,AMO-5G13,"airMAX 5 GHz, 13 dBi, Omni",airMAX®,,https://ui.com/download/software/amo5g13,0,,
+amy9m16,AMY-9M16,900 MHz 2x2 MIMO High-Gain Antenna,airMAX®,,https://ui.com/download/software/amy9m16,0,,
+ap-5ac-90-hd,AP-5AC-90-HD,airPRISM 3x30° HD Sector,airMAX®,,https://ui.com/download/software/ap-5ac-90-hd,0,,
+ar-xm,AR,AirRouter (XM),airMax M,AIRMAX,https://ui.com/download/software/ar-xm,34,6.3.26,2026-09-11
+arhp-xm,AR-HP,AirRouter HP (XM),airMax M,AIRMAX,https://ui.com/download/software/arhp-xm,34,6.3.26,2026-09-11
+b-db-ac,B-DB-AC,airMAX Bullet AC,airMAX®,,https://ui.com/download/software/b-db-ac,25,8.7.25,2026-08-06
+bm2-ti-xw,BM2-Ti,Bullet M2 Titanium (XW),airMax M,AIRMAX,https://ui.com/download/software/bm2-ti-xw,33,6.3.26,2026-09-11
+bm2-ti-xm,BM2-Ti,Bullet M2 Titanium (XM),airMax M,AIRMAX,https://ui.com/download/software/bm2-ti-xm,34,6.3.26,2026-09-11
+bm2hp-xw,BM2HP,Bullet M2 (XW),airMax M,AIRMAX,https://ui.com/download/software/bm2hp-xw,33,6.3.26,2026-09-11
+bm2hp-xm,BM2HP,Bullet M2 (XM),airMax M,AIRMAX,https://ui.com/download/software/bm2hp-xm,34,6.3.26,2026-09-11
+bm5-ti-xw,BM5-Ti,Bullet M5 Titanium (XW),airMax M,AIRMAX,https://ui.com/download/software/bm5-ti-xw,33,6.3.26,2026-09-11
+bm5-ti-xm,BM5-Ti,Bullet M5 Titanium (XM),airMax M,AIRMAX,https://ui.com/download/software/bm5-ti-xm,34,6.3.26,2026-09-11
+bm5hp-xw,BM5HP,Bullet M5 (XW),airMax M,AIRMAX,https://ui.com/download/software/bm5hp-xw,33,6.3.26,2026-09-11
+bm5hp-xm,BM5HP,Bullet M5 (XM),airMax M,AIRMAX,https://ui.com/download/software/bm5hp-xm,34,6.3.26,2026-09-11
+bullet-2-hp,Bullet 2 HP,Bullet 2 HP,airMAX®,,https://ui.com/download/software/bullet-2-hp,1,v4.0.4,2015-07-27
+bullet-5,Bullet 5,Bullet 5,airMAX®,,https://ui.com/download/software/bullet-5,1,v4.0.4,2015-07-27
+bullet-m,Bullet M,Bullet M,airMAX®,,https://ui.com/download/software/bullet-m,0,,
+bulletac-ip67,BulletAC-IP67,airMAX Bullet AC IP67,airMAX®,,https://ui.com/download/software/bulletac-ip67,22,8.7.25,2026-08-06
+ck-enterprise,CK-Enterprise,Cloud Key Enterprise,UniFi®,,https://ui.com/download/software/ck-enterprise,29,6.1.7,2026-12-08
+ckg2-rm,CKG2-RM,Cloud Key Rack Mount,UniFi®,,https://ui.com/download/software/ckg2-rm,0,,
+e7,E7,E7,UniFi®,ACCESS_POINT,https://ui.com/download/software/e7,13,8.8.16,2026-12-08
+e7-audience,E7-Audience,E7 Audience,UniFi®,ACCESS_POINT,https://ui.com/download/software/e7-audience,11,8.8.16,2026-12-08
+e7-campus,E7-Campus,E7 Campus,UniFi®,ACCESS_POINT,https://ui.com/download/software/e7-campus,11,8.8.16,2026-12-08
+eav-bridge,EAV-Bridge,EAV Bridge,UniFi® Switching,SWITCH,https://ui.com/download/software/eav-bridge,6,1.0.117,2026-11-10
+eav-fiber,EAV-Fiber,EAV Fiber,UniFi® Switching,SWITCH,https://ui.com/download/software/eav-fiber,3,7.6.11,2026-11-23
+eav-xg-24-poe,EAV-XG-24-PoE,EAV XG 24 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/eav-xg-24-poe,3,7.6.11,2026-11-23
+ecs-24-poe,ECS-24-PoE,ECS 24 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/ecs-24-poe,7,7.6.11,2026-11-23
+ecs-24s,ECS-24S,ECS 24S,UniFi® Switching,SWITCH,https://ui.com/download/software/ecs-24s,1,7.4.119,2026-09-03
+ecs-24s-poe,ECS-24S-PoE,ECS 24S PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/ecs-24s-poe,1,7.4.119,2026-09-03
+ecs-48-poe,ECS-48-PoE,ECS 48 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/ecs-48-poe,7,7.6.11,2026-11-23
+ecs-48s,ECS-48S,ECS 48S,UniFi® Switching,SWITCH,https://ui.com/download/software/ecs-48s,1,7.4.119,2026-09-03
+ecs-48s-poe,ECS-48S-PoE,ECS 48S PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/ecs-48s-poe,1,7.4.119,2026-09-03
+ecs-aggregation,ECS-Aggregation,Enterprise Campus Aggregation,UniFi® Switching,SWITCH,https://ui.com/download/software/ecs-aggregation,7,4.0.4,2026-12-17
+ecs-core,ECS-Core,Enterprise Campus Core,UniFi® Switching,SWITCH,https://ui.com/download/software/ecs-core,3,4.0.4,2026-12-17
+ef-core,EF-Core,Enterprise Firewall Core,UniFi® Routing,CONSOLE,https://ui.com/download/software/ef-core,9,6.0.19,2026-11-26
+efg,EFG,Enterprise Fortress Gateway,UniFi® Routing,CONSOLE,https://ui.com/download/software/efg,21,6.0.19,2026-11-26
+enas,ENAS,ENAS,UniFi®,CONSOLE,https://ui.com/download/software/enas,8,6.0.20,2026-12-02
+envr,ENVR,Enterprise Network Video Recorder,UniFi® Protect,,https://ui.com/download/software/envr,23,6.1.7,2026-12-08
+envr-core,ENVR-Core,Enterprise Network Video Recorder Core,UniFi® Protect,CONSOLE,https://ui.com/download/software/envr-core,12,6.1.7,2026-12-08
+ep24v72w,EP-24V-72W,EdgePower Supply,Accessories,,https://ui.com/download/software/ep24v72w,14,1.14.0,2025-07-30
+ep-54v-150w,EP-54V-150W,EdgePower Supply,Accessories,,https://ui.com/download/software/ep-54v-150w,14,1.14.0,2025-07-30
+ep-54v-72w,EP-54V-72W,EdgePower Supply,Accessories,,https://ui.com/download/software/ep-54v-72w,13,1.14.0,2025-07-30
+ep-r6,EP-R6,EdgePoint R6,EdgeMAX®,,https://ui.com/download/software/ep-r6,32,3.0.1,2025-10-30
+ep-r8,EP-R8,EdgePoint R8,EdgeMAX®,,https://ui.com/download/software/ep-r8,34,3.0.1,2025-10-30
+ep-s16,EP-S16,EdgePoint S16,EdgeMAX®,,https://ui.com/download/software/ep-s16,39,1.12.2,2026-06-05
+er-10x,ER-10X,EdgeRouter 10X,EdgeMAX®,,https://ui.com/download/software/er-10x,13,3.0.1,2025-10-30
+er-12,ER-12,EdgeRouter 12,EdgeMAX®,,https://ui.com/download/software/er-12,22,3.0.1,2025-10-30
+er-12p,ER-12P,EdgeRouter 12P,EdgeMAX®,,https://ui.com/download/software/er-12p,14,3.0.1,2025-10-30
+er-4,ER-4,EdgeRouter 4,EdgeMAX®,,https://ui.com/download/software/er-4,26,3.0.1,2025-10-30
+er-6p,ER-6P,EdgeRouter 6 PoE,EdgeMAX®,,https://ui.com/download/software/er-6p,26,3.0.1,2025-10-30
+er8,ER-8,EdgeRouter 8,EdgeMAX®,,https://ui.com/download/software/er8,40,3.0.1,2025-10-30
+er-8-xg,ER-8-XG,EdgeRouter Infinity,EdgeMAX®,,https://ui.com/download/software/er-8-xg,30,3.0.1,2025-10-30
+er-x,ER-X,EdgeRouter X,EdgeMAX®,,https://ui.com/download/software/er-x,36,3.0.1,2025-10-30
+er-x-sfp,ER-X-SFP,EdgeRouter X SFP,EdgeMAX®,,https://ui.com/download/software/er-x-sfp,36,3.0.1,2025-10-30
+erlite3,ERLite-3,3-Port EdgeRouter Lite,EdgeMAX®,,https://ui.com/download/software/erlite3,44,3.0.1,2025-10-30
+erpoe5,ERPoe-5,5-Port EdgeRouter PoE,EdgeMAX®,,https://ui.com/download/software/erpoe5,42,3.0.1,2025-10-30
+erpro8,ERPro-8,8-Port EdgeRouter PRO,EdgeMAX®,,https://ui.com/download/software/erpro8,40,3.0.1,2025-10-30
+es-10x,ES-10X,EdgeSwitch 10X,EdgeMAX®,,https://ui.com/download/software/es-10x,21,1.12.2,2026-12-04
+es-10xp,ES-10XP,EdgeSwitch 10XP,EdgeMAX®,,https://ui.com/download/software/es-10xp,21,1.12.2,2026-12-04
+es-12f,ES-12F,EdgeSwitch 12F,EdgeMAX®,,https://ui.com/download/software/es-12f,39,1.12.2,2026-06-05
+es-16-150w,ES-16-150W,EdgeSwitch PoE 16 (150W),EdgeMAX®,,https://ui.com/download/software/es-16-150w,41,1.12.2,2026-06-05
+es-16-xg,ES-16-XG,EdgeSwitch 16 XG,EdgeMAX®,,https://ui.com/download/software/es-16-xg,37,1.12.2,2026-06-05
+es-16xp,ES-16XP,EdgeSwitch 16XP,EdgeMAX®,,https://ui.com/download/software/es-16xp,6,2.4.1,2026-08-25
+es-18x,ES-18X,EdgeSwitch 18X,EdgeMAX®,,https://ui.com/download/software/es-18x,12,1.12.2,2026-12-04
+es-24-250w,ES-24-250W,EdgeSwitch 24 PoE (250W),EdgeMAX®,,https://ui.com/download/software/es-24-250w,42,1.12.2,2026-06-05
+es-24-500w,ES-24-500W,EdgeSwitch PoE 24 (500W),EdgeMAX®,,https://ui.com/download/software/es-24-500w,42,1.12.2,2026-06-05
+es-24-lite,ES-24-LITE,EdgeSwitch 24 Lite,EdgeMAX®,,https://ui.com/download/software/es-24-lite,42,1.12.2,2026-06-05
+es-48-500w,ES-48-500W,EdgeSwitch 48 PoE (500W),EdgeMAX®,,https://ui.com/download/software/es-48-500w,42,1.12.2,2026-06-05
+es-48-750w,ES-48-750W,EdgeSwitch PoE 48 (750W),EdgeMAX®,,https://ui.com/download/software/es-48-750w,42,1.12.2,2026-06-05
+es-48-lite,ES-48-LITE,EdgeSwitch 48 Lite,EdgeMAX®,,https://ui.com/download/software/es-48-lite,42,1.12.2,2026-06-05
+es-5xp,ES-5XP,EdgeSwitch 5XP,EdgeMAX®,,https://ui.com/download/software/es-5xp,6,2.4.1,2026-08-25
+es-8-150w,ES-8-150W,EdgeSwitch 8 PoE,EdgeMAX®,,https://ui.com/download/software/es-8-150w,38,1.12.2,2026-06-05
+es-8xp,ES-8XP,EdgeSwitch 8XP,EdgeMAX®,,https://ui.com/download/software/es-8xp,6,2.4.1,2026-08-25
+eth-sp,ETH-SP,Ethernet Surge Protector,Accessories,,https://ui.com/download/software/eth-sp,0,,
+eth-sp-g2,ETH-SP-G2,Ethernet Surge Protector,Accessories,,https://ui.com/download/software/eth-sp-g2,0,,
+f-poe-g2,F-POE-G2,Optical Data Transport,Accessories,,https://ui.com/download/software/f-poe-g2,0,,
+fc-sm-100,FC-SM-100,FiberCable,Accessories,,https://ui.com/download/software/fc-sm-100,0,,
+fc-sm-200,FC-SM-200,FiberCable,Accessories,,https://ui.com/download/software/fc-sm-200,0,,
+fc-sm-300,FC-SM-300,FiberCable,Accessories,,https://ui.com/download/software/fc-sm-300,0,,
+fiber-cable,Fiber Cable,uf-mm-10g,Accessories,,https://ui.com/download/software/fiber-cable,0,,
+gbe,GBE,airMAX GigaBeam,airMAX®,AIRMAX,https://ui.com/download/software/gbe,12,1.5.1,2025-07-25
+horn-5-30,Horn-5-30,airMAX PrismStation Horn,airMAX®,,https://ui.com/download/software/horn-5-30,0,,
+horn-5-45,Horn-5-45,airMAX PrismStation Horn,airMAX®,,https://ui.com/download/software/horn-5-45,0,,
+horn-5-60,Horn-5-60,airMAX PrismStation Horn,airMAX®,,https://ui.com/download/software/horn-5-60,0,,
+horn-5-90,Horn-5-90,airMAX PrismStation Horn,airMAX®,,https://ui.com/download/software/horn-5-90,0,,
+ins-3af-i-g,INS-3AF-I-G,Instant Indoor PoE Converter,Accessories,,https://ui.com/download/software/ins-3af-i-g,0,,
+ins-3af-o-g,INS-3AF-O-G,Instant Outdoor PoE Converter,Accessories,,https://ui.com/download/software/ins-3af-o-g,0,,
+ins-3af-usb,INS-3AF-USB,Instant PoE to USB Converter,Accessories,,https://ui.com/download/software/ins-3af-usb,0,,
+ins-8023af-i,INS-8023AF-I,Indoor Instant 802.3af Adapter,Accessories,,https://ui.com/download/software/ins-8023af-i,0,,
+ins8023afo,INS-8023AF-O,Instant Outdoor PoE Adapter,Accessories,,https://ui.com/download/software/ins8023afo,0,,
+is-5ac,IS-5AC,airMAX IsoStation 5AC,airMAX®,,https://ui.com/download/software/is-5ac,37,8.7.25,2026-08-06
+is-m5,IS-M5,IsoStation M5 (XW),airMax M,AIRMAX,https://ui.com/download/software/is-m5,33,6.3.26,2026-09-11
+isobeam620,ISO-BEAM-620,IsoBeam™,airMAX®,,https://ui.com/download/software/isobeam620,0,,
+lap-120,LAP-120,airMAX Lite AP AC,airMAX®,,https://ui.com/download/software/lap-120,39,8.7.25,2026-08-06
+lap-gps,LAP-GPS,airMAX Lite AP GPS,airMAX®,,https://ui.com/download/software/lap-gps,24,8.7.25,2026-08-06
+lbe-5ac-23,LBE-5AC-23,LiteBeam 5AC,airMAX®,,https://ui.com/download/software/lbe-5ac-23,39,8.7.25,2026-08-06
+lbe-5ac-gen2,LBE-5AC-Gen2,airMAX LiteBeam 5AC,airMAX®,,https://ui.com/download/software/lbe-5ac-gen2,37,8.7.25,2026-08-06
+lbe-5ac-lr,LBE-5AC-LR,airMAX LiteBeam 5AC Long-Range,airMAX®,,https://ui.com/download/software/lbe-5ac-lr,23,8.7.25,2026-08-06
+lbe-5ac-xr,LBE-5AC-XR,airMAX LiteBeam 5AC Extreme-Range,airMAX®,,https://ui.com/download/software/lbe-5ac-xr,1,8.7.25,2026-08-06
+lbe-m5-23,LBE-M5-23,LiteBeam M5 (XW),airMax M,AIRMAX,https://ui.com/download/software/lbe-m5-23,33,6.3.26,2026-09-11
+litestation-m5,LiteStation M5,LiteStation M5 (XM),airMax M,AIRMAX,https://ui.com/download/software/litestation-m5,34,6.3.26,2026-09-11
+loco5ac,Loco5AC/NS-5ACL,airMAX NanoStation 5AC Loco,airMAX®,,https://ui.com/download/software/loco5ac,37,8.7.25,2026-08-06
+locom2-xw,locoM2,NanoStation loco M2 (XW),airMax M,AIRMAX,https://ui.com/download/software/locom2-xw,33,6.3.26,2026-09-11
+locom2-xm,locoM2,NanoStation loco M2 (XM),airMax M,AIRMAX,https://ui.com/download/software/locom2-xm,34,6.3.26,2026-09-11
+locom5-xw,locoM5,NanoStation loco M5 (XW),airMax M,AIRMAX,https://ui.com/download/software/locom5-xw,33,6.3.26,2026-09-11
+locom5-xm,locoM5,NanoStation loco M5 (XM),airMax M,AIRMAX,https://ui.com/download/software/locom5-xm,34,6.3.26,2026-09-11
+locom9-xm,locoM9,NanoStation loco M900 (XM),airMax M,AIRMAX,https://ui.com/download/software/locom9-xm,34,6.3.26,2026-09-11
+ls2,LS2,IsoStation2,airMAX®,,https://ui.com/download/software/ls2,1,v4.0.4,2015-07-27
+ls5,LS5,IsoStation5,airMAX®,,https://ui.com/download/software/ls5,1,v4.0.4,2015-07-27
+ltu-instant,LTU-Instant,LTU Instant,LTU™,,https://ui.com/download/software/ltu-instant,12,2.4.2,2026-10-12
+ltu-lite,LTU-Lite,LTU Lite,LTU™,,https://ui.com/download/software/ltu-lite,19,2.4.2,2026-10-12
+ltu-lr,LTU-LR,LTU Long-Range,LTU™,,https://ui.com/download/software/ltu-lr,19,2.4.2,2026-10-12
+ltu-pro,LTU-Pro,LTU Pro,LTU™,,https://ui.com/download/software/ltu-pro,19,2.4.2,2026-10-12
+ltu-rocket,LTU-Rocket,LTU Rocket,LTU™,,https://ui.com/download/software/ltu-rocket,13,2.4.2,2026-10-12
+ltu-xr,LTU-XR,LTU Extreme-Range,LTU™,,https://ui.com/download/software/ltu-xr,15,2.4.2,2026-10-12
+rocket-m2-xw,M2,Rocket M2 (XW),airMax M,AIRMAX,https://ui.com/download/software/rocket-m2-xw,33,6.3.26,2026-09-11
+rocket-m2-xm,M2,Rocket M2 (XM),airMax M,AIRMAX,https://ui.com/download/software/rocket-m2-xm,34,6.3.26,2026-09-11
+m2gps,M2GPS,RocketM2 GPS (XM),airMax M,AIRMAX,https://ui.com/download/software/m2gps,34,6.3.26,2026-09-11
+m3-xm,M3,Rocket M3 (XM),airMax M,AIRMAX,https://ui.com/download/software/m3-xm,34,6.3.26,2026-09-11
+M365-xm,M365,Rocket M365 (XM),airMax M,AIRMAX,https://ui.com/download/software/M365-xm,34,6.3.26,2026-09-11
+m365gps-xm,M365 GPS,Rocket M365 GPS (XM),airMax M,AIRMAX,https://ui.com/download/software/m365gps-xm,34,6.3.26,2026-09-11
+m5-xw,M5,Rocket M5 (XW),airMax M,AIRMAX,https://ui.com/download/software/m5-xw,33,6.3.26,2026-09-11
+m5-xm,M5,Rocket M5 (XM),airMax M,AIRMAX,https://ui.com/download/software/m5-xm,34,6.3.26,2026-09-11
+m5gps,M5GPS,RocketM5 GPS (XM),airMax M,AIRMAX,https://ui.com/download/software/m5gps,34,6.3.26,2026-09-11
+rocket-m6,M6,6 GHz 2x2 MIMO airMAX BaseStation,airMAX®,,https://ui.com/download/software/rocket-m6,17,v6.1.8,2018-09-26
+m900,M900,Rocket M900 (XM),airMax M,AIRMAX,https://ui.com/download/software/m900,25,6.3.26,2026-09-11
+md-5g37,MD-5G37,"airFiber 5 GHz, 37 dBi MonsterDish",airMAX®,,https://ui.com/download/software/md-5g37,0,,
+ministation2,MiniStation2,MiniStation 2,airMAX®,,https://ui.com/download/software/ministation2,1,v4.0.4,2015-07-27
+mpower,mPower,3-Port mFi Power Strip,mFi®,,https://ui.com/download/software/mpower,4,2.1.11,2015-04-16
+mpower-eu,mPower (EU),3-Port mFi Power Strip,mFi®,,https://ui.com/download/software/mpower-eu,4,2.1.11,2015-04-16
+mpower-mini,mPower mini,1-Port mFi Power Outlet,mFi®,,https://ui.com/download/software/mpower-mini,4,2.1.11,2015-04-16
+mpower-mini-eu,mPower mini (EU),1-Port mFi Power Outlet,mFi®,,https://ui.com/download/software/mpower-mini-eu,4,2.1.11,2015-04-16
+mpower-pro,mPower PRO,8-Port mFi Power Strip,mFi®,,https://ui.com/download/software/mpower-pro,4,2.1.11,2015-04-16
+mpower-pro-eu,mPower PRO (EU),6-Port mFi Power Strip,mFi®,,https://ui.com/download/software/mpower-pro-eu,4,2.1.11,2015-04-16
+n-sw,N-SW,NanoSwitch,Accessories,,https://ui.com/download/software/n-sw,0,,
+nanostation-mount,Nanostation Mount,NanoStation Window Mount,Accessories,,https://ui.com/download/software/nanostation-mount,0,,
+nb2g18-xm,NB-2G18,NanoBridge M2 (XM),airMax M,AIRMAX,https://ui.com/download/software/nb2g18-xm,34,6.3.26,2026-09-11
+nb5g22-xm,NB-5G22,NanoBridge M5 (XM),airMax M,AIRMAX,https://ui.com/download/software/nb5g22-xm,34,6.3.26,2026-09-11
+nb5g25-xm,NB-5G25,NanoBridge M5 (XM),airMax M,AIRMAX,https://ui.com/download/software/nb5g25-xm,34,6.3.26,2026-09-11
+nb-hp-2g18-xm,NB-HP-2G18,NanoBridge M2 HP (XM),airMax M,AIRMAX,https://ui.com/download/software/nb-hp-2g18-xm,12,6.3.26,2026-09-11
+nbe-2ac-13,NBE-2AC-13,airMAX NanoBeam 2AC,airMAX®,,https://ui.com/download/software/nbe-2ac-13,28,8.7.25,2026-08-06
+nbe-5ac-16,NBE-5AC-16,NanoBeam 5AC 16,airMAX®,,https://ui.com/download/software/nbe-5ac-16,30,8.7.25,2026-08-06
+nbe-5ac-19,NBE-5AC-19,NanoBeam AC,airMAX®,,https://ui.com/download/software/nbe-5ac-19,30,8.7.25,2026-08-06
+nbe-5ac-gen2,NBE-5AC-Gen2,airMAX NanoBeam 5AC,airMAX®,,https://ui.com/download/software/nbe-5ac-gen2,63,8.7.25,2026-08-06
+nbe-m2-13,NBE-M2-13,NanoBeam M2 13 (XW),airMax M,AIRMAX,https://ui.com/download/software/nbe-m2-13,33,6.3.26,2026-09-11
+nbe-m2-400,NBE-M2-400,NanoBeam M2 400 (XW),airMax M,AIRMAX,https://ui.com/download/software/nbe-m2-400,33,6.3.26,2026-09-11
+nbem516,NBE-M5-16,NanoBeam M5 16 (XW),airMax M,AIRMAX,https://ui.com/download/software/nbem516,33,6.3.26,2026-09-11
+nbem519,NBE-M5-19,NanoBeam M5 19 (XW),airMax M,AIRMAX,https://ui.com/download/software/nbem519,33,6.3.26,2026-09-11
+nbe-m5-300,NBE-M5-300,NanoBeam M5 300 (XW),airMax M,AIRMAX,https://ui.com/download/software/nbe-m5-300,33,6.3.26,2026-09-11
+nbe-m5-400,NBE-M5-400,airMAX NanoBeam M5 400,airMAX®,,https://ui.com/download/software/nbe-m5-400,0,,
+nbm3-xm,NBM3,NanoBridge M3 (XM),airMax M,AIRMAX,https://ui.com/download/software/nbm3-xm,34,6.3.26,2026-09-11
+nbm365-xm,NBM365,NanoBridge M365 (XM),airMax M,AIRMAX,https://ui.com/download/software/nbm365-xm,34,6.3.26,2026-09-11
+nbm9,NBM9,NanoBridge M (XM),airMax M,AIRMAX,https://ui.com/download/software/nbm9,34,6.3.26,2026-09-11
+bnm900-xm,NBM900,NanoBridge M900 (XM),airMax M,AIRMAX,https://ui.com/download/software/bnm900-xm,12,6.3.26,2026-09-11
+ns-5ac,NS-5AC,airMAX NanoStation 5AC,airMAX®,,https://ui.com/download/software/ns-5ac,27,8.7.25,2026-08-06
+nsm2-xw,NSM2,NanoStation M2 (XW),airMax M,AIRMAX,https://ui.com/download/software/nsm2-xw,33,6.3.26,2026-09-11
+nsm2-xm,NSM2,NanoStation M2 (XM),airMax M,AIRMAX,https://ui.com/download/software/nsm2-xm,34,6.3.26,2026-09-11
+nsm3-xm,NSM3,NanoStation M3 (XM),airMax M,AIRMAX,https://ui.com/download/software/nsm3-xm,34,6.3.26,2026-09-11
+nsm365-xm,NSM365,NanoStation M365 (XM),airMax M,AIRMAX,https://ui.com/download/software/nsm365-xm,34,6.3.26,2026-09-11
+nsm5-xw,NSM5,NanoStation M5 (XW),airMax M,AIRMAX,https://ui.com/download/software/nsm5-xw,33,6.3.26,2026-09-11
+nsm5-xm,NSM5,NanoStation M5 (XM),airMax M,AIRMAX,https://ui.com/download/software/nsm5-xm,34,6.3.26,2026-09-11
+pak-620,PAK-620,Precision Alignment Kit 620,Accessories,,https://ui.com/download/software/pak-620,0,,
+pbe-2ac-400,PBE-2AC-400,airMAX PowerBeam 2AC,airMAX®,,https://ui.com/download/software/pbe-2ac-400,28,8.7.25,2026-08-06
+pbe-5ac-300,PBE-5AC-300,5 GHz High-Performance airMAX ac Bridge,airMAX®,,https://ui.com/download/software/pbe-5ac-300,39,8.7.25,2026-08-06
+pbe-5ac-300-iso,PBE-5AC-300-ISO,airMAX PowerBeam 5AC 300 ISO,airMAX®,,https://ui.com/download/software/pbe-5ac-300-iso,39,8.7.25,2026-08-06
+pbe-5ac-400,PBE-5AC-400,5 GHz High-Performance airMAX ac Bridge,airMAX®,,https://ui.com/download/software/pbe-5ac-400,39,8.7.25,2026-08-06
+pbe-5ac-400-iso,PBE-5AC-400-ISO,airMAX PowerBeam 5AC 400 ISO,airMAX®,,https://ui.com/download/software/pbe-5ac-400-iso,39,8.7.25,2026-08-06
+pbe-5ac-500,PBE-5AC-500,airMAX PowerBeam 5AC 500,airMAX®,,https://ui.com/download/software/pbe-5ac-500,39,8.7.25,2026-08-06
+pbe-5ac-500-iso,PBE-5AC-500-ISO,PowerBeam 5AC 500 ISO,airMAX®,,https://ui.com/download/software/pbe-5ac-500-iso,39,8.7.25,2026-08-06
+pbe-5ac-620,PBE-5AC-620,airMAX PowerBeam 5AC 620,airMAX®,,https://ui.com/download/software/pbe-5ac-620,39,8.7.25,2026-08-06
+pbe-5ac-gen2,PBE-5AC-Gen2,airMAX PowerBeam 5AC,airMAX®,,https://ui.com/download/software/pbe-5ac-gen2,37,8.7.25,2026-08-06
+pbe-5ac-gen2-iso,PBE-5AC-ISO-Gen2,airMAX PowerBeam 5AC ISO,airMAX®,,https://ui.com/download/software/pbe-5ac-gen2-iso,11,8.7.25,2026-08-06
+pbe-m2-400,PBE-M2-400,PowerBeam M2 400 (XW),airMax M,AIRMAX,https://ui.com/download/software/pbe-m2-400,33,6.3.26,2026-09-11
+pbe-m5-300,PBE-M5-300,PowerBeam M5 300 (XW),airMax M,AIRMAX,https://ui.com/download/software/pbe-m5-300,33,6.3.26,2026-09-11
+pbe-m5-300-iso,PBE-M5-300-ISO,PowerBeam M5 300 ISO (XW),airMax M,AIRMAX,https://ui.com/download/software/pbe-m5-300-iso,33,6.3.26,2026-09-11
+pbe-m5-400,PBE-M5-400,PowerBeam M5 400 (XW),airMax M,AIRMAX,https://ui.com/download/software/pbe-m5-400,33,6.3.26,2026-09-11
+pbe-m5-400-iso,PBE-M5-400-ISO,PowerBeam M5 400 ISO (XW),airMax M,AIRMAX,https://ui.com/download/software/pbe-m5-400-iso,33,6.3.26,2026-09-11
+pbe-m5-620,PBE-M5-620,PowerBeam M5 (XW),airMax M,AIRMAX,https://ui.com/download/software/pbe-m5-620,33,6.3.26,2026-09-11
+pbm10-xm,PBM10,PowerBridge M10 (XM),airMax M,AIRMAX,https://ui.com/download/software/pbm10-xm,34,6.3.26,2026-09-11
+pbm3-xm,PBM3,PowerBridge M3 (XM),airMax M,AIRMAX,https://ui.com/download/software/pbm3-xm,33,6.3.26,2026-09-11
+pbm365-xm,PBM365,PowerBridge M365 (XM),airMax M,AIRMAX,https://ui.com/download/software/pbm365-xm,34,6.3.26,2026-09-11
+pbm5-xm,PBM5,PowerBridge M5 (XM),airMax M,AIRMAX,https://ui.com/download/software/pbm5-xm,34,6.3.26,2026-09-11
+picom2hp-xm,PICOM2HP,PicoStation M2 (XM),airMax M,AIRMAX,https://ui.com/download/software/picom2hp-xm,34,6.3.26,2026-09-11
+picostation2hp,PicoStation2HP,PicoStation2HP,airMAX®,,https://ui.com/download/software/picostation2hp,1,v4.0.4,2015-07-27
+picostation5,PicoStation5,PicoStation5,airMAX®,,https://ui.com/download/software/picostation5,1,v4.0.4,2015-07-27
+poe-15-12w,POE-15-12W,"PoE Injector, 15VDC, 12W",Accessories,,https://ui.com/download/software/poe-15-12w,0,,
+poe-24-12w,POE-24-12W,"PoE Injector, 24VDC, 12W",Accessories,,https://ui.com/download/software/poe-24-12w,0,,
+poe-24-12w-g,POE-24-12W-G,"PoE Injector, 24VDC, 12W, Gbit",Accessories,,https://ui.com/download/software/poe-24-12w-g,0,,
+poe-24-12w-g-wh,POE-24-12W-G-WH,"PoE Injector, 24VDC, 12W, Gbit",Accessories,,https://ui.com/download/software/poe-24-12w-g-wh,0,,
+poe-24-24w,POE-24-24W,"PoE Injector, 24VDC, 24W",Accessories,,https://ui.com/download/software/poe-24-24w,0,,
+poe-24-24w-g,POE-24-24W-G,"PoE Injector, 24VDC, 24W, Gbit",Accessories,,https://ui.com/download/software/poe-24-24w-g,0,,
+poe-24-24w-g-wh,POE-24-24W-G-WH,"PoE Injector, 24VDC, 24W, Gbit",Accessories,,https://ui.com/download/software/poe-24-24w-g-wh,0,,
+poe-24-24w-wh,POE-24-24W-WH,"PoE Injector, 24VDC, 24W",Accessories,,https://ui.com/download/software/poe-24-24w-wh,0,,
+poe-24-30w,POE-24-30W,"PoE Injector, 24VDC, 30W",Accessories,,https://ui.com/download/software/poe-24-30w,0,,
+poe-24-30w-g-wh,POE-24-30W-G-WH,"PoE Injector, 24VDC, 30W, Gbit",Accessories,,https://ui.com/download/software/poe-24-30w-g-wh,0,,
+poe-24-7w-g-wh,POE-24-7W-G-WH,"PoE Injector, 24VDC, 7W",Accessories,,https://ui.com/download/software/poe-24-7w-g-wh,0,,
+poe-24-af5x,POE-24-AF5X,"airFiber 5X PoE Injector, 24VDC, 24W",Accessories,,https://ui.com/download/software/poe-24-af5x,0,,
+poe-25-5w,POE-25-5W,"PoE Injector, 25VDC, 5W",Accessories,,https://ui.com/download/software/poe-25-5w,0,,
+poe-48-24w,POE-48-24W,"PoE Injector, 48VDC, 24W",Accessories,,https://ui.com/download/software/poe-48-24w,0,,
+poe-48-24w-g,POE-48-24W-G,"PoE Injector, 48VDC, 24W, Gbit",Accessories,,https://ui.com/download/software/poe-48-24w-g,0,,
+poe-48-24w-g-wh,POE-48-24W-G-WH,"PoE Injector, 48VDC, 24W, Gbit",Accessories,,https://ui.com/download/software/poe-48-24w-g-wh,0,,
+poe-48-24w-wh,POE-48-24W-WH,"PoE Injector, 48VDC, 24W",Accessories,,https://ui.com/download/software/poe-48-24w-wh,0,,
+poe-50-60w,POE-50-60W,PoE++ Adapter,Accessories,,https://ui.com/download/software/poe-50-60w,0,,
+poe-50-60w-wh,POE-50-60W-WH,poe-50-60w-wh,Accessories,,https://ui.com/download/software/poe-50-60w-wh,0,,
+poe-54-80w,POE-54-80W,"EdgePoint PoE Injector, 54VDC, 80W",Accessories,,https://ui.com/download/software/poe-54-80w,0,,
+power-ap-n-xm,Power AP N,PowerAP N (XM),airMax M,AIRMAX,https://ui.com/download/software/power-ap-n-xm,34,6.3.26,2026-09-11
+powerstation-2,PowerStation 2,Power Station 2,airMAX®,,https://ui.com/download/software/powerstation-2,1,v4.0.4,2015-07-27
+powerstation-5,PowerStation 5,Power Station 5,airMAX®,,https://ui.com/download/software/powerstation-5,1,v4.0.4,2015-07-27
+ps-5ac,PS-5AC,PrismStation,airMAX®,,https://ui.com/download/software/ps-5ac,37,8.7.25,2026-08-06
+r2ac-prism,R2AC-PRISM,airMAX Rocket Prism 2AC,airMAX®,,https://ui.com/download/software/r2ac-prism,29,8.7.25,2026-08-06
+r5-ac-prism,R5-AC-PRISM,Rocket ac Prism,airMAX®,,https://ui.com/download/software/r5-ac-prism,39,8.7.25,2026-08-06
+r5ac-lite,R5AC-Lite,airMAX Rocket AC Lite,airMAX®,,https://ui.com/download/software/r5ac-lite,39,8.7.25,2026-08-06
+r5ac-ptmp,R5AC-PTMP,Rocket5ac PtMP,airMAX®,,https://ui.com/download/software/r5ac-ptmp,39,8.7.25,2026-08-06
+r5ac-ptp,R5AC-PTP,5 GHz airMAX® ac Point-to-Point Backhaul,airMAX®,,https://ui.com/download/software/r5ac-ptp,39,8.7.25,2026-08-06
+rd2g24,RD-2G24,2.4 GHz airMAX 2x2 PtP Bridge Dish Antenna,airMAX®,,https://ui.com/download/software/rd2g24,0,,
+rd3g26,RD-3G26,3 GHz airMAX 2x2 PtP Bridge Dish Antenna,airMAX®,,https://ui.com/download/software/rd3g26,0,,
+rd5g30,RD-5G30,"airMAX AC 5 GHz, 30/34 dBi RocketDish",airMAX®,,https://ui.com/download/software/rd5g30,0,,
+rd5g30lw,RD-5G30-LW,RocketDish™ LiteWeight,airMAX®,,https://ui.com/download/software/rd5g30lw,0,,
+rd-5g31-ac,RD-5G31-AC,"airMAX AC 5 GHz, 31 dBi RocketDish",airMAX®,,https://ui.com/download/software/rd-5g31-ac,0,,
+rd5g34,RD-5G34,"airMAX AC 5 GHz, 30/34 dBi RocketDish",airMAX®,,https://ui.com/download/software/rd5g34,0,,
+rm2-xw,RM2,Rocket M2 (XW),airMax M,AIRMAX,https://ui.com/download/software/rm2-xw,33,6.3.26,2026-09-11
+rm2-xm,RM2,Rocket M2 (XM),airMax M,AIRMAX,https://ui.com/download/software/rm2-xm,12,6.3.26,2026-09-11
+rm2-gps-xm,RM2-GPS,Rocket M2 GPS (XM),airMax M,AIRMAX,https://ui.com/download/software/rm2-gps-xm,12,6.3.26,2026-09-11
+rm2-ti-ti,RM2-Ti,Rocket M2 Titanium (TI),airMax M,AIRMAX,https://ui.com/download/software/rm2-ti-ti,9,6.3.26,2026-09-11
+rm2-ti-xm,RM2-Ti,Rocket M2 Titanium (XM),airMax M,AIRMAX,https://ui.com/download/software/rm2-ti-xm,34,6.3.26,2026-09-11
+RM3-xm,RM3,Rocket M3 (XM),airMax M,AIRMAX,https://ui.com/download/software/RM3-xm,12,6.3.26,2026-09-11
+rm365-xm,RM365,Rocket M365 (XM),airMax M,AIRMAX,https://ui.com/download/software/rm365-xm,12,6.3.26,2026-09-11
+rm5-xw,RM5,Rocket M5 (XW),airMax M,AIRMAX,https://ui.com/download/software/rm5-xw,33,6.3.26,2026-09-11
+rm5-xm,RM5,Rocket M5 (XM),airMax M,AIRMAX,https://ui.com/download/software/rm5-xm,12,6.3.26,2026-09-11
+rm5-gps-xm,RM5-GPS,Rocket M5 GPS (XM),airMax M,AIRMAX,https://ui.com/download/software/rm5-gps-xm,12,6.3.26,2026-09-11
+rm5-ti-xw,RM5-Ti,Rocket M5 Titanium GPS (XW),airMax M,AIRMAX,https://ui.com/download/software/rm5-ti-xw,33,6.3.26,2026-09-11
+rm5-ti-ti,RM5-Ti,Rocket M5 Titanium GPS (TI),airMax M,AIRMAX,https://ui.com/download/software/rm5-ti-ti,9,6.3.26,2026-09-11
+rm5ti-xm,RM5-Ti,Rocket M5 Titanium GPS (XM),airMax M,AIRMAX,https://ui.com/download/software/rm5ti-xm,34,6.3.26,2026-09-11
+rm900-xm,RM900,Rocket M900 (XM),airMax M,AIRMAX,https://ui.com/download/software/rm900-xm,12,6.3.26,2026-09-11
+r5ac-prism,RP-5AC-Gen2,airMAX Rocket Prism 5AC,airMAX®,,https://ui.com/download/software/r5ac-prism,37,8.7.25,2026-08-06
+rps-ac-100w,RPS-AC-100W,100W Power Supply,Accessories,,https://ui.com/download/software/rps-ac-100w,0,,
+rps-dc-100w,RPS-DC-100W,100W Power Supply,Accessories,,https://ui.com/download/software/rps-dc-100w,0,,
+sm-sp-40,SM-SP-40,sunMAX SolarPoint,sunMAX™,,https://ui.com/download/software/sm-sp-40,0,,
+sm-sw-40,SM-SW-40,sunMAX SolarSwitch,sunMAX™,,https://ui.com/download/software/sm-sw-40,0,,
+superrange-cardbus,SuperRange Cardbus,SuperRange Cardbus,airMAX®,,https://ui.com/download/software/superrange-cardbus,4,v7.7.1,2010-06-28
+superrange2,SuperRange2,SuperRange2,airMAX®,,https://ui.com/download/software/superrange2,4,v7.7.1,2010-06-28
+superrange4,SuperRange4,SuperRange4,airMAX®,,https://ui.com/download/software/superrange4,3,v7.7,2009-04-15
+superrange5,SuperRange5,SuperRange5,airMAX®,,https://ui.com/download/software/superrange5,3,v7.7.1,2010-06-28
+superrange9,SuperRange9,SuperRange9,airMAX®,,https://ui.com/download/software/superrange9,3,v7.7,2009-04-15
+u-airwire,U-AirWire,AirWire,UniFi®,SWITCH,https://ui.com/download/software/u-airwire,5,8.8.16,2026-12-08
+u-lte,U-LTE,LTE Backup,UniFi® Switching,,https://ui.com/download/software/u-lte,20,7.0.110,2025-03-25
+u-lte-pro,U-LTE-Pro,LTE Professional,UniFi® Switching,,https://ui.com/download/software/u-lte-pro,14,7.0.110,2025-03-25
+u-poe-af,U-POE-af,PoE Adapter,Accessories,,https://ui.com/download/software/u-poe-af,0,,
+u5g,U5G,5G Backup,UniFi®,ACCESS_POINT,https://ui.com/download/software/u5g,3,1.5.7,2026-11-26
+u5g-max,U5G-Max,5G Max,UniFi®,ACCESS_POINT,https://ui.com/download/software/u5g-max,5,8.0.4,2026-11-05
+u5g-max-outdoor,U5G-Max-Outdoor,5G Max Outdoor,UniFi®,ACCESS_POINT,https://ui.com/download/software/u5g-max-outdoor,5,8.0.4,2026-11-05
+u6-plus,U6+,U6+,UniFi®,ACCESS_POINT,https://ui.com/download/software/u6-plus,10,6.7.63,2026-12-15
+u6-enterprise,U6-Enterprise,U6 Enterprise,UniFi®,ACCESS_POINT,https://ui.com/download/software/u6-enterprise,19,8.8.16,2026-12-08
+u6-enterprise-iw,U6-Enterprise-IW,U6 Enterprise In-Wall,UniFi®,ACCESS_POINT,https://ui.com/download/software/u6-enterprise-iw,13,8.8.16,2026-12-08
+u6-extender,U6-Extender,U6 Extender,UniFi®,ACCESS_POINT,https://ui.com/download/software/u6-extender,18,8.8.16,2026-12-08
+u6-iw,U6-IW,U6 In-Wall,UniFi®,ACCESS_POINT,https://ui.com/download/software/u6-iw,21,8.8.16,2026-12-08
+u6-lite,U6-Lite,U6 Lite,UniFi®,ACCESS_POINT,https://ui.com/download/software/u6-lite,28,6.7.63,2026-12-15
+u6-lr,U6-LR,U6 Long-Range,UniFi®,ACCESS_POINT,https://ui.com/download/software/u6-lr,28,6.7.63,2026-12-15
+u6-lr-plus,U6-LR+,U6-LR+,UniFi®,ACCESS_POINT,https://ui.com/download/software/u6-lr-plus,0,,
+u6-mesh,U6-Mesh,U6 Mesh,UniFi®,ACCESS_POINT,https://ui.com/download/software/u6-mesh,25,8.8.16,2026-12-08
+u6-mesh-pro,U6-Mesh-Pro,U6 Mesh Pro,UniFi®,ACCESS_POINT,https://ui.com/download/software/u6-mesh-pro,7,8.8.16,2026-12-08
+u6-pro,U6-Pro,U6 Professional,UniFi®,ACCESS_POINT,https://ui.com/download/software/u6-pro,26,8.8.16,2026-12-08
+u7-industrial,U7-Industrial,U7 Industrial,UniFi®,ACCESS_POINT,https://ui.com/download/software/u7-industrial,3,8.8.16,2026-12-08
+u7-iw,U7-IW,U7 In-Wall,UniFi®,ACCESS_POINT,https://ui.com/download/software/u7-iw,10,8.8.16,2026-12-08
+u7-lite,U7-Lite,U7 Lite,UniFi®,ACCESS_POINT,https://ui.com/download/software/u7-lite,10,8.8.16,2026-12-08
+u7-lr,U7-LR,U7 Long-Range,UniFi®,ACCESS_POINT,https://ui.com/download/software/u7-lr,6,8.0.78,2026-12-10
+u7-mesh,U7-Mesh,U7 Mesh,UniFi®,ACCESS_POINT,https://ui.com/download/software/u7-mesh,6,8.8.16,2026-12-08
+u7-mesh-wall,U7-Mesh-Wall,U7 Mesh Wall,UniFi®,ACCESS_POINT,https://ui.com/download/software/u7-mesh-wall,2,8.8.16,2026-12-08
+u7-outdoor,U7-Outdoor,U7 Outdoor,UniFi®,ACCESS_POINT,https://ui.com/download/software/u7-outdoor,15,8.8.16,2026-12-08
+u7-pro,U7-Pro,U7 Pro,UniFi®,ACCESS_POINT,https://ui.com/download/software/u7-pro,18,8.8.16,2026-12-08
+u7-pro-max,U7-Pro-Max,U7 Pro Max,UniFi®,ACCESS_POINT,https://ui.com/download/software/u7-pro-max,13,8.8.16,2026-12-08
+u7-pro-outdoor,U7-Pro-Outdoor,U7 Pro Outdoor,UniFi®,ACCESS_POINT,https://ui.com/download/software/u7-pro-outdoor,12,8.8.16,2026-12-08
+u7-pro-wall,U7-Pro-Wall,U7 Pro Wall,UniFi®,ACCESS_POINT,https://ui.com/download/software/u7-pro-wall,15,8.8.16,2026-12-08
+u7-pro-xg,U7-Pro-XG,U7 Pro XG,UniFi®,ACCESS_POINT,https://ui.com/download/software/u7-pro-xg,11,8.8.16,2026-12-08
+u7-pro-xg-b,U7-Pro-XG-B,U7 Pro XG,UniFi®,ACCESS_POINT,https://ui.com/download/software/u7-pro-xg-b,11,8.8.16,2026-12-08
+u7-pro-xg-wall,U7-Pro-XG-Wall,U7 Pro XG Wall,UniFi®,ACCESS_POINT,https://ui.com/download/software/u7-pro-xg-wall,8,8.8.16,2026-12-08
+u7-pro-xgs,U7-Pro-XGS,U7 Pro XGS,UniFi®,ACCESS_POINT,https://ui.com/download/software/u7-pro-xgs,11,8.8.16,2026-12-08
+u7-pro-xgs-b,U7-Pro-XGS-B,U7 Pro XGS,UniFi®,ACCESS_POINT,https://ui.com/download/software/u7-pro-xgs-b,11,8.8.16,2026-12-08
+ua-card,UA-Card,Access Card,UniFi® Access,,https://ui.com/download/software/ua-card,0,,
+ua-hub,UA-Hub,Access Hub,UniFi® Access,,https://ui.com/download/software/ua-hub,0,,
+ua-lite,UA-Lite,Access Reader Lite,UniFi® Access,,https://ui.com/download/software/ua-lite,0,,
+ua-pro,UA-Pro,Access Reader Professional,UniFi® Access,,https://ui.com/download/software/ua-pro,0,,
+ua-sk,UA-SK,Access Starter Kit,UniFi® Access,,https://ui.com/download/software/ua-sk,0,,
+uap-ac-hd,UAP-AC-HD,AC HD,UniFi®,,https://ui.com/download/software/uap-ac-hd,49,6.8.2,2026-02-11
+uapaciw,UAP-AC-IW,AC In-Wall,UniFi®,,https://ui.com/download/software/uapaciw,47,6.8.2,2026-02-10
+uap-ac-lite,UAP-AC-LITE,AC Lite,UniFi®,,https://ui.com/download/software/uap-ac-lite,52,6.8.2,2026-02-10
+uap-ac-lr,UAP-AC-LR,AC Long-Range,UniFi®,,https://ui.com/download/software/uap-ac-lr,53,6.8.2,2026-02-10
+uap-ac-m,UAP-AC-M,AC Mesh,UniFi®,ACCESS_POINT,https://ui.com/download/software/uap-ac-m,50,6.8.2,2026-02-10
+uap-ac-m-pro,UAP-AC-M-PRO,AC Mesh Professional,UniFi®,ACCESS_POINT,https://ui.com/download/software/uap-ac-m-pro,50,6.8.2,2026-02-10
+uap-ac-pro,UAP-AC-PRO,AC Professional,UniFi®,,https://ui.com/download/software/uap-ac-pro,48,6.8.2,2026-02-10
+uap-ac-shd,UAP-AC-SHD,AC SHD,UniFi®,ACCESS_POINT,https://ui.com/download/software/uap-ac-shd,49,6.8.2,2026-02-11
+uap-beaconhd,UAP-BeaconHD,BeaconHD,UniFi®,ACCESS_POINT,https://ui.com/download/software/uap-beaconhd,34,6.7.63,2026-12-15
+uap-flexhd,UAP-FlexHD,FlexHD,UniFi®,SWITCH,https://ui.com/download/software/uap-flexhd,36,6.7.63,2026-12-15
+uap-iw-hd,UAP-IW-HD,In-Wall HD,UniFi®,,https://ui.com/download/software/uap-iw-hd,42,6.7.63,2026-12-15
+uap-nanohd,UAP-nanoHD,nanoHD,UniFi®,ACCESS_POINT,https://ui.com/download/software/uap-nanohd,46,6.7.63,2026-12-15
+uapxg,UAP-XG,XG,UniFi®,ACCESS_POINT,https://ui.com/download/software/uapxg,39,6.8.2,2026-02-11
+ubb,UBB,Building Bridge,UniFi®,ACCESS_POINT,https://ui.com/download/software/ubb,13,3.3.1,2026-11-23
+ubb-xg,UBB-XG,Building Bridge XG,UniFi®,ACCESS_POINT,https://ui.com/download/software/ubb-xg,10,2.2.1,2026-11-12
+uc-ck,UC-CK,Cloud Key,UniFi®,,https://ui.com/download/software/uc-ck,10,1.1.19,2021-04-06
+ucg-fiber,UCG-Fiber,Cloud Gateway Fiber,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ucg-fiber,18,6.0.19,2026-11-26
+ucg-industrial,UCG-Industrial,Cloud Gateway Industrial,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ucg-industrial,11,6.0.19,2026-11-26
+ucg-max,UCG-Max,Cloud Gateway Max,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ucg-max,20,6.0.19,2026-11-26
+ucg-ultra,UCG-Ultra,Cloud Gateway Ultra,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ucg-ultra,23,6.0.19,2026-11-26
+uci,UCI,UCI,UniFi®,SWITCH,https://ui.com/download/software/uci,5,1.5.3,2026-11-05
+uck-g2,UCK-G2,Cloud Key Gen2,UniFi®,,https://ui.com/download/software/uck-g2,56,6.1.7,2026-12-08
+uck-g2-plus,UCK-G2-PLUS,Cloud Key G2 Plus,UniFi®,,https://ui.com/download/software/uck-g2-plus,56,6.1.7,2026-12-08
+udb,UDB,Device Bridge,UniFi®,ACCESS_POINT,https://ui.com/download/software/udb,2,6.5.87,2024-12-18
+udb-iot,UDB-IoT,Device Bridge IoT,UniFi®,ACCESS_POINT,https://ui.com/download/software/udb-iot,2,6.7.59,2026-11-27
+udb-pro,UDB-Pro,Device Bridge Pro,UniFi®,ACCESS_POINT,https://ui.com/download/software/udb-pro,9,1.5.3,2026-11-12
+udb-pro-sector,UDB-Pro-Sector,Device Bridge Pro Sector,UniFi®,ACCESS_POINT,https://ui.com/download/software/udb-pro-sector,7,1.5.3,2026-11-12
+udb-switch,UDB-Switch,Device Bridge Switch,UniFi®,SWITCH,https://ui.com/download/software/udb-switch,5,8.8.16,2026-12-08
+udc-1,UDC-1,10 Gbps Direct Attach Copper Cable,Accessories,,https://ui.com/download/software/udc-1,0,,
+udc-2,UDC-2,10 Gbps Direct Attach Copper Cable,Accessories,,https://ui.com/download/software/udc-2,0,,
+udc-3,UDC-3,10 Gbps Direct Attach Copper Cable,Accessories,,https://ui.com/download/software/udc-3,0,,
+udm,UDM,Dream Machine,UniFi®,CONSOLE,https://ui.com/download/software/udm,45,6.0.19,2026-11-26
+udm-beast,UDM-Beast,Dream Machine Beast,UniFi®,CONSOLE,https://ui.com/download/software/udm-beast,11,6.0.19,2026-11-26
+udm-pro,UDM-Pro,Dream Machine Pro,UniFi®,CONSOLE,https://ui.com/download/software/udm-pro,50,6.0.19,2026-11-26
+udm-pro-max,UDM-Pro-Max,Dream Machine Pro Max,UniFi®,CONSOLE,https://ui.com/download/software/udm-pro-max,21,6.0.19,2026-11-26
+udm-se,UDM-SE,Dream Machine Special Edition,UniFi®,CONSOLE,https://ui.com/download/software/udm-se,35,6.0.19,2026-11-26
+udr,UDR,Dream Router,UniFi®,CONSOLE,https://ui.com/download/software/udr,29,6.0.19,2026-11-26
+udr-5g-max,UDR-5G-Max,Dream Router 5G Max,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/udr-5g-max,10,6.0.19,2026-11-26
+udr7,UDR7,Dream Router 7,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/udr7,18,6.0.19,2026-11-26
+udw,UDW,Dream Wall,UniFi®,CONSOLE,https://ui.com/download/software/udw,25,6.0.19,2026-11-26
+uf-adapter-apc,UF-ADAPTER-APC,UFiber APC Adapter,Accessories,,https://ui.com/download/software/uf-adapter-apc,0,,
+uf-ae,UF-AE,UFiber Active Ethernet,UFiber®,,https://ui.com/download/software/uf-ae,0,,
+uf-gp-b,UF-GP-B+,GPON OLT SFP Modules,Accessories,,https://ui.com/download/software/uf-gp-b,0,,
+uf-gp-c,UF-GP-C+,GPON OLT SFP Modules,Accessories,,https://ui.com/download/software/uf-gp-c,0,,
+uf-instant,UF-INSTANT,UFiber Instant,UFiber®,,https://ui.com/download/software/uf-instant,0,,
+uf-loco,UF-LOCO,UFiber Loco,UFiber®,,https://ui.com/download/software/uf-loco,16,v4.4.6,2023-02-06
+uf-mm-10g,UF-MM-10G,uf-mm-10g,Accessories,,https://ui.com/download/software/uf-mm-10g,0,,
+uf-mm-1g,UF-MM-1G,uf-mm-1g,Accessories,,https://ui.com/download/software/uf-mm-1g,0,,
+uf-nano,UF-Nano,UFiber NanoG,UFiber®,,https://ui.com/download/software/uf-nano,19,v4.4.6,2023-02-06
+uf-olt,UF-OLT,UFiber OLT,UFiber®,,https://ui.com/download/software/uf-olt,38,4.11.1,2026-11-24
+uf-olt-4,UF-OLT-4,UFiber OLT 4,UFiber®,,https://ui.com/download/software/uf-olt-4,32,4.11.1,2026-11-24
+uf-rj45-10g,UF-RJ45-10G,RJ45 10G Module,Accessories,,https://ui.com/download/software/uf-rj45-10g,0,,
+uf-rj45-1g,UF-RJ45-1G,RJ45 1G Module,Accessories,,https://ui.com/download/software/uf-rj45-1g,0,,
+uf-sm-10g,UF-SM-10G,uf-sm-10g,Accessories,,https://ui.com/download/software/uf-sm-10g,0,,
+uf-sm-10g-s,UF-SM-10G-S,uf-sm-10g-s,Accessories,,https://ui.com/download/software/uf-sm-10g-s,0,,
+uf-sm-1g-s,UF-SM-1G-S,uf-sm-1g-s,Accessories,,https://ui.com/download/software/uf-sm-1g-s,0,,
+uf-sm-patch-apc-apc,UF-SM-PATCH-APC-APC,UFiber PatchCord Cable APC/APC,Accessories,,https://ui.com/download/software/uf-sm-patch-apc-apc,0,,
+uf-sm-patch-upc-apc,UF-SM-PATCH-UPC-APC,UFiber PatchCord Cable UPC/APC,Accessories,,https://ui.com/download/software/uf-sm-patch-upc-apc,0,,
+uf-splitter-16,UF-SPLITTER-16,UFiber Splitter,Accessories,,https://ui.com/download/software/uf-splitter-16,0,,
+uf-splitter-32,UF-SPLITTER-32,UFiber Splitter,Accessories,,https://ui.com/download/software/uf-splitter-32,0,,
+uf-splitter-4,UF-SPLITTER-4,UFiber Splitter,Accessories,,https://ui.com/download/software/uf-splitter-4,0,,
+uf-splitter-8,UF-SPLITTER-8,UFiber Splitter,Accessories,,https://ui.com/download/software/uf-splitter-8,0,,
+uf-wifi,UF-WIFI,UFiber WiFi,UFiber®,,https://ui.com/download/software/uf-wifi,0,,
+uf-wifi6,UF-WiFi6,UFiber WiFi6,UFiber®,,https://ui.com/download/software/uf-wifi6,0,,
+uisp-p,UISP Power,UISP Power,No group,,https://ui.com/download/software/uisp-p,3,1.3.0,2025-07-30
+uisp-p-pro,UISP Power Pro,UISP Power Pro,No group,,https://ui.com/download/software/uisp-p-pro,3,1.3.0,2025-07-30
+uisp-console,UISP-Console,UISP Console,UISP Console,CONSOLE,https://ui.com/download/software/uisp-console,1,5.3.2,2025-05-12
+uisp-fiber-olt-xgs,UISP-FIBER-OLT-XGS,UISP Fiber OLT XGS,UFiber®,,https://ui.com/download/software/uisp-fiber-olt-xgs,13,4.11.1,2026-11-24
+uisp-r,UISP-R,UISP Router,UISP Router,,https://ui.com/download/software/uisp-r,1,5.3.2,2025-05-12
+uisp-r-pro,UISP-R-Pro,UISP Router Pro,UISP Router,,https://ui.com/download/software/uisp-r-pro,1,5.3.2,2025-05-12
+uisp-s,UISP-S,UISP Switch,UISP Switch,SWITCH,https://ui.com/download/software/uisp-s,9,1.12.2,2026-12-04
+uisp-s-plus,UISP-S-Plus,UISP Switch Plus,UISP Switch,SWITCH,https://ui.com/download/software/uisp-s-plus,8,1.12.2,2026-12-04
+uisp-s-pro,UISP-S-Pro,UISP Switch Pro,UISP Switch,SWITCH,https://ui.com/download/software/uisp-s-pro,9,1.12.2,2026-12-04
+uk-ultra,UK-Ultra,Swiss Army Knife Ultra,UniFi®,ACCESS_POINT,https://ui.com/download/software/uk-ultra,5,6.8.2,2026-02-10
+uma-d,UMA-D,AP Mesh Dual-Band Antenna,UniFi®,,https://ui.com/download/software/uma-d,0,,
+unas-2,UNAS-2,UNAS-2,UniFi®,CONSOLE,https://ui.com/download/software/unas-2,5,6.0.20,2026-12-02
+unas-4,UNAS-4,UNAS-4,UniFi®,CONSOLE,https://ui.com/download/software/unas-4,13,6.0.20,2026-12-02
+unas-pro,UNAS-Pro,UNAS-Pro,UniFi®,CONSOLE,https://ui.com/download/software/unas-pro,33,6.0.20,2026-12-02
+unas-pro-4,UNAS-Pro-4,UNAS-Pro-4,UniFi®,CONSOLE,https://ui.com/download/software/unas-pro-4,13,6.0.20,2026-12-02
+unas-pro-8,UNAS-Pro-8,UNAS-Pro-8,UniFi®,CONSOLE,https://ui.com/download/software/unas-pro-8,14,6.0.20,2026-12-02
+unifi-os-server,UniFi OS Server,UniFi OS Server,UniFi®,CONSOLE,https://ui.com/download/software/unifi-os-server,0,,
+unifi-ma,UniFi-MA,unifi-ma,UniFi® Protect,,https://ui.com/download/software/unifi-ma,0,,
+universal-arm-bracket,Universal Arm Bracket,Universal Antenna Mount,Accessories,,https://ui.com/download/software/universal-arm-bracket,0,,
+unvr,UNVR,Network Video Recorder,UniFi® Protect,,https://ui.com/download/software/unvr,49,6.1.7,2026-12-08
+unvr-g2,UNVR-G2,Network Video Recorder G2,UniFi® Protect,CONSOLE,https://ui.com/download/software/unvr-g2,11,6.1.7,2026-12-08
+unvr-g2-pro,UNVR-G2-Pro,Network Video Recorder G2 Pro,UniFi® Protect,CONSOLE,https://ui.com/download/software/unvr-g2-pro,11,6.1.7,2026-12-08
+unvr-instant,UNVR-Instant,Network Video Recorder Instant,UniFi® Protect,CONSOLE,https://ui.com/download/software/unvr-instant,17,6.1.7,2026-12-08
+unvr-pro,UNVR-Pro,Network Video Recorder Professional,UniFi® Protect,,https://ui.com/download/software/unvr-pro,46,6.1.7,2026-12-08
+uoc-05,UOC-0.5,10 Gbps OM3 Duplex LC Cable,Accessories,,https://ui.com/download/software/uoc-05,0,,
+uoc-1,UOC-1,10 Gbps OM3 Duplex LC Cable,Accessories,,https://ui.com/download/software/uoc-1,0,,
+uoc-2,UOC-2,10 Gbps OM3 Duplex LC Cable,Accessories,,https://ui.com/download/software/uoc-2,0,,
+uoc-3,UOC-3,10 Gbps OM3 Duplex LC Cable,Accessories,,https://ui.com/download/software/uoc-3,0,,
+uoc-5,UOC-5,10 Gbps OM3 Duplex LC Cable,Accessories,,https://ui.com/download/software/uoc-5,0,,
+us-16-150w,US-16-150W,Standard 16 PoE (Gen1),UniFi® Switching,,https://ui.com/download/software/us-16-150w,49,7.6.11,2026-11-23
+us16xg,US-16-XG,16X 10GbE (Gen1),UniFi® Switching,,https://ui.com/download/software/us16xg,50,7.6.11,2026-11-23
+us-24,US-24,Standard 24 (Gen1),UniFi® Switching,SWITCH,https://ui.com/download/software/us-24,40,7.6.11,2026-11-23
+us-24-250w,US-24-250W,Standard 24 PoE (Gen1),UniFi® Switching,,https://ui.com/download/software/us-24-250w,49,7.6.11,2026-11-23
+us-24-500w,US-24-500W,Standard 24 PoE Hi-Power (Gen1),UniFi® Switching,,https://ui.com/download/software/us-24-500w,49,7.6.11,2026-11-23
+us-48,US-48,Standard 48 (Gen1),UniFi® Switching,SWITCH,https://ui.com/download/software/us-48,40,7.6.11,2026-11-23
+us-48-500w,US-48-500W,Standard 48 PoE (Gen1),UniFi® Switching,,https://ui.com/download/software/us-48-500w,49,7.6.11,2026-11-23
+us-48-750w,US-48-750W,Standard 48 PoE Hi-Power (Gen1),UniFi® Switching,,https://ui.com/download/software/us-48-750w,49,7.6.11,2026-11-23
+us-8,US-8,8 (Gen1),UniFi® Switching,,https://ui.com/download/software/us-8,68,7.6.11,2026-11-23
+us-8-150w,US-8-150W,"8 PoE, SFP (Gen1)",UniFi® Switching,,https://ui.com/download/software/us-8-150w,49,7.6.11,2026-11-23
+us-8-60w,US-8-60W,8 PoE (Gen1),UniFi® Switching,,https://ui.com/download/software/us-8-60w,49,7.6.11,2026-11-23
+us-l2-24-poe,US-L2-24-POE,us-l2-24-poe,UniFi® Switching,,https://ui.com/download/software/us-l2-24-poe,35,7.6.11,2026-11-23
+us-l2-48-poe,US-L2-48-POE,us-l2-48-poe,UniFi® Switching,,https://ui.com/download/software/us-l2-48-poe,35,7.6.11,2026-11-23
+us-xg-6poe,US-XG-6POE,"10 GbE PoE, SFP+ (Gen1)",UniFi® Switching,,https://ui.com/download/software/us-xg-6poe,35,7.6.11,2026-12-01
+usg,USG,USG,UniFi® Routing,,https://ui.com/download/software/usg,10,4.4.57,2023-01-23
+usg-pro-4,USG-PRO-4,Security Gateway Professional,UniFi® Routing,,https://ui.com/download/software/usg-pro-4,10,4.4.57,2023-01-23
+usp-pdu-hd,USP-PDU-HD,Power Distribution Hi-Density,UniFi® Switching,SWITCH,https://ui.com/download/software/usp-pdu-hd,7,7.2.123,2025-10-16
+usp-pdu-pro,USP-PDU-Pro,Power Distribution Professional,UniFi® Switching,,https://ui.com/download/software/usp-pdu-pro,13,7.2.123,2025-10-16
+usp-plug,USP-Plug,SmartPower Plug,Accessories,,https://ui.com/download/software/usp-plug,7,2.2.6,2024-02-08
+usp-rps,USP-RPS,Power Backup,UniFi® Switching,,https://ui.com/download/software/usp-rps,21,7.2.123,2025-10-16
+usp-strip,USP-Strip,SmartPower Strip,UniFi® Accessories,,https://ui.com/download/software/usp-strip,5,2.2.6,2024-02-08
+usw-16-poe,USW-16-POE,Standard 16 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-16-poe,33,7.6.11,2026-11-23
+usw-24,USW-24,Standard 24,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-24,25,7.6.11,2026-11-23
+usw-24-poe,USW-24-POE,Standard 24 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-24-poe,33,7.6.11,2026-11-23
+usw-48,USW-48,Standard 48,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-48,25,7.6.11,2026-11-23
+usw-48-poe,USW-48-POE,Standard 48 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-48-poe,28,7.6.11,2026-11-23
+usw-aggregation,USW-Aggregation,Aggregation,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-aggregation,25,7.6.11,2026-11-23
+usw-enterprise-24-poe,USW-Enterprise-24-PoE,Enterprise 24 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-enterprise-24-poe,22,7.6.11,2026-12-01
+usw-enterprise-48-poe,USW-Enterprise-48-PoE,Enterprise 48 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-enterprise-48-poe,20,7.6.11,2026-11-23
+usw-enterprise-8-poe,USW-Enterprise-8-PoE,Enterprise 8 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-enterprise-8-poe,21,7.6.11,2026-11-23
+usw-enterprisexg-24,USW-EnterpriseXG-24,Enterprise XG 24,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-enterprisexg-24,20,7.6.11,2026-11-23
+usw-flex,USW-Flex,Flex,UniFi® Switching,,https://ui.com/download/software/usw-flex,33,7.6.11,2026-11-23
+usw-flex-2.5g-5,USW-Flex-2.5G-5,Flex Mini 2.5G,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-flex-2%2E5g-5,3,2.1.8,2025-04-30
+usw-flex-2.5g-8,USW-Flex-2.5G-8,Flex 2.5G,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-flex-2%2E5g-8,2,2.1.8,2025-04-30
+usw-flex-2.5g-8-PoE,USW-Flex-2.5G-8-PoE,Flex 2.5G PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-flex-2%2E5g-8-PoE,2,2.1.8,2025-04-30
+usw-flex-mini,USW-Flex-Mini,Flex Mini,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-flex-mini,10,2.1.6,2025-08-25
+usw-flex-xg,USW-Flex-XG,Flex 10 GbE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-flex-xg,21,7.6.11,2026-11-23
+usw-industrial,USW-Industrial,Industrial,UniFi® Switching,,https://ui.com/download/software/usw-industrial,32,7.6.11,2026-11-23
+usw-industrial-din-8,USW-Industrial-DIN-8,Industrial DIN 8,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-industrial-din-8,1,7.6.11,2026-11-23
+usw-industrial-din-8-poe,USW-Industrial-DIN-8-PoE,Industrial DIN 8 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-industrial-din-8-poe,1,7.6.11,2026-11-23
+usw-lite-16-poe,USW-Lite-16-POE,Lite 16 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-lite-16-poe,27,7.6.11,2026-11-23
+usw-lite-8-poe,USW-Lite-8-PoE,Lite 8 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-lite-8-poe,25,7.6.11,2026-11-23
+usw-lr-switch-8-poe,USW-LR-Switch-8-PoE,USW LR Switch 8 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-lr-switch-8-poe,1,7.4.11,2026-10-29
+usw-mission-critical,USW-Mission-Critical,Mission Critical,UniFi® Switching,,https://ui.com/download/software/usw-mission-critical,18,7.6.11,2026-11-23
+usw-pro-24,USW-Pro-24,Professional 24,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-24,24,7.6.11,2026-12-01
+usw-pro-24-poe,USW-Pro-24-POE,Professional 24 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-24-poe,31,7.6.11,2026-12-01
+usw-pro-48,USW-Pro-48,Professional 48,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-48,24,7.6.11,2026-12-01
+usw-pro-48-poe,USW-Pro-48-POE,Professional 48 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-48-poe,31,7.6.11,2026-12-01
+usw-pro-8-poe,USW-Pro-8-PoE,Pro 8 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-8-poe,11,7.6.11,2026-11-23
+usw-aggregation-pro,USW-Pro-Aggregation,Hi-Capacity Aggregation,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-aggregation-pro,25,7.6.11,2026-11-23
+usw-pro-hd-24,USW-Pro-HD-24,Pro HD 24,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-hd-24,1,7.6.11,2026-11-23
+usw-pro-hd-24-poe,USW-Pro-HD-24-PoE,Pro HD 24 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-hd-24-poe,6,7.6.11,2026-11-23
+usw-pro-max-16,USW-Pro-Max-16,USW Pro Max 16,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-max-16,8,7.6.11,2026-11-23
+usw-pro-max-16-poe,USW-Pro-Max-16-PoE,USW Pro Max 16 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-max-16-poe,8,7.6.11,2026-11-23
+usw-pro-max-24,USW-Pro-Max-24,USW Pro Max 24,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-max-24,9,7.6.11,2026-11-23
+usw-pro-max-24-poe,USW-Pro-Max-24-PoE,USW Pro Max 24 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-max-24-poe,10,7.6.11,2026-11-23
+usw-pro-max-48,USW-Pro-Max-48,USW Pro Max 48,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-max-48,9,7.6.11,2026-11-23
+usw-pro-max-48-poe,USW-Pro-Max-48-PoE,USW Pro Max 48 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-max-48-poe,10,7.6.11,2026-11-23
+usw-pro-xg-10-poe,USW-Pro-XG-10-PoE,Pro XG 10 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-xg-10-poe,7,7.6.11,2026-11-23
+usw-pro-xg-24,USW-Pro-XG-24,Pro XG 24,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-xg-24,7,7.6.11,2026-11-23
+usw-pro-xg-24-poe,USW-Pro-XG-24-PoE,Pro XG 24 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-xg-24-poe,7,7.6.11,2026-11-23
+usw-pro-xg-48,USW-Pro-XG-48,Pro XG 48,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-xg-48,7,7.6.11,2026-11-23
+usw-pro-xg-48-poe,USW-Pro-XG-48-PoE,Pro XG 48 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-xg-48-poe,7,7.6.11,2026-11-23
+usw-pro-xg-8-poe,USW-Pro-XG-8-PoE,Pro XG 8 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-xg-8-poe,7,7.6.11,2026-11-23
+usw-pro-xg-aggregation,USW-Pro-XG-Aggregation,Pro XG Aggregation,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-xg-aggregation,5,7.6.11,2026-11-23
+usw-ultra,USW-Ultra,USW Ultra,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-ultra,5,2.1.8,2025-04-30
+usw-ultra-210w,USW-Ultra-210W,USW Ultra 210W,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-ultra-210w,5,2.1.8,2025-04-30
+usw-ultra-60w,USW-Ultra-60W,USW Ultra 60W,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-ultra-60w,5,2.1.8,2025-04-30
+usw-wan,USW-WAN,WAN Switch,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-wan,2,7.3.109,2026-02-10
+usw-wan-rj45,USW-WAN-RJ45,WAN Switch RJ45,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-wan-rj45,2,7.3.109,2026-02-10
+utr,UTR,UniFi Travel Router,UniFi®,ACCESS_POINT,https://ui.com/download/software/utr,6,6.6.123,2026-12-11
+utr-lr,UTR-LR,UniFi Travel Router Long-Range,UniFi®,ACCESS_POINT,https://ui.com/download/software/utr-lr,2,6.6.123,2026-12-11
+uvc-g3,UVC-G3,G3,UniFi® Protect,CAMERA,https://ui.com/download/software/uvc-g3,20,4.51.4,2025-02-03
+uvc-g3-af,UVC-G3-AF,G3,UniFi® Protect,CAMERA,https://ui.com/download/software/uvc-g3-af,15,4.51.4,2025-02-03
+uvc-g3-bullet,UVC-G3-BULLET,G3 Bullet,UniFi® Protect,CAMERA,https://ui.com/download/software/uvc-g3-bullet,6,4.51.4,2025-02-03
+uvc-g3-dome,UVC-G3-DOME,Dome G3,UniFi® Protect,CAMERA,https://ui.com/download/software/uvc-g3-dome,20,4.51.4,2025-02-03
+uvc-g3-flex,UVC-G3-FLEX,G3 Flex,UniFi® Protect,,https://ui.com/download/software/uvc-g3-flex,14,4.51.4,2025-02-03
+uvc-g3-ins,UVC-G3-INS,G3 Instant,UniFi® Protect,CAMERA,https://ui.com/download/software/uvc-g3-ins,1,4.51.4,2025-02-03
+uvcg3led,UVC-G3-LED,uvcg3led,Accessories,,https://ui.com/download/software/uvcg3led,0,,
+uvc-g3-micro,UVC-G3-MICRO,G3 Micro,UniFi® Protect,CAMERA,https://ui.com/download/software/uvc-g3-micro,18,4.51.4,2025-02-03
+uvc-g3-pro,UVC-G3-PRO,G3 Pro,UniFi® Protect,CAMERA,https://ui.com/download/software/uvc-g3-pro,16,4.51.4,2025-02-03
+uvc-g4-bullet,UVC-G4-BULLET,G4 Bullet,UniFi® Protect,CAMERA,https://ui.com/download/software/uvc-g4-bullet,2,v4.30.0,2020-09-25
+uvc-g4-dome,UVC-G4-DOME,G4 Dome,UniFi® Protect,CAMERA,https://ui.com/download/software/uvc-g4-dome,0,,
+uvc-g4-doorbell,UVC-G4-DoorBell,G4 Doorbell,UniFi® Protect,CAMERA,https://ui.com/download/software/uvc-g4-doorbell,0,,
+uvc-g4-ins,UVC-G4-INS,G4 Instant,UniFi® Protect,CAMERA,https://ui.com/download/software/uvc-g4-ins,0,,
+uvc-g4-irextender,UVC-G4-IRExtender,G4 Bullet IR Range Extender,Accessories,,https://ui.com/download/software/uvc-g4-irextender,0,,
+uvc-g4-pro,UVC-G4-PRO,G4 Professional,UniFi® Protect,CAMERA,https://ui.com/download/software/uvc-g4-pro,9,v4.30.0,2020-09-25
+uvc-g4-ptz,UVC-G4-PTZ,G4 PTZ,UniFi® Protect,CAMERA,https://ui.com/download/software/uvc-g4-ptz,0,,
+uvc-pro,UVC-PRO,PRO,UniFi® Protect,,https://ui.com/download/software/uvc-pro,20,v4.30.0,2020-09-25
+uvp-flex,UVP-Flex,Phone Flex,UniFi® Talk,,https://ui.com/download/software/uvp-flex,0,,
+uvp-touch,UVP-TOUCH,Phone Touch,UniFi® Talk,,https://ui.com/download/software/uvp-touch,0,,
+uvp-touchmax,UVP-TouchMax,Phone Touch Max,UniFi® Talk,,https://ui.com/download/software/uvp-touchmax,0,,
+uwbxg,UWB-XG,WiFi BaseStation XG,UniFi®,ACCESS_POINT,https://ui.com/download/software/uwbxg,40,6.8.2,2026-02-11
+uwbxgbk,UWB-XG-BK,WiFi BaseStation XG,UniFi®,ACCESS_POINT,https://ui.com/download/software/uwbxgbk,40,6.8.2,2026-02-11
+ux,UX,Express,UniFi®,CONSOLE,https://ui.com/download/software/ux,16,4.0.26,2026-12-09
+ux7,UX7,Express 7,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ux7,16,5.2.17,2026-12-01
+uxg-enterprise,UXG-Enterprise,Gateway Enterprise,UniFi® Routing,GATEWAY,https://ui.com/download/software/uxg-enterprise,10,6.0.19,2026-12-01
+uxg-fiber,UXG-Fiber,Gateway Fiber,UniFi® Routing,GATEWAY,https://ui.com/download/software/uxg-fiber,9,6.0.19,2026-12-01
+uxg-lite,UXG-Lite,Gateway Lite,UniFi® Routing,GATEWAY,https://ui.com/download/software/uxg-lite,16,6.0.19,2026-12-01
+uxg-max,UXG-Max,Gateway Max,UniFi® Routing,GATEWAY,https://ui.com/download/software/uxg-max,13,6.0.19,2026-12-01
+uxg-pro,UXG-Pro,Gateway Professional,UniFi® Routing,,https://ui.com/download/software/uxg-pro,21,6.0.19,2026-12-01
+wave-ap,Wave-AP,Wave AP,Wave,WAVE,https://ui.com/download/software/wave-ap,16,4.1.3,2026-12-17
+wave-ap-gen2,Wave-AP-Gen2,Wave AP Gen2,Wave,WAVE,https://ui.com/download/software/wave-ap-gen2,7,4.1.3,2026-12-17
+Wave-AP-Micro,Wave-AP-Micro,Wave AP Micro,Wave,WAVE,https://ui.com/download/software/Wave-AP-Micro,14,4.1.3,2026-12-17
+wave-lr,Wave-LR,Wave Long-Range,Wave,WAVE,https://ui.com/download/software/wave-lr,16,4.1.3,2026-12-17
+wave-mlo5,Wave-MLO5,Wave MLO5,Wave,WAVE,https://ui.com/download/software/wave-mlo5,15,2.8.2,2026-11-10
+wave-mlo6,Wave-MLO6,Wave MLO6,Wave,WAVE,https://ui.com/download/software/wave-mlo6,11,2.8.2,2026-11-10
+wave-nano,Wave-Nano,Wave Nano,Wave,WAVE,https://ui.com/download/software/wave-nano,16,4.1.3,2026-12-17
+Wave-Pico,Wave-Pico,Wave Pico,Wave,WAVE,https://ui.com/download/software/Wave-Pico,11,4.1.3,2026-12-17
+wave-pro,Wave-Pro,Wave Pro,Wave,WAVE,https://ui.com/download/software/wave-pro,12,4.1.3,2026-12-17
+wifistation,WifiStation,Wifi Station,airMAX®,,https://ui.com/download/software/wifistation,2,v1.0.1,2010-09-01
+wispstation5,WispStation5,WispStation5,airMAX®,,https://ui.com/download/software/wispstation5,1,v4.0.4,2015-07-27
+xtremerange5,XtremeRange5,XTREMERange 5,airMAX®,,https://ui.com/download/software/xtremerange5,4,v7.7.1,2010-06-28
+xtremerange9,XtremeRange9,XTREMERange 9,airMAX®,,https://ui.com/download/software/xtremerange9,3,v7.7,2009-04-15
