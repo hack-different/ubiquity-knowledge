@@ -466,9 +466,9 @@ usw-enterprise-48-poe,USW-Enterprise-48-PoE,Enterprise 48 PoE,UniFi® Switching,
 usw-enterprise-8-poe,USW-Enterprise-8-PoE,Enterprise 8 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-enterprise-8-poe,21,7.6.11,2026-11-23
 usw-enterprisexg-24,USW-EnterpriseXG-24,Enterprise XG 24,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-enterprisexg-24,20,7.6.11,2026-11-23
 usw-flex,USW-Flex,Flex,UniFi® Switching,,https://ui.com/download/software/usw-flex,33,7.6.11,2026-11-23
-usw-flex-2.5g-5,USW-Flex-2.5G-5,Flex Mini 2.5G,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-flex-2%2E5g-5,3,2.1.8,2025-04-30
-usw-flex-2.5g-8,USW-Flex-2.5G-8,Flex 2.5G,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-flex-2%2E5g-8,2,2.1.8,2025-04-30
-usw-flex-2.5g-8-PoE,USW-Flex-2.5G-8-PoE,Flex 2.5G PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-flex-2%2E5g-8-PoE,2,2.1.8,2025-04-30
+usw-flex-2.5g-5,USW-Flex-2.5G-5,Flex Mini 2.5G,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-flex-2%2E5g-5,4,7.4.12,2026-12-22
+usw-flex-2.5g-8,USW-Flex-2.5G-8,Flex 2.5G,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-flex-2%2E5g-8,3,7.4.12,2026-12-22
+usw-flex-2.5g-8-PoE,USW-Flex-2.5G-8-PoE,Flex 2.5G PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-flex-2%2E5g-8-PoE,3,7.4.12,2026-12-22
 usw-flex-mini,USW-Flex-Mini,Flex Mini,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-flex-mini,10,2.1.6,2025-08-25
 usw-flex-xg,USW-Flex-XG,Flex 10 GbE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-flex-xg,21,7.6.11,2026-11-23
 usw-industrial,USW-Industrial,Industrial,UniFi® Switching,,https://ui.com/download/software/usw-industrial,32,7.6.11,2026-11-23
@@ -476,7 +476,7 @@ usw-industrial-din-8,USW-Industrial-DIN-8,Industrial DIN 8,UniFi® Switching,SWI
 usw-industrial-din-8-poe,USW-Industrial-DIN-8-PoE,Industrial DIN 8 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-industrial-din-8-poe,1,7.6.11,2026-11-23
 usw-lite-16-poe,USW-Lite-16-POE,Lite 16 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-lite-16-poe,27,7.6.11,2026-11-23
 usw-lite-8-poe,USW-Lite-8-PoE,Lite 8 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-lite-8-poe,25,7.6.11,2026-11-23
-usw-lr-switch-8-poe,USW-LR-Switch-8-PoE,USW LR Switch 8 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-lr-switch-8-poe,1,7.4.11,2026-10-29
+usw-lr-switch-8-poe,USW-LR-Switch-8-PoE,USW LR Switch 8 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-lr-switch-8-poe,2,7.4.12,2026-12-22
 usw-mission-critical,USW-Mission-Critical,Mission Critical,UniFi® Switching,,https://ui.com/download/software/usw-mission-critical,18,7.6.11,2026-11-23
 usw-pro-24,USW-Pro-24,Professional 24,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-24,24,7.6.11,2026-12-01
 usw-pro-24-poe,USW-Pro-24-POE,Professional 24 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-24-poe,31,7.6.11,2026-12-01
@@ -499,9 +499,9 @@ usw-pro-xg-48,USW-Pro-XG-48,Pro XG 48,UniFi® Switching,SWITCH,https://ui.com/do
 usw-pro-xg-48-poe,USW-Pro-XG-48-PoE,Pro XG 48 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-xg-48-poe,7,7.6.11,2026-11-23
 usw-pro-xg-8-poe,USW-Pro-XG-8-PoE,Pro XG 8 PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-xg-8-poe,7,7.6.11,2026-11-23
 usw-pro-xg-aggregation,USW-Pro-XG-Aggregation,Pro XG Aggregation,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-pro-xg-aggregation,5,7.6.11,2026-11-23
-usw-ultra,USW-Ultra,USW Ultra,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-ultra,5,2.1.8,2025-04-30
-usw-ultra-210w,USW-Ultra-210W,USW Ultra 210W,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-ultra-210w,5,2.1.8,2025-04-30
-usw-ultra-60w,USW-Ultra-60W,USW Ultra 60W,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-ultra-60w,5,2.1.8,2025-04-30
+usw-ultra,USW-Ultra,USW Ultra,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-ultra,6,7.4.12,2026-12-22
+usw-ultra-210w,USW-Ultra-210W,USW Ultra 210W,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-ultra-210w,6,7.4.12,2026-12-22
+usw-ultra-60w,USW-Ultra-60W,USW Ultra 60W,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-ultra-60w,6,7.4.12,2026-12-22
 usw-wan,USW-WAN,WAN Switch,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-wan,2,7.3.109,2026-02-10
 usw-wan-rj45,USW-WAN-RJ45,WAN Switch RJ45,UniFi® Switching,SWITCH,https://ui.com/download/software/usw-wan-rj45,2,7.3.109,2026-02-10
 utr,UTR,UniFi Travel Router,UniFi®,ACCESS_POINT,https://ui.com/download/software/utr,6,6.6.123,2026-12-11

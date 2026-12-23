@@ -1,6 +1,6 @@
 # Ubiquiti devices and firmware
 
-Snapshot 2026-12-22 · 549 products · 419 with firmware · 2,709 distinct listings
+Snapshot 2026-12-23 · 549 products · 419 with firmware · 2,713 distinct listings
 
 Select a model for its release history. Models with zero listings link to the vendor page. Dates reflect publication order. Several images may share a date.
 
@@ -360,9 +360,9 @@ Select a model for its release history. Models with zero listings link to the ve
 | [USW-Enterprise-8-PoE](<history/usw-enterprise-8-poe.md>) | Enterprise 8 PoE | 21 | 7.6.11 | 2026-11-23 |
 | [USW-EnterpriseXG-24](<history/usw-enterprisexg-24.md>) | Enterprise XG 24 | 20 | 7.6.11 | 2026-11-23 |
 | [USW-Flex](<history/usw-flex.md>) | Flex | 33 | 7.6.11 | 2026-11-23 |
-| [USW-Flex-2.5G-5](<history/usw-flex-2.5g-5.md>) | Flex Mini 2.5G | 3 | 2.1.8 | 2025-04-30 |
-| [USW-Flex-2.5G-8](<history/usw-flex-2.5g-8.md>) | Flex 2.5G | 2 | 2.1.8 | 2025-04-30 |
-| [USW-Flex-2.5G-8-PoE](<history/usw-flex-2.5g-8-PoE.md>) | Flex 2.5G PoE | 2 | 2.1.8 | 2025-04-30 |
+| [USW-Flex-2.5G-5](<history/usw-flex-2.5g-5.md>) | Flex Mini 2.5G | 4 | 7.4.12 | 2026-12-22 |
+| [USW-Flex-2.5G-8](<history/usw-flex-2.5g-8.md>) | Flex 2.5G | 3 | 7.4.12 | 2026-12-22 |
+| [USW-Flex-2.5G-8-PoE](<history/usw-flex-2.5g-8-PoE.md>) | Flex 2.5G PoE | 3 | 7.4.12 | 2026-12-22 |
 | [USW-Flex-Mini](<history/usw-flex-mini.md>) | Flex Mini | 10 | 2.1.6 | 2025-08-25 |
 | [USW-Flex-XG](<history/usw-flex-xg.md>) | Flex 10 GbE | 21 | 7.6.11 | 2026-11-23 |
 | [USW-Industrial](<history/usw-industrial.md>) | Industrial | 32 | 7.6.11 | 2026-11-23 |
@@ -370,7 +370,7 @@ Select a model for its release history. Models with zero listings link to the ve
 | [USW-Industrial-DIN-8-PoE](<history/usw-industrial-din-8-poe.md>) | Industrial DIN 8 PoE | 1 | 7.6.11 | 2026-11-23 |
 | [USW-Lite-16-POE](<history/usw-lite-16-poe.md>) | Lite 16 PoE | 27 | 7.6.11 | 2026-11-23 |
 | [USW-Lite-8-PoE](<history/usw-lite-8-poe.md>) | Lite 8 PoE | 25 | 7.6.11 | 2026-11-23 |
-| [USW-LR-Switch-8-PoE](<history/usw-lr-switch-8-poe.md>) | USW LR Switch 8 PoE | 1 | 7.4.11 | 2026-10-29 |
+| [USW-LR-Switch-8-PoE](<history/usw-lr-switch-8-poe.md>) | USW LR Switch 8 PoE | 2 | 7.4.12 | 2026-12-22 |
 | [USW-Mission-Critical](<history/usw-mission-critical.md>) | Mission Critical | 18 | 7.6.11 | 2026-11-23 |
 | [USW-Pro-24](<history/usw-pro-24.md>) | Professional 24 | 24 | 7.6.11 | 2026-12-01 |
 | [USW-Pro-24-POE](<history/usw-pro-24-poe.md>) | Professional 24 PoE | 31 | 7.6.11 | 2026-12-01 |
@@ -393,9 +393,9 @@ Select a model for its release history. Models with zero listings link to the ve
 | [USW-Pro-XG-48-PoE](<history/usw-pro-xg-48-poe.md>) | Pro XG 48 PoE | 7 | 7.6.11 | 2026-11-23 |
 | [USW-Pro-XG-8-PoE](<history/usw-pro-xg-8-poe.md>) | Pro XG 8 PoE | 7 | 7.6.11 | 2026-11-23 |
 | [USW-Pro-XG-Aggregation](<history/usw-pro-xg-aggregation.md>) | Pro XG Aggregation | 5 | 7.6.11 | 2026-11-23 |
-| [USW-Ultra](<history/usw-ultra.md>) | USW Ultra | 5 | 2.1.8 | 2025-04-30 |
-| [USW-Ultra-210W](<history/usw-ultra-210w.md>) | USW Ultra 210W | 5 | 2.1.8 | 2025-04-30 |
-| [USW-Ultra-60W](<history/usw-ultra-60w.md>) | USW Ultra 60W | 5 | 2.1.8 | 2025-04-30 |
+| [USW-Ultra](<history/usw-ultra.md>) | USW Ultra | 6 | 7.4.12 | 2026-12-22 |
+| [USW-Ultra-210W](<history/usw-ultra-210w.md>) | USW Ultra 210W | 6 | 7.4.12 | 2026-12-22 |
+| [USW-Ultra-60W](<history/usw-ultra-60w.md>) | USW Ultra 60W | 6 | 7.4.12 | 2026-12-22 |
 | [USW-WAN](<history/usw-wan.md>) | WAN Switch | 2 | 7.3.109 | 2026-02-10 |
 | [USW-WAN-RJ45](<history/usw-wan-rj45.md>) | WAN Switch RJ45 | 2 | 7.3.109 | 2026-02-10 |
 
