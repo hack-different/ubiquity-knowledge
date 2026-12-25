@@ -1,6 +1,6 @@
 # Ubiquiti devices and firmware
 
-Snapshot 2026-12-24 · 549 products · 419 with firmware · 2,713 distinct listings
+Snapshot 2026-12-25 · 549 products · 419 with firmware · 2,713 distinct listings
 
 Select a model for its release history. Models with zero listings link to the vendor page. Dates reflect publication order. Several images may share a date.
 
