@@ -1,9 +1,10 @@
 # UCG-Ultra · Cloud Gateway Ultra
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ucg-ultra) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ucg-ultra) · 2026-12-28
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5101 | [Notes](<https://community.ui.com/releases/r/udrult/6.1.12>) | [26aa-UDRULT-6.1.12-a8fcd1ea-89cf-5392-ae14-216c4332b8bd.bin](<https://fw-download.ubnt.com/data/unifi-dream/26aa-UDRULT-6.1.12-a8fcd1ea-89cf-5392-ae14-216c4332b8bd.bin>) |
 | 2026-11-26 | 6.0.19 | 5020 | [Notes](<https://community.ui.com/releases/r/udrult/6.0.19>) | [1d2d-UDRULT-6.0.19-96180b63-d073-57a9-88d9-5e34f8c62647.bin](<https://fw-download.ubnt.com/data/unifi-dream/1d2d-UDRULT-6.0.19-96180b63-d073-57a9-88d9-5e34f8c62647.bin>) |
 | 2026-11-10 | 6.0.17 | 4944 | [Notes](<https://community.ui.com/releases/r/udrult/6.0.17>) | [0613-UDRULT-6.0.17-bf0530e8-ad7e-4a01-85c1-28ebfc9abe41.bin](<https://fw-download.ubnt.com/data/unifi-dream/0613-UDRULT-6.0.17-bf0530e8-ad7e-4a01-85c1-28ebfc9abe41.bin>) |
 | 2026-11-04 | 5.1.35 | 4918 | [Notes](<https://community.ui.com/releases/r/udrult/5.1.35>) | [879c-UDRULT-5.1.35-7b09bc18-b0ba-48ec-b308-207c3e2bd475.bin](<https://fw-download.ubnt.com/data/unifi-dream/879c-UDRULT-5.1.35-7b09bc18-b0ba-48ec-b308-207c3e2bd475.bin>) |

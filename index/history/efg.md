@@ -1,9 +1,10 @@
 # EFG · Enterprise Fortress Gateway
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/efg) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/efg) · 2026-12-28
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5117 | [Notes](<https://community.ui.com/releases/r/udment/6.1.12>) | [da04-UDMENT-6.1.12-42aa701b-c154-5559-8a86-6ed55ae1985d.bin](<https://fw-download.ubnt.com/data/unifi-dream/da04-UDMENT-6.1.12-42aa701b-c154-5559-8a86-6ed55ae1985d.bin>) |
 | 2026-11-26 | 6.0.19 | 5004 | [Notes](<https://community.ui.com/releases/r/udment/6.0.19>) | [a8f6-UDMENT-6.0.19-6b744e60-7d98-55a7-8169-e0503a3b4026.bin](<https://fw-download.ubnt.com/data/unifi-dream/a8f6-UDMENT-6.0.19-6b744e60-7d98-55a7-8169-e0503a3b4026.bin>) |
 | 2026-11-10 | 6.0.17 | 4960 | [Notes](<https://community.ui.com/releases/r/udment/6.0.17>) | [bbfe-UDMENT-6.0.17-75086a13-200f-41bb-a207-1065a893ff5c.bin](<https://fw-download.ubnt.com/data/unifi-dream/bbfe-UDMENT-6.0.17-75086a13-200f-41bb-a207-1065a893ff5c.bin>) |
 | 2026-11-04 | 5.1.35 | 4921 | [Notes](<https://community.ui.com/releases/r/udment/5.1.35>) | [1320-UDMENT-5.1.35-5560a3a2-16ca-48da-b674-264ce7bd6bb5.bin](<https://fw-download.ubnt.com/data/unifi-dream/1320-UDMENT-5.1.35-5560a3a2-16ca-48da-b674-264ce7bd6bb5.bin>) |

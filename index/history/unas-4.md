@@ -1,9 +1,10 @@
 # UNAS-4 · UNAS-4
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/unas-4) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/unas-4) · 2026-12-28
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5129 | [Notes](<https://community.ui.com/releases/r/unas4/6.1.12>) | [5115-UNAS2-6.1.12-dd3b8325-175c-50d9-9f70-3397dad3e7c9.bin](<https://fw-download.ubnt.com/data/unifi-drive/5115-UNAS2-6.1.12-dd3b8325-175c-50d9-9f70-3397dad3e7c9.bin>) |
 | 2026-12-02 | 6.0.20 | 5041 | [Notes](<https://community.ui.com/releases/r/unas4/6.0.20>) | [fa0a-UNAS2-6.0.20-2c6c0e4c-87ed-5161-9e33-825fba345a26.bin](<https://fw-download.ubnt.com/data/unifi-drive/fa0a-UNAS2-6.0.20-2c6c0e4c-87ed-5161-9e33-825fba345a26.bin>) |
 | 2026-11-26 | 6.0.19 | 4991 | [Notes](<https://community.ui.com/releases/r/unas4/6.0.19>) | [69ce-UNAS2-6.0.19-e770c81e-faf3-5694-859a-d5b1e1c37595.bin](<https://fw-download.ubnt.com/data/unifi-drive/69ce-UNAS2-6.0.19-e770c81e-faf3-5694-859a-d5b1e1c37595.bin>) |
 | 2026-11-13 | 6.0.18 | 4983 | [Notes](<https://community.ui.com/releases/r/unas4/6.0.18>) | [c51e-UNAS4-6.0.18-20939f96-7f06-4e2d-8a49-9fd2a04f78d6.bin](<https://fw-download.ubnt.com/data/unifi-drive/c51e-UNAS4-6.0.18-20939f96-7f06-4e2d-8a49-9fd2a04f78d6.bin>) |

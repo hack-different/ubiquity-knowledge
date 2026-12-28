@@ -1,9 +1,10 @@
 # UCG-Industrial · Cloud Gateway Industrial
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ucg-industrial) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ucg-industrial) · 2026-12-28
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5100 | [Notes](<https://community.ui.com/releases/r/ucga6ad/6.1.12>) | [b5ce-UCGA6AD-6.1.12-ba80cbd9-6d83-5a78-bdfe-2173147f8d2d.bin](<https://fw-download.ubnt.com/data/unifi-dream/b5ce-UCGA6AD-6.1.12-ba80cbd9-6d83-5a78-bdfe-2173147f8d2d.bin>) |
 | 2026-11-26 | 6.0.19 | 5021 | [Notes](<https://community.ui.com/releases/r/ucga6ad/6.0.19>) | [9512-UCGA6AD-6.0.19-38d991f0-3b1f-5136-8ab8-4679479f957f.bin](<https://fw-download.ubnt.com/data/unifi-dream/9512-UCGA6AD-6.0.19-38d991f0-3b1f-5136-8ab8-4679479f957f.bin>) |
 | 2026-11-10 | 6.0.17 | 4943 | [Notes](<https://community.ui.com/releases/r/ucga6ad/6.0.17>) | [0fc6-UCGA6AD-6.0.17-ee54275e-603e-4951-b3f6-afa6bb124656.bin](<https://fw-download.ubnt.com/data/unifi-dream/0fc6-UCGA6AD-6.0.17-ee54275e-603e-4951-b3f6-afa6bb124656.bin>) |
 | 2026-11-04 | 5.1.35 | 4917 | [Notes](<https://community.ui.com/releases/r/ucga6ad/5.1.35>) | [31ee-UCGA6AD-5.1.35-95460d5a-4883-46e9-bd13-4e4d0c9d7038.bin](<https://fw-download.ubnt.com/data/unifi-dream/31ee-UCGA6AD-5.1.35-95460d5a-4883-46e9-bd13-4e4d0c9d7038.bin>) |

@@ -1,9 +1,10 @@
 # UDM · Dream Machine
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udm) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udm) · 2026-12-28
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5122 | [Notes](<https://community.ui.com/releases/r/udm/6.1.12>) | [8afb-UDM-6.1.12-d48c0f30-c2cf-5ff7-a80e-5af22b431e6d.bin](<https://fw-download.ubnt.com/data/unifi-dream/8afb-UDM-6.1.12-d48c0f30-c2cf-5ff7-a80e-5af22b431e6d.bin>) |
 | 2026-11-26 | 6.0.19 | 4999 | [Notes](<https://community.ui.com/releases/r/udm/6.0.19>) | [20e0-UDM-6.0.19-bb421aa9-9b92-53d9-a1e5-234cbe0beb90.bin](<https://fw-download.ubnt.com/data/unifi-dream/20e0-UDM-6.0.19-bb421aa9-9b92-53d9-a1e5-234cbe0beb90.bin>) |
 | 2026-11-10 | 6.0.17 | 4965 | [Notes](<https://community.ui.com/releases/r/udm/6.0.17>) | [1cfe-UDM-6.0.17-bf7d3da6-f645-4f33-a002-3f141784b76c.bin](<https://fw-download.ubnt.com/data/unifi-dream/1cfe-UDM-6.0.17-bf7d3da6-f645-4f33-a002-3f141784b76c.bin>) |
 | 2026-11-04 | 5.1.35 | 4925 | [Notes](<https://community.ui.com/releases/r/udm/5.1.35>) | [ea10-UDM-5.1.35-ef73d0ee-11d0-48ea-9ae8-02c173b74d41.bin](<https://fw-download.ubnt.com/data/unifi-dream/ea10-UDM-5.1.35-ef73d0ee-11d0-48ea-9ae8-02c173b74d41.bin>) |

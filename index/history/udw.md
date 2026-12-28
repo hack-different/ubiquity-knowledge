@@ -1,9 +1,10 @@
 # UDW · Dream Wall
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udw) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udw) · 2026-12-28
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5119 | [Notes](<https://community.ui.com/releases/r/udw/6.1.12>) | [db45-UDW-6.1.12-b49a0ba1-ede0-5379-9a4b-de3e991b8b72.bin](<https://fw-download.ubnt.com/data/unifi-dream/db45-UDW-6.1.12-b49a0ba1-ede0-5379-9a4b-de3e991b8b72.bin>) |
 | 2026-11-26 | 6.0.19 | 5002 | [Notes](<https://community.ui.com/releases/r/udw/6.0.19>) | [d4a5-UDW-6.0.19-0b4250a4-9434-51de-93d3-02fee0c522c4.bin](<https://fw-download.ubnt.com/data/unifi-dream/d4a5-UDW-6.0.19-0b4250a4-9434-51de-93d3-02fee0c522c4.bin>) |
 | 2026-11-10 | 6.0.17 | 4962 | [Notes](<https://community.ui.com/releases/r/udw/6.0.17>) | [2d04-UDW-6.0.17-090536d9-3df7-4572-98b3-a909e9659630.bin](<https://fw-download.ubnt.com/data/unifi-dream/2d04-UDW-6.0.17-090536d9-3df7-4572-98b3-a909e9659630.bin>) |
 | 2026-11-04 | 5.1.35 | 4913 | [Notes](<https://community.ui.com/releases/r/udw/5.1.35>) | [0eb5-UDW-5.1.35-9ed31628-ca3c-4d0e-b24e-17872b55d6d6.bin](<https://fw-download.ubnt.com/data/unifi-dream/0eb5-UDW-5.1.35-9ed31628-ca3c-4d0e-b24e-17872b55d6d6.bin>) |

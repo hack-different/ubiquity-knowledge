@@ -1,9 +1,10 @@
 # UDR7 · Dream Router 7
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udr7) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udr7) · 2026-12-28
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5114 | [Notes](<https://community.ui.com/releases/r/udr7/6.1.12>) | [8c28-UDR7-6.1.12-80da6b65-ae27-52b8-b6e6-005712d7545c.bin](<https://fw-download.ubnt.com/data/unifi-dream/8c28-UDR7-6.1.12-80da6b65-ae27-52b8-b6e6-005712d7545c.bin>) |
 | 2026-11-26 | 6.0.19 | 5007 | [Notes](<https://community.ui.com/releases/r/udr7/6.0.19>) | [e076-UDR7-6.0.19-126c655c-5451-5eab-88c9-949a1a6d1901.bin](<https://fw-download.ubnt.com/data/unifi-dream/e076-UDR7-6.0.19-126c655c-5451-5eab-88c9-949a1a6d1901.bin>) |
 | 2026-11-10 | 6.0.17 | 4957 | [Notes](<https://community.ui.com/releases/r/udr7/6.0.17>) | [6334-UDR7-6.0.17-5faa3cf1-26c9-465b-a776-69fcd45d32fb.bin](<https://fw-download.ubnt.com/data/unifi-dream/6334-UDR7-6.0.17-5faa3cf1-26c9-465b-a776-69fcd45d32fb.bin>) |
 | 2026-11-04 | 5.1.35 | 4916 | [Notes](<https://community.ui.com/releases/r/udr7/5.1.35>) | [11ea-UDR7-5.1.35-6d0f05cb-d145-4d0f-86ff-fc526711851a.bin](<https://fw-download.ubnt.com/data/unifi-dream/11ea-UDR7-5.1.35-6d0f05cb-d145-4d0f-86ff-fc526711851a.bin>) |

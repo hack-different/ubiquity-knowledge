@@ -1,9 +1,10 @@
 # UCK-G2 · Cloud Key Gen2
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/uck-g2) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/uck-g2) · 2026-12-28
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5104 | [Notes](<https://community.ui.com/releases/r/uckg2/6.1.12>) | [0df2-UCKG2-6.1.12-543d9461-6b16-5a9a-8bac-2bef10714ee4.bin](<https://fw-download.ubnt.com/data/unifi-cloudkey/0df2-UCKG2-6.1.12-543d9461-6b16-5a9a-8bac-2bef10714ee4.bin>) |
 | 2026-12-08 | 6.1.7 | 5061 | [Notes](<https://community.ui.com/releases/r/uckg2/6.1.7>) | [fc78-UCKG2-6.1.7-6d70b587-3a00-5e8e-8603-3bbe1c27a247.bin](<https://fw-download.ubnt.com/data/unifi-cloudkey/fc78-UCKG2-6.1.7-6d70b587-3a00-5e8e-8603-3bbe1c27a247.bin>) |
 | 2026-11-26 | 6.0.19 | 5017 | [Notes](<https://community.ui.com/releases/r/uckg2/6.0.19>) | [1e42-UCKG2-6.0.19-40543168-013e-5905-b7ff-f6537d1ae8af.bin](<https://fw-download.ubnt.com/data/unifi-cloudkey/1e42-UCKG2-6.0.19-40543168-013e-5905-b7ff-f6537d1ae8af.bin>) |
 | 2026-11-10 | 6.0.17 | 4947 | [Notes](<https://community.ui.com/releases/r/uckg2/6.0.17>) | [532e-UCKG2-6.0.17-9be0309e-b892-48c9-a689-0a26de577b0d.bin](<https://fw-download.ubnt.com/data/unifi-cloudkey/532e-UCKG2-6.0.17-9be0309e-b892-48c9-a689-0a26de577b0d.bin>) |

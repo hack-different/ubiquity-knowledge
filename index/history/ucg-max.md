@@ -1,9 +1,10 @@
 # UCG-Max · Cloud Gateway Max
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ucg-max) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ucg-max) · 2026-12-28
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5102 | [Notes](<https://community.ui.com/releases/r/ucgmax/6.1.12>) | [cb9a-UCGMAX-6.1.12-16c11e5d-6faa-50e7-82c6-929089a33aea.bin](<https://fw-download.ubnt.com/data/unifi-dream/cb9a-UCGMAX-6.1.12-16c11e5d-6faa-50e7-82c6-929089a33aea.bin>) |
 | 2026-11-26 | 6.0.19 | 5019 | [Notes](<https://community.ui.com/releases/r/ucgmax/6.0.19>) | [757e-UCGMAX-6.0.19-f5ac9295-f3b3-5206-8512-e7b30ec6a75e.bin](<https://fw-download.ubnt.com/data/unifi-dream/757e-UCGMAX-6.0.19-f5ac9295-f3b3-5206-8512-e7b30ec6a75e.bin>) |
 | 2026-11-10 | 6.0.17 | 4945 | [Notes](<https://community.ui.com/releases/r/ucgmax/6.0.17>) | [9420-UCGMAX-6.0.17-4993fb23-dbe4-4d5e-a91d-3f2563653393.bin](<https://fw-download.ubnt.com/data/unifi-dream/9420-UCGMAX-6.0.17-4993fb23-dbe4-4d5e-a91d-3f2563653393.bin>) |
 | 2026-11-04 | 5.1.35 | 4919 | [Notes](<https://community.ui.com/releases/r/ucgmax/5.1.35>) | [d888-UCGMAX-5.1.35-1dea8cd3-9455-4b33-93f0-ab928e43ea46.bin](<https://fw-download.ubnt.com/data/unifi-dream/d888-UCGMAX-5.1.35-1dea8cd3-9455-4b33-93f0-ab928e43ea46.bin>) |

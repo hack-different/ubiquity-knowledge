@@ -1,9 +1,10 @@
 # ENVR · Enterprise Network Video Recorder
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/envr) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/envr) · 2026-12-28
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5107 | [Notes](<https://community.ui.com/releases/r/envr/6.1.12>) | [226e-ENVR-6.1.12-a432de39-6402-5ab1-b682-57fdeb587719.bin](<https://fw-download.ubnt.com/data/unifi-nvr/226e-ENVR-6.1.12-a432de39-6402-5ab1-b682-57fdeb587719.bin>) |
 | 2026-12-08 | 6.1.7 | 5058 | [Notes](<https://community.ui.com/releases/r/envr/6.1.7>) | [d905-ENVR-6.1.7-0c8e55cb-e5af-5f7d-b9d3-55a472d195f2.bin](<https://fw-download.ubnt.com/data/unifi-nvr/d905-ENVR-6.1.7-0c8e55cb-e5af-5f7d-b9d3-55a472d195f2.bin>) |
 | 2026-11-26 | 6.0.19 | 5014 | [Notes](<https://community.ui.com/releases/r/envr/6.0.19>) | [b436-ENVR-6.0.19-002f4dc1-cfc5-5b46-99eb-1be8a6446d2a.bin](<https://fw-download.ubnt.com/data/unifi-nvr/b436-ENVR-6.0.19-002f4dc1-cfc5-5b46-99eb-1be8a6446d2a.bin>) |
 | 2026-11-10 | 6.0.17 | 4950 | [Notes](<https://community.ui.com/releases/r/envr/6.0.17>) | [7527-ENVR-6.0.17-8128e61f-6ece-4f0e-b4b3-74b584833a82.bin](<https://fw-download.ubnt.com/data/unifi-nvr/7527-ENVR-6.0.17-8128e61f-6ece-4f0e-b4b3-74b584833a82.bin>) |

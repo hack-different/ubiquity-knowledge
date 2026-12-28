@@ -1,9 +1,10 @@
 # UCG-Fiber · Cloud Gateway Fiber
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ucg-fiber) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ucg-fiber) · 2026-12-28
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5103 | [Notes](<https://community.ui.com/releases/r/ucgf/6.1.12>) | [5a72-UCGF-6.1.12-ccdddcaa-66f4-5389-909a-531e4ac8ec4c.bin](<https://fw-download.ubnt.com/data/unifi-dream/5a72-UCGF-6.1.12-ccdddcaa-66f4-5389-909a-531e4ac8ec4c.bin>) |
 | 2026-11-26 | 6.0.19 | 5018 | [Notes](<https://community.ui.com/releases/r/ucgf/6.0.19>) | [6f2e-UCGF-6.0.19-3ee992eb-17be-5eb0-99e9-a756eb76b19c.bin](<https://fw-download.ubnt.com/data/unifi-dream/6f2e-UCGF-6.0.19-3ee992eb-17be-5eb0-99e9-a756eb76b19c.bin>) |
 | 2026-11-10 | 6.0.17 | 4946 | [Notes](<https://community.ui.com/releases/r/ucgf/6.0.17>) | [b1d0-UCGF-6.0.17-282ac4ec-5a77-4e25-81be-db42a151fe45.bin](<https://fw-download.ubnt.com/data/unifi-dream/b1d0-UCGF-6.0.17-282ac4ec-5a77-4e25-81be-db42a151fe45.bin>) |
 | 2026-11-04 | 5.1.35 | 4920 | [Notes](<https://community.ui.com/releases/r/ucgf/5.1.35>) | [14e2-UCGF-5.1.35-93aded3f-08cd-4361-99c5-b53e7fe134dd.bin](<https://fw-download.ubnt.com/data/unifi-dream/14e2-UCGF-5.1.35-93aded3f-08cd-4361-99c5-b53e7fe134dd.bin>) |

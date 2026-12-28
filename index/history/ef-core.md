@@ -1,9 +1,10 @@
 # EF-Core · Enterprise Firewall Core
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ef-core) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ef-core) · 2026-12-28
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5118 | [Notes](<https://community.ui.com/releases/r/efgcore/6.1.12>) | [4b2a-EFGCORE-6.1.12-d157fa96-1e3e-5750-967b-c6ed9f8e767a.bin](<https://fw-download.ubnt.com/data/unifi-dream/4b2a-EFGCORE-6.1.12-d157fa96-1e3e-5750-967b-c6ed9f8e767a.bin>) |
 | 2026-11-26 | 6.0.19 | 5003 | [Notes](<https://community.ui.com/releases/r/efgcore/6.0.19>) | [df98-EFGCORE-6.0.19-cc4172aa-0eda-5c7c-abcc-5ad4417fc235.bin](<https://fw-download.ubnt.com/data/unifi-dream/df98-EFGCORE-6.0.19-cc4172aa-0eda-5c7c-abcc-5ad4417fc235.bin>) |
 | 2026-11-10 | 6.0.17 | 4961 | [Notes](<https://community.ui.com/releases/r/efgcore/6.0.17>) | [060e-EFGCORE-6.0.17-9ee6cd5d-dac8-4793-ab1c-30b058134e1d.bin](<https://fw-download.ubnt.com/data/unifi-dream/060e-EFGCORE-6.0.17-9ee6cd5d-dac8-4793-ab1c-30b058134e1d.bin>) |
 | 2026-11-04 | 5.1.35 | 4922 | [Notes](<https://community.ui.com/releases/r/efgcore/5.1.35>) | [942e-EFGCORE-5.1.35-b4a26a27-598b-466a-aac9-d657492a813d.bin](<https://fw-download.ubnt.com/data/unifi-dream/942e-EFGCORE-5.1.35-b4a26a27-598b-466a-aac9-d657492a813d.bin>) |

@@ -1,9 +1,10 @@
 # UNVR-Instant · Network Video Recorder Instant
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/unvr-instant) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/unvr-instant) · 2026-12-28
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5111 | [Notes](<https://community.ui.com/releases/r/unvrins/6.1.12>) | [a678-UNVRINS-6.1.12-1da2e96c-406d-517d-90f7-fe0e2f5312ab.bin](<https://fw-download.ubnt.com/data/unifi-nvr/a678-UNVRINS-6.1.12-1da2e96c-406d-517d-90f7-fe0e2f5312ab.bin>) |
 | 2026-12-08 | 6.1.7 | 5054 | [Notes](<https://community.ui.com/releases/r/unvrins/6.1.7>) | [7121-UNVRINS-6.1.7-b014ac03-5bae-5012-a98f-194f507789e5.bin](<https://fw-download.ubnt.com/data/unifi-nvr/7121-UNVRINS-6.1.7-b014ac03-5bae-5012-a98f-194f507789e5.bin>) |
 | 2026-11-26 | 6.0.19 | 5010 | [Notes](<https://community.ui.com/releases/r/unvrins/6.0.19>) | [e80a-UNVRINS-6.0.19-e41e4efb-a280-5eea-971b-2d8c96cb3cb0.bin](<https://fw-download.ubnt.com/data/unifi-nvr/e80a-UNVRINS-6.0.19-e41e4efb-a280-5eea-971b-2d8c96cb3cb0.bin>) |
 | 2026-11-10 | 6.0.17 | 4954 | [Notes](<https://community.ui.com/releases/r/unvrins/6.0.17>) | [868c-UNVRINS-6.0.17-18d8285b-b2d7-41f8-9e85-2a333d2ef90e.bin](<https://fw-download.ubnt.com/data/unifi-nvr/868c-UNVRINS-6.0.17-18d8285b-b2d7-41f8-9e85-2a333d2ef90e.bin>) |

@@ -1,6 +1,6 @@
 # Ubiquiti devices and firmware
 
-Snapshot 2026-12-27 · 549 products · 419 with firmware · 2,713 distinct listings
+Snapshot 2026-12-28 · 549 products · 419 with firmware · 2,739 distinct listings
 
 Select a model for its release history. Models with zero listings link to the vendor page. Dates reflect publication order. Several images may share a date.
 
@@ -229,26 +229,26 @@ Select a model for its release history. Models with zero listings link to the ve
 | [UBB-XG](<history/ubb-xg.md>) | Building Bridge XG | 10 | 2.2.1 | 2026-11-12 |
 | [UC-CK](<history/uc-ck.md>) | Cloud Key | 10 | 1.1.19 | 2021-04-06 |
 | [UCI](<history/uci.md>) | UCI | 5 | 1.5.3 | 2026-11-05 |
-| [UCK-G2](<history/uck-g2.md>) | Cloud Key Gen2 | 56 | 6.1.7 | 2026-12-08 |
-| [UCK-G2-PLUS](<history/uck-g2-plus.md>) | Cloud Key G2 Plus | 56 | 6.1.7 | 2026-12-08 |
+| [UCK-G2](<history/uck-g2.md>) | Cloud Key Gen2 | 57 | 6.1.12 | 2026-12-28 |
+| [UCK-G2-PLUS](<history/uck-g2-plus.md>) | Cloud Key G2 Plus | 57 | 6.1.12 | 2026-12-28 |
 | [UDB](<history/udb.md>) | Device Bridge | 2 | 6.5.87 | 2024-12-18 |
 | [UDB-IoT](<history/udb-iot.md>) | Device Bridge IoT | 2 | 6.7.59 | 2026-11-27 |
 | [UDB-Pro](<history/udb-pro.md>) | Device Bridge Pro | 9 | 1.5.3 | 2026-11-12 |
 | [UDB-Pro-Sector](<history/udb-pro-sector.md>) | Device Bridge Pro Sector | 7 | 1.5.3 | 2026-11-12 |
 | [UDB-Switch](<history/udb-switch.md>) | Device Bridge Switch | 5 | 8.8.16 | 2026-12-08 |
-| [UDM](<history/udm.md>) | Dream Machine | 45 | 6.0.19 | 2026-11-26 |
-| [UDM-Beast](<history/udm-beast.md>) | Dream Machine Beast | 11 | 6.0.19 | 2026-11-26 |
-| [UDM-Pro](<history/udm-pro.md>) | Dream Machine Pro | 50 | 6.0.19 | 2026-11-26 |
-| [UDM-Pro-Max](<history/udm-pro-max.md>) | Dream Machine Pro Max | 21 | 6.0.19 | 2026-11-26 |
-| [UDM-SE](<history/udm-se.md>) | Dream Machine Special Edition | 35 | 6.0.19 | 2026-11-26 |
-| [UDR](<history/udr.md>) | Dream Router | 29 | 6.0.19 | 2026-11-26 |
-| [UDW](<history/udw.md>) | Dream Wall | 25 | 6.0.19 | 2026-11-26 |
+| [UDM](<history/udm.md>) | Dream Machine | 46 | 6.1.12 | 2026-12-28 |
+| [UDM-Beast](<history/udm-beast.md>) | Dream Machine Beast | 12 | 6.1.12 | 2026-12-28 |
+| [UDM-Pro](<history/udm-pro.md>) | Dream Machine Pro | 51 | 6.1.12 | 2026-12-28 |
+| [UDM-Pro-Max](<history/udm-pro-max.md>) | Dream Machine Pro Max | 22 | 6.1.12 | 2026-12-28 |
+| [UDM-SE](<history/udm-se.md>) | Dream Machine Special Edition | 36 | 6.1.12 | 2026-12-28 |
+| [UDR](<history/udr.md>) | Dream Router | 30 | 6.1.12 | 2026-12-28 |
+| [UDW](<history/udw.md>) | Dream Wall | 26 | 6.1.12 | 2026-12-28 |
 | [UK-Ultra](<history/uk-ultra.md>) | Swiss Army Knife Ultra | 5 | 6.8.2 | 2026-02-10 |
 | [UMA-D](<https://ui.com/download/software/uma-d>) | AP Mesh Dual-Band Antenna | 0 |  |  |
-| [UNAS-2](<history/unas-2.md>) | UNAS-2 | 5 | 6.0.20 | 2026-12-02 |
-| [UNAS-4](<history/unas-4.md>) | UNAS-4 | 13 | 6.0.20 | 2026-12-02 |
+| [UNAS-2](<history/unas-2.md>) | UNAS-2 | 6 | 6.1.12 | 2026-12-28 |
+| [UNAS-4](<history/unas-4.md>) | UNAS-4 | 14 | 6.1.12 | 2026-12-28 |
 | [UNAS-Pro](<history/unas-pro.md>) | UNAS-Pro | 33 | 6.0.20 | 2026-12-02 |
-| [UNAS-Pro-4](<history/unas-pro-4.md>) | UNAS-Pro-4 | 13 | 6.0.20 | 2026-12-02 |
+| [UNAS-Pro-4](<history/unas-pro-4.md>) | UNAS-Pro-4 | 14 | 6.1.12 | 2026-12-28 |
 | [UNAS-Pro-8](<history/unas-pro-8.md>) | UNAS-Pro-8 | 14 | 6.0.20 | 2026-12-02 |
 | [UniFi OS Server](<https://ui.com/download/software/unifi-os-server>) | UniFi OS Server | 0 |  |  |
 | [UTR](<history/utr.md>) | UniFi Travel Router | 6 | 6.6.123 | 2026-12-11 |
@@ -277,14 +277,14 @@ Select a model for its release history. Models with zero listings link to the ve
 
 | Model | Name | Listings | Most recent | Published |
 | --- | --- | ---: | --- | --- |
-| [ENVR](<history/envr.md>) | Enterprise Network Video Recorder | 23 | 6.1.7 | 2026-12-08 |
-| [ENVR-Core](<history/envr-core.md>) | Enterprise Network Video Recorder Core | 12 | 6.1.7 | 2026-12-08 |
+| [ENVR](<history/envr.md>) | Enterprise Network Video Recorder | 24 | 6.1.12 | 2026-12-28 |
+| [ENVR-Core](<history/envr-core.md>) | Enterprise Network Video Recorder Core | 13 | 6.1.12 | 2026-12-28 |
 | [UniFi-MA](<https://ui.com/download/software/unifi-ma>) | unifi-ma | 0 |  |  |
-| [UNVR](<history/unvr.md>) | Network Video Recorder | 49 | 6.1.7 | 2026-12-08 |
+| [UNVR](<history/unvr.md>) | Network Video Recorder | 50 | 6.1.12 | 2026-12-28 |
 | [UNVR-G2](<history/unvr-g2.md>) | Network Video Recorder G2 | 11 | 6.1.7 | 2026-12-08 |
-| [UNVR-G2-Pro](<history/unvr-g2-pro.md>) | Network Video Recorder G2 Pro | 11 | 6.1.7 | 2026-12-08 |
-| [UNVR-Instant](<history/unvr-instant.md>) | Network Video Recorder Instant | 17 | 6.1.7 | 2026-12-08 |
-| [UNVR-Pro](<history/unvr-pro.md>) | Network Video Recorder Professional | 46 | 6.1.7 | 2026-12-08 |
+| [UNVR-G2-Pro](<history/unvr-g2-pro.md>) | Network Video Recorder G2 Pro | 12 | 6.1.12 | 2026-12-28 |
+| [UNVR-Instant](<history/unvr-instant.md>) | Network Video Recorder Instant | 18 | 6.1.12 | 2026-12-28 |
+| [UNVR-Pro](<history/unvr-pro.md>) | Network Video Recorder Professional | 47 | 6.1.12 | 2026-12-28 |
 | [UVC-G3](<history/uvc-g3.md>) | G3 | 20 | 4.51.4 | 2025-02-03 |
 | [UVC-G3-AF](<history/uvc-g3-af.md>) | G3 | 15 | 4.51.4 | 2025-02-03 |
 | [UVC-G3-BULLET](<history/uvc-g3-bullet.md>) | G3 Bullet | 6 | 4.51.4 | 2025-02-03 |
@@ -305,8 +305,8 @@ Select a model for its release history. Models with zero listings link to the ve
 
 | Model | Name | Listings | Most recent | Published |
 | --- | --- | ---: | --- | --- |
-| [EF-Core](<history/ef-core.md>) | Enterprise Firewall Core | 9 | 6.0.19 | 2026-11-26 |
-| [EFG](<history/efg.md>) | Enterprise Fortress Gateway | 21 | 6.0.19 | 2026-11-26 |
+| [EF-Core](<history/ef-core.md>) | Enterprise Firewall Core | 10 | 6.1.12 | 2026-12-28 |
+| [EFG](<history/efg.md>) | Enterprise Fortress Gateway | 22 | 6.1.12 | 2026-12-28 |
 | [USG](<history/usg.md>) | USG | 10 | 4.4.57 | 2023-01-23 |
 | [USG-PRO-4](<history/usg-pro-4.md>) | Security Gateway Professional | 10 | 4.4.57 | 2023-01-23 |
 | [UXG-Enterprise](<history/uxg-enterprise.md>) | Gateway Enterprise | 10 | 6.0.19 | 2026-12-01 |
@@ -403,12 +403,12 @@ Select a model for its release history. Models with zero listings link to the ve
 
 | Model | Name | Listings | Most recent | Published |
 | --- | --- | ---: | --- | --- |
-| [UCG-Fiber](<history/ucg-fiber.md>) | Cloud Gateway Fiber | 18 | 6.0.19 | 2026-11-26 |
-| [UCG-Industrial](<history/ucg-industrial.md>) | Cloud Gateway Industrial | 11 | 6.0.19 | 2026-11-26 |
-| [UCG-Max](<history/ucg-max.md>) | Cloud Gateway Max | 20 | 6.0.19 | 2026-11-26 |
-| [UCG-Ultra](<history/ucg-ultra.md>) | Cloud Gateway Ultra | 23 | 6.0.19 | 2026-11-26 |
-| [UDR-5G-Max](<history/udr-5g-max.md>) | Dream Router 5G Max | 10 | 6.0.19 | 2026-11-26 |
-| [UDR7](<history/udr7.md>) | Dream Router 7 | 18 | 6.0.19 | 2026-11-26 |
+| [UCG-Fiber](<history/ucg-fiber.md>) | Cloud Gateway Fiber | 19 | 6.1.12 | 2026-12-28 |
+| [UCG-Industrial](<history/ucg-industrial.md>) | Cloud Gateway Industrial | 12 | 6.1.12 | 2026-12-28 |
+| [UCG-Max](<history/ucg-max.md>) | Cloud Gateway Max | 21 | 6.1.12 | 2026-12-28 |
+| [UCG-Ultra](<history/ucg-ultra.md>) | Cloud Gateway Ultra | 24 | 6.1.12 | 2026-12-28 |
+| [UDR-5G-Max](<history/udr-5g-max.md>) | Dream Router 5G Max | 11 | 6.1.12 | 2026-12-28 |
+| [UDR7](<history/udr7.md>) | Dream Router 7 | 19 | 6.1.12 | 2026-12-28 |
 | [UX7](<history/ux7.md>) | Express 7 | 16 | 5.2.17 | 2026-12-01 |
 
 ## UniFi® Talk

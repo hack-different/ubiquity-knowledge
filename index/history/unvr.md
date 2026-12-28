@@ -1,9 +1,10 @@
 # UNVR · Network Video Recorder
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/unvr) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/unvr) · 2026-12-28
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5113 | [Notes](<https://community.ui.com/releases/r/unvr/6.1.12>) | [6364-UNVR-6.1.12-d6153f6d-07c9-58c3-b4ca-45c7b133b791.bin](<https://fw-download.ubnt.com/data/unifi-nvr/6364-UNVR-6.1.12-d6153f6d-07c9-58c3-b4ca-45c7b133b791.bin>) |
 | 2026-12-08 | 6.1.7 | 5052 | [Notes](<https://community.ui.com/releases/r/unvr/6.1.7>) | [2275-UNVR-6.1.7-51d5c1ff-1a2a-50ba-847a-2323a9ad5c82.bin](<https://fw-download.ubnt.com/data/unifi-nvr/2275-UNVR-6.1.7-51d5c1ff-1a2a-50ba-847a-2323a9ad5c82.bin>) |
 | 2026-11-26 | 6.0.19 | 5008 | [Notes](<https://community.ui.com/releases/r/unvr/6.0.19>) | [074e-UNVR-6.0.19-47a6e807-3083-542e-9f30-6e9a029fc3b8.bin](<https://fw-download.ubnt.com/data/unifi-nvr/074e-UNVR-6.0.19-47a6e807-3083-542e-9f30-6e9a029fc3b8.bin>) |
 | 2026-11-10 | 6.0.17 | 4956 | [Notes](<https://community.ui.com/releases/r/unvr/6.0.17>) | [16cd-UNVR-6.0.17-b6d4a1c5-98c9-41c9-94c6-2a259d4bccd0.bin](<https://fw-download.ubnt.com/data/unifi-nvr/16cd-UNVR-6.0.17-b6d4a1c5-98c9-41c9-94c6-2a259d4bccd0.bin>) |

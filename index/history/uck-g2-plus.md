@@ -1,9 +1,10 @@
 # UCK-G2-PLUS · Cloud Key G2 Plus
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/uck-g2-plus) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/uck-g2-plus) · 2026-12-28
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5105 | [Notes](<https://community.ui.com/releases/r/uckp/6.1.12>) | [d5ba-UCKP-6.1.12-8c19c450-a44c-5ca0-a7ae-117c68155f99.bin](<https://fw-download.ubnt.com/data/unifi-cloudkey/d5ba-UCKP-6.1.12-8c19c450-a44c-5ca0-a7ae-117c68155f99.bin>) |
 | 2026-12-08 | 6.1.7 | 5060 | [Notes](<https://community.ui.com/releases/r/uckp/6.1.7>) | [e2d0-UCKP-6.1.7-2a0dffb3-e465-5830-9af4-d5fcaf8e6f3c.bin](<https://fw-download.ubnt.com/data/unifi-cloudkey/e2d0-UCKP-6.1.7-2a0dffb3-e465-5830-9af4-d5fcaf8e6f3c.bin>) |
 | 2026-11-26 | 6.0.19 | 5016 | [Notes](<https://community.ui.com/releases/r/uckp/6.0.19>) | [db82-UCKP-6.0.19-edc6ffac-331e-52e7-83c7-5f4ad2729c1b.bin](<https://fw-download.ubnt.com/data/unifi-cloudkey/db82-UCKP-6.0.19-edc6ffac-331e-52e7-83c7-5f4ad2729c1b.bin>) |
 | 2026-11-10 | 6.0.17 | 4948 | [Notes](<https://community.ui.com/releases/r/uckp/6.0.17>) | [6962-UCKP-6.0.17-d308c06a-2c38-40c8-8c20-086db847a17f.bin](<https://fw-download.ubnt.com/data/unifi-cloudkey/6962-UCKP-6.0.17-d308c06a-2c38-40c8-8c20-086db847a17f.bin>) |

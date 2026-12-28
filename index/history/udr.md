@@ -1,9 +1,10 @@
 # UDR · Dream Router
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udr) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udr) · 2026-12-28
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5115 | [Notes](<https://community.ui.com/releases/r/udr/6.1.12>) | [57ec-UDR-6.1.12-6d6f94af-b387-5a8a-833e-10587af9ac2e.bin](<https://fw-download.ubnt.com/data/unifi-dream/57ec-UDR-6.1.12-6d6f94af-b387-5a8a-833e-10587af9ac2e.bin>) |
 | 2026-11-26 | 6.0.19 | 5006 | [Notes](<https://community.ui.com/releases/r/udr/6.0.19>) | [4646-UDR-6.0.19-c302057a-fc8e-5a48-9863-015be2d7cf7a.bin](<https://fw-download.ubnt.com/data/unifi-dream/4646-UDR-6.0.19-c302057a-fc8e-5a48-9863-015be2d7cf7a.bin>) |
 | 2026-11-10 | 6.0.17 | 4958 | [Notes](<https://community.ui.com/releases/r/udr/6.0.17>) | [bf56-UDR-6.0.17-5c4001d0-5340-4f15-b2a8-9d839df59eda.bin](<https://fw-download.ubnt.com/data/unifi-dream/bf56-UDR-6.0.17-5c4001d0-5340-4f15-b2a8-9d839df59eda.bin>) |
 | 2026-11-04 | 5.1.35 | 4915 | [Notes](<https://community.ui.com/releases/r/udr/5.1.35>) | [ddc6-UDR-5.1.35-7adf928c-2270-406c-b0ee-b343b8477900.bin](<https://fw-download.ubnt.com/data/unifi-dream/ddc6-UDR-5.1.35-7adf928c-2270-406c-b0ee-b343b8477900.bin>) |
