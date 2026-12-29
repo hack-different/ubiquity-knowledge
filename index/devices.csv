@@ -76,7 +76,7 @@ bullet-2-hp,Bullet 2 HP,Bullet 2 HP,airMAX®,,https://ui.com/download/software/b
 bullet-5,Bullet 5,Bullet 5,airMAX®,,https://ui.com/download/software/bullet-5,1,v4.0.4,2015-07-27
 bullet-m,Bullet M,Bullet M,airMAX®,,https://ui.com/download/software/bullet-m,0,,
 bulletac-ip67,BulletAC-IP67,airMAX Bullet AC IP67,airMAX®,,https://ui.com/download/software/bulletac-ip67,22,8.7.25,2026-08-06
-ck-enterprise,CK-Enterprise,Cloud Key Enterprise,UniFi®,,https://ui.com/download/software/ck-enterprise,29,6.1.7,2026-12-08
+ck-enterprise,CK-Enterprise,Cloud Key Enterprise,UniFi®,,https://ui.com/download/software/ck-enterprise,30,6.1.12,2026-12-28
 ckg2-rm,CKG2-RM,Cloud Key Rack Mount,UniFi®,,https://ui.com/download/software/ckg2-rm,0,,
 e7,E7,E7,UniFi®,ACCESS_POINT,https://ui.com/download/software/e7,13,8.8.16,2026-12-08
 e7-audience,E7-Audience,E7 Audience,UniFi®,ACCESS_POINT,https://ui.com/download/software/e7-audience,11,8.8.16,2026-12-08
@@ -94,7 +94,7 @@ ecs-aggregation,ECS-Aggregation,Enterprise Campus Aggregation,UniFi® Switching,
 ecs-core,ECS-Core,Enterprise Campus Core,UniFi® Switching,SWITCH,https://ui.com/download/software/ecs-core,3,4.0.4,2026-12-17
 ef-core,EF-Core,Enterprise Firewall Core,UniFi® Routing,CONSOLE,https://ui.com/download/software/ef-core,10,6.1.12,2026-12-28
 efg,EFG,Enterprise Fortress Gateway,UniFi® Routing,CONSOLE,https://ui.com/download/software/efg,22,6.1.12,2026-12-28
-enas,ENAS,ENAS,UniFi®,CONSOLE,https://ui.com/download/software/enas,8,6.0.20,2026-12-02
+enas,ENAS,ENAS,UniFi®,CONSOLE,https://ui.com/download/software/enas,9,6.1.12,2026-12-28
 envr,ENVR,Enterprise Network Video Recorder,UniFi® Protect,,https://ui.com/download/software/envr,24,6.1.12,2026-12-28
 envr-core,ENVR-Core,Enterprise Network Video Recorder Core,UniFi® Protect,CONSOLE,https://ui.com/download/software/envr-core,13,6.1.12,2026-12-28
 ep24v72w,EP-24V-72W,EdgePower Supply,Accessories,,https://ui.com/download/software/ep24v72w,14,1.14.0,2025-07-30
@@ -418,14 +418,14 @@ uk-ultra,UK-Ultra,Swiss Army Knife Ultra,UniFi®,ACCESS_POINT,https://ui.com/dow
 uma-d,UMA-D,AP Mesh Dual-Band Antenna,UniFi®,,https://ui.com/download/software/uma-d,0,,
 unas-2,UNAS-2,UNAS-2,UniFi®,CONSOLE,https://ui.com/download/software/unas-2,6,6.1.12,2026-12-28
 unas-4,UNAS-4,UNAS-4,UniFi®,CONSOLE,https://ui.com/download/software/unas-4,14,6.1.12,2026-12-28
-unas-pro,UNAS-Pro,UNAS-Pro,UniFi®,CONSOLE,https://ui.com/download/software/unas-pro,33,6.0.20,2026-12-02
+unas-pro,UNAS-Pro,UNAS-Pro,UniFi®,CONSOLE,https://ui.com/download/software/unas-pro,34,6.1.12,2026-12-28
 unas-pro-4,UNAS-Pro-4,UNAS-Pro-4,UniFi®,CONSOLE,https://ui.com/download/software/unas-pro-4,14,6.1.12,2026-12-28
-unas-pro-8,UNAS-Pro-8,UNAS-Pro-8,UniFi®,CONSOLE,https://ui.com/download/software/unas-pro-8,14,6.0.20,2026-12-02
+unas-pro-8,UNAS-Pro-8,UNAS-Pro-8,UniFi®,CONSOLE,https://ui.com/download/software/unas-pro-8,15,6.1.12,2026-12-28
 unifi-os-server,UniFi OS Server,UniFi OS Server,UniFi®,CONSOLE,https://ui.com/download/software/unifi-os-server,0,,
 unifi-ma,UniFi-MA,unifi-ma,UniFi® Protect,,https://ui.com/download/software/unifi-ma,0,,
 universal-arm-bracket,Universal Arm Bracket,Universal Antenna Mount,Accessories,,https://ui.com/download/software/universal-arm-bracket,0,,
 unvr,UNVR,Network Video Recorder,UniFi® Protect,,https://ui.com/download/software/unvr,50,6.1.12,2026-12-28
-unvr-g2,UNVR-G2,Network Video Recorder G2,UniFi® Protect,CONSOLE,https://ui.com/download/software/unvr-g2,11,6.1.7,2026-12-08
+unvr-g2,UNVR-G2,Network Video Recorder G2,UniFi® Protect,CONSOLE,https://ui.com/download/software/unvr-g2,12,6.1.12,2026-12-28
 unvr-g2-pro,UNVR-G2-Pro,Network Video Recorder G2 Pro,UniFi® Protect,CONSOLE,https://ui.com/download/software/unvr-g2-pro,12,6.1.12,2026-12-28
 unvr-instant,UNVR-Instant,Network Video Recorder Instant,UniFi® Protect,CONSOLE,https://ui.com/download/software/unvr-instant,18,6.1.12,2026-12-28
 unvr-pro,UNVR-Pro,Network Video Recorder Professional,UniFi® Protect,,https://ui.com/download/software/unvr-pro,47,6.1.12,2026-12-28

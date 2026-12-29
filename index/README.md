@@ -1,6 +1,6 @@
 # Ubiquiti devices and firmware
 
-Snapshot 2026-12-28 · 549 products · 419 with firmware · 2,739 distinct listings
+Snapshot 2026-12-29 · 549 products · 419 with firmware · 2,744 distinct listings
 
 Select a model for its release history. Models with zero listings link to the vendor page. Dates reflect publication order. Several images may share a date.
 
@@ -175,12 +175,12 @@ Select a model for its release history. Models with zero listings link to the ve
 
 | Model | Name | Listings | Most recent | Published |
 | --- | --- | ---: | --- | --- |
-| [CK-Enterprise](<history/ck-enterprise.md>) | Cloud Key Enterprise | 29 | 6.1.7 | 2026-12-08 |
+| [CK-Enterprise](<history/ck-enterprise.md>) | Cloud Key Enterprise | 30 | 6.1.12 | 2026-12-28 |
 | [CKG2-RM](<https://ui.com/download/software/ckg2-rm>) | Cloud Key Rack Mount | 0 |  |  |
 | [E7](<history/e7.md>) | E7 | 13 | 8.8.16 | 2026-12-08 |
 | [E7-Audience](<history/e7-audience.md>) | E7 Audience | 11 | 8.8.16 | 2026-12-08 |
 | [E7-Campus](<history/e7-campus.md>) | E7 Campus | 11 | 8.8.16 | 2026-12-08 |
-| [ENAS](<history/enas.md>) | ENAS | 8 | 6.0.20 | 2026-12-02 |
+| [ENAS](<history/enas.md>) | ENAS | 9 | 6.1.12 | 2026-12-28 |
 | [U-AirWire](<history/u-airwire.md>) | AirWire | 5 | 8.8.16 | 2026-12-08 |
 | [U5G](<history/u5g.md>) | 5G Backup | 3 | 1.5.7 | 2026-11-26 |
 | [U5G-Max](<history/u5g-max.md>) | 5G Max | 5 | 8.0.4 | 2026-11-05 |
@@ -247,9 +247,9 @@ Select a model for its release history. Models with zero listings link to the ve
 | [UMA-D](<https://ui.com/download/software/uma-d>) | AP Mesh Dual-Band Antenna | 0 |  |  |
 | [UNAS-2](<history/unas-2.md>) | UNAS-2 | 6 | 6.1.12 | 2026-12-28 |
 | [UNAS-4](<history/unas-4.md>) | UNAS-4 | 14 | 6.1.12 | 2026-12-28 |
-| [UNAS-Pro](<history/unas-pro.md>) | UNAS-Pro | 33 | 6.0.20 | 2026-12-02 |
+| [UNAS-Pro](<history/unas-pro.md>) | UNAS-Pro | 34 | 6.1.12 | 2026-12-28 |
 | [UNAS-Pro-4](<history/unas-pro-4.md>) | UNAS-Pro-4 | 14 | 6.1.12 | 2026-12-28 |
-| [UNAS-Pro-8](<history/unas-pro-8.md>) | UNAS-Pro-8 | 14 | 6.0.20 | 2026-12-02 |
+| [UNAS-Pro-8](<history/unas-pro-8.md>) | UNAS-Pro-8 | 15 | 6.1.12 | 2026-12-28 |
 | [UniFi OS Server](<https://ui.com/download/software/unifi-os-server>) | UniFi OS Server | 0 |  |  |
 | [UTR](<history/utr.md>) | UniFi Travel Router | 6 | 6.6.123 | 2026-12-11 |
 | [UTR-LR](<history/utr-lr.md>) | UniFi Travel Router Long-Range | 2 | 6.6.123 | 2026-12-11 |
@@ -281,7 +281,7 @@ Select a model for its release history. Models with zero listings link to the ve
 | [ENVR-Core](<history/envr-core.md>) | Enterprise Network Video Recorder Core | 13 | 6.1.12 | 2026-12-28 |
 | [UniFi-MA](<https://ui.com/download/software/unifi-ma>) | unifi-ma | 0 |  |  |
 | [UNVR](<history/unvr.md>) | Network Video Recorder | 50 | 6.1.12 | 2026-12-28 |
-| [UNVR-G2](<history/unvr-g2.md>) | Network Video Recorder G2 | 11 | 6.1.7 | 2026-12-08 |
+| [UNVR-G2](<history/unvr-g2.md>) | Network Video Recorder G2 | 12 | 6.1.12 | 2026-12-28 |
 | [UNVR-G2-Pro](<history/unvr-g2-pro.md>) | Network Video Recorder G2 Pro | 12 | 6.1.12 | 2026-12-28 |
 | [UNVR-Instant](<history/unvr-instant.md>) | Network Video Recorder Instant | 18 | 6.1.12 | 2026-12-28 |
 | [UNVR-Pro](<history/unvr-pro.md>) | Network Video Recorder Professional | 47 | 6.1.12 | 2026-12-28 |

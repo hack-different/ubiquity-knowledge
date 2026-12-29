@@ -1,9 +1,10 @@
 # UNAS-Pro · UNAS-Pro
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/unas-pro) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/unas-pro) · 2026-12-29
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | 6.1.12 | 5128 | [Notes](<https://community.ui.com/releases/r/unaspro/6.1.12>) | [acb8-UNASPRO8-6.1.12-8d8a969f-6830-5099-82cf-ca4215ae283c.bin](<https://fw-download.ubnt.com/data/unifi-drive/acb8-UNASPRO8-6.1.12-8d8a969f-6830-5099-82cf-ca4215ae283c.bin>) |
 | 2026-12-02 | 6.0.20 | 5039 | [Notes](<https://community.ui.com/releases/r/unaspro/6.0.20>) | [f562-UNASPRO8-6.0.20-41042a29-476c-5f0a-94c5-64704a3791c6.bin](<https://fw-download.ubnt.com/data/unifi-drive/f562-UNASPRO8-6.0.20-41042a29-476c-5f0a-94c5-64704a3791c6.bin>) |
 | 2026-11-26 | 6.0.19 | 4993 | [Notes](<https://community.ui.com/releases/r/unaspro/6.0.19>) | [5ca5-UNASPRO8-6.0.19-89f788b0-91ac-5f6b-a0eb-f89ba62286bb.bin](<https://fw-download.ubnt.com/data/unifi-drive/5ca5-UNASPRO8-6.0.19-89f788b0-91ac-5f6b-a0eb-f89ba62286bb.bin>) |
 | 2026-11-13 | 6.0.18 | 4981 | [Notes](<https://community.ui.com/releases/r/unaspro/6.0.18>) | [571c-UNASPRO-6.0.18-28928510-2ecb-4344-b85b-10eb6212b875.bin](<https://fw-download.ubnt.com/data/unifi-drive/571c-UNASPRO-6.0.18-28928510-2ecb-4344-b85b-10eb6212b875.bin>) |
