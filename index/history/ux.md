@@ -1,9 +1,10 @@
 # UX · Express
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ux) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ux) · 2026-12-30
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | 4.0.28 | 5159 | [Notes](<https://community.ui.com/releases/r/ux/4.0.28>) | [ca0e-UX-4.0.28-017b8f46-caf4-5958-93ae-fd24013da12e.bin](<https://fw-download.ubnt.com/data/unifi-dream/ca0e-UX-4.0.28-017b8f46-caf4-5958-93ae-fd24013da12e.bin>) |
 | 2026-12-09 | 4.0.26 | 5062 | [Notes](<https://community.ui.com/releases/r/ux/4.0.26>) | [6524-UX-4.0.26-823e4329-30ce-5ddb-8cc2-99ee73ca4c54.bin](<https://fw-download.ubnt.com/data/unifi-firmware/6524-UX-4.0.26-823e4329-30ce-5ddb-8cc2-99ee73ca4c54.bin>) |
 | 2026-11-06 | 4.0.25 | 4935 | [Notes](<https://community.ui.com/releases/r/ux/4.0.25>) | [f18a-UX-4.0.25-511942d1-8f1e-4c7a-bead-ec10102e736f.bin](<https://fw-download.ubnt.com/data/unifi-dream/f18a-UX-4.0.25-511942d1-8f1e-4c7a-bead-ec10102e736f.bin>) |
 | 2026-10-19 | 4.0.22 | 4884 | [Notes](<https://community.ui.com/releases/r/ux/4.0.22>) | [5b02-UX-4.0.22-bce84a81-d9a8-4fe7-b115-e1c99cd85786.bin](<https://fw-download.ubnt.com/data/unifi-dream/5b02-UX-4.0.22-bce84a81-d9a8-4fe7-b115-e1c99cd85786.bin>) |

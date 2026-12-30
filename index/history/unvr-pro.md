@@ -1,9 +1,10 @@
 # UNVR-Pro · Network Video Recorder Professional
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/unvr-pro) · 2026-12-28
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/unvr-pro) · 2026-12-30
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | 6.1.13 | 5142 | [Notes](<https://community.ui.com/releases/r/unvrpro/6.1.13>) | [13c6-UNVRPRO-6.1.13-c55d6bb3-a48e-52a1-aaca-a4f34b15f1fb.bin](<https://fw-download.ubnt.com/data/unifi-nvr/13c6-UNVRPRO-6.1.13-c55d6bb3-a48e-52a1-aaca-a4f34b15f1fb.bin>) |
 | 2026-12-28 | 6.1.12 | 5112 | [Notes](<https://community.ui.com/releases/r/unvrpro/6.1.12>) | [191c-UNVRPRO-6.1.12-1c87e7cc-0a04-5867-a547-91531bea3342.bin](<https://fw-download.ubnt.com/data/unifi-nvr/191c-UNVRPRO-6.1.12-1c87e7cc-0a04-5867-a547-91531bea3342.bin>) |
 | 2026-12-08 | 6.1.7 | 5053 | [Notes](<https://community.ui.com/releases/r/unvrpro/6.1.7>) | [85d1-UNVRPRO-6.1.7-a4c024a8-499f-5a89-8eac-fff10aa0ee12.bin](<https://fw-download.ubnt.com/data/unifi-nvr/85d1-UNVRPRO-6.1.7-a4c024a8-499f-5a89-8eac-fff10aa0ee12.bin>) |
 | 2026-11-26 | 6.0.19 | 5009 | [Notes](<https://community.ui.com/releases/r/unvrpro/6.0.19>) | [e422-UNVRPRO-6.0.19-872f2915-6335-56b2-9400-f4f00491ec08.bin](<https://fw-download.ubnt.com/data/unifi-nvr/e422-UNVRPRO-6.0.19-872f2915-6335-56b2-9400-f4f00491ec08.bin>) |

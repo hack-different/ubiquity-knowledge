@@ -1,9 +1,10 @@
 # UX7 · Express 7
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ux7) · 2026-12-22
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ux7) · 2026-12-30
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | 5.2.18 | 5158 | [Notes](<https://community.ui.com/releases/r/uxmax/5.2.18>) | [a648-UXMAX-5.2.18-a831741b-adce-5f5b-93db-6b2037b58450.bin](<https://fw-download.ubnt.com/data/unifi-dream/a648-UXMAX-5.2.18-a831741b-adce-5f5b-93db-6b2037b58450.bin>) |
 | 2026-12-01 | 5.2.17 | 5035 | [Notes](<https://community.ui.com/releases/r/uxmax/5.2.17>) | [59f2-UXMAX-5.2.17-12fa8f8e-a4a4-5337-b7e3-62c9b5f4585a.bin](<https://fw-download.ubnt.com/data/unifi-dream/59f2-UXMAX-5.2.17-12fa8f8e-a4a4-5337-b7e3-62c9b5f4585a.bin>) |
 | 2026-11-13 | 5.2.15 | 4984 | [Notes](<https://community.ui.com/releases/r/uxmax/5.2.15>) | [db7e-UXMAX-5.2.15-59da8a2f-e03d-49b4-946a-b84431859512.bin](<https://fw-download.ubnt.com/data/unifi-dream/db7e-UXMAX-5.2.15-59da8a2f-e03d-49b4-946a-b84431859512.bin>) |
 | 2026-09-15 | 5.2.10 | 4849 | [Notes](<https://community.ui.com/releases/r/uxmax/5.2.10>) | [d8ac-UXMAX-5.2.10-31591d5a-1824-4275-86bb-14f4d8cadb1d.bin](<https://fw-download.ubnt.com/data/unifi-dream/d8ac-UXMAX-5.2.10-31591d5a-1824-4275-86bb-14f4d8cadb1d.bin>) |

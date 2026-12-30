@@ -1,9 +1,10 @@
 # UDM-Beast · Dream Machine Beast
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udm-beast) · 2026-12-28
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udm-beast) · 2026-12-30
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | 6.1.13 | 5150 | [Notes](<https://community.ui.com/releases/r/udmea4c/6.1.13>) | [90ee-UDMEA4C-6.1.13-b49e8bd9-5076-5b66-b142-88b3a2ab828a.bin](<https://fw-download.ubnt.com/data/unifi-dream/90ee-UDMEA4C-6.1.13-b49e8bd9-5076-5b66-b142-88b3a2ab828a.bin>) |
 | 2026-12-28 | 6.1.12 | 5120 | [Notes](<https://community.ui.com/releases/r/udmea4c/6.1.12>) | [a2c7-UDMEA4C-6.1.12-0d3fa789-4e6a-5f51-b601-f667747aaab7.bin](<https://fw-download.ubnt.com/data/unifi-dream/a2c7-UDMEA4C-6.1.12-0d3fa789-4e6a-5f51-b601-f667747aaab7.bin>) |
 | 2026-11-26 | 6.0.19 | 5001 | [Notes](<https://community.ui.com/releases/r/udmea4c/6.0.19>) | [29dd-UDMEA4C-6.0.19-3536be6a-a275-5687-9e61-4e3e0bb48a6f.bin](<https://fw-download.ubnt.com/data/unifi-dream/29dd-UDMEA4C-6.0.19-3536be6a-a275-5687-9e61-4e3e0bb48a6f.bin>) |
 | 2026-11-10 | 6.0.17 | 4963 | [Notes](<https://community.ui.com/releases/r/udmea4c/6.0.17>) | [d84c-UDMEA4C-6.0.17-beb96b04-5d0e-47aa-8806-4e11e9f523d8.bin](<https://fw-download.ubnt.com/data/unifi-dream/d84c-UDMEA4C-6.0.17-beb96b04-5d0e-47aa-8806-4e11e9f523d8.bin>) |

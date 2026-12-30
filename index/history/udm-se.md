@@ -1,9 +1,10 @@
 # UDM-SE · Dream Machine Special Edition
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udm-se) · 2026-12-28
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udm-se) · 2026-12-30
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | 6.1.13 | 5152 | [Notes](<https://community.ui.com/releases/r/udmprose/6.1.13>) | [5ceb-UDMPROSE-6.1.13-26690d84-a04a-5595-8ddf-e9e48723ee87.bin](<https://fw-download.ubnt.com/data/unifi-dream/5ceb-UDMPROSE-6.1.13-26690d84-a04a-5595-8ddf-e9e48723ee87.bin>) |
 | 2026-12-28 | 6.1.12 | 5121 | [Notes](<https://community.ui.com/releases/r/udmprose/6.1.12>) | [c1f9-UDMPROSE-6.1.12-929172a0-911a-547e-b4a6-37c6e0f98b12.bin](<https://fw-download.ubnt.com/data/unifi-dream/c1f9-UDMPROSE-6.1.12-929172a0-911a-547e-b4a6-37c6e0f98b12.bin>) |
 | 2026-11-26 | 6.0.19 | 5000 | [Notes](<https://community.ui.com/releases/r/udmprose/6.0.19>) | [767a-UDMPROSE-6.0.19-c94b4aee-8f9b-5140-a7eb-b89fad932ce8.bin](<https://fw-download.ubnt.com/data/unifi-dream/767a-UDMPROSE-6.0.19-c94b4aee-8f9b-5140-a7eb-b89fad932ce8.bin>) |
 | 2026-11-10 | 6.0.17 | 4964 | [Notes](<https://community.ui.com/releases/r/udmprose/6.0.17>) | [db4e-UDMPROSE-6.0.17-52ef1d92-6426-4f18-8746-3518ba64d018.bin](<https://fw-download.ubnt.com/data/unifi-dream/db4e-UDMPROSE-6.0.17-52ef1d92-6426-4f18-8746-3518ba64d018.bin>) |

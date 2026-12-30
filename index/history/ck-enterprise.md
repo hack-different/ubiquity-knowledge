@@ -1,9 +1,10 @@
 # CK-Enterprise · Cloud Key Enterprise
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ck-enterprise) · 2026-12-29
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/ck-enterprise) · 2026-12-30
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | 6.1.13 | 5137 | [Notes](<https://community.ui.com/releases/r/uckent/6.1.13>) | [515e-UCKENT-6.1.13-3ee0cb6b-855d-597e-8873-7a2345cd2cab.bin](<https://fw-download.ubnt.com/data/unifi-cloudkey/515e-UCKENT-6.1.13-3ee0cb6b-855d-597e-8873-7a2345cd2cab.bin>) |
 | 2026-12-28 | 6.1.12 | 5106 | [Notes](<https://community.ui.com/releases/r/uckent/6.1.12>) | [21cc-UCKENT-6.1.12-041df205-9112-5d18-acff-270577039b67.bin](<https://fw-download.ubnt.com/data/unifi-cloudkey/21cc-UCKENT-6.1.12-041df205-9112-5d18-acff-270577039b67.bin>) |
 | 2026-12-08 | 6.1.7 | 5059 | [Notes](<https://community.ui.com/releases/r/uckent/6.1.7>) | [391e-UCKENT-6.1.7-87635135-7387-532e-a178-a6ec78cd9336.bin](<https://fw-download.ubnt.com/data/unifi-cloudkey/391e-UCKENT-6.1.7-87635135-7387-532e-a178-a6ec78cd9336.bin>) |
 | 2026-11-26 | 6.0.19 | 5015 | [Notes](<https://community.ui.com/releases/r/uckent/6.0.19>) | [a440-UCKENT-6.0.19-1bbc2c9a-9e05-5bf8-b9e4-2f9bf8f84c41.bin](<https://fw-download.ubnt.com/data/unifi-cloudkey/a440-UCKENT-6.0.19-1bbc2c9a-9e05-5bf8-b9e4-2f9bf8f84c41.bin>) |

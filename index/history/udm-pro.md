@@ -1,9 +1,10 @@
 # UDM-Pro · Dream Machine Pro
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udm-pro) · 2026-12-28
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udm-pro) · 2026-12-30
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | 6.1.13 | 5153 | [Notes](<https://community.ui.com/releases/r/udmpro/6.1.13>) | [3b06-UDMPRO-6.1.13-69374ddd-d8fe-5b36-9e2d-e8027215f8ef.bin](<https://fw-download.ubnt.com/data/unifi-dream/3b06-UDMPRO-6.1.13-69374ddd-d8fe-5b36-9e2d-e8027215f8ef.bin>) |
 | 2026-12-28 | 6.1.12 | 5123 | [Notes](<https://community.ui.com/releases/r/udmpro/6.1.12>) | [c1d6-UDMPRO-6.1.12-da25143b-e863-503c-b033-e31f4e17c69c.bin](<https://fw-download.ubnt.com/data/unifi-dream/c1d6-UDMPRO-6.1.12-da25143b-e863-503c-b033-e31f4e17c69c.bin>) |
 | 2026-11-26 | 6.0.19 | 4998 | [Notes](<https://community.ui.com/releases/r/udmpro/6.0.19>) | [2c3c-UDMPRO-6.0.19-81f07f7f-25e0-59e1-835a-0092e6a76309.bin](<https://fw-download.ubnt.com/data/unifi-dream/2c3c-UDMPRO-6.0.19-81f07f7f-25e0-59e1-835a-0092e6a76309.bin>) |
 | 2026-11-10 | 6.0.17 | 4966 | [Notes](<https://community.ui.com/releases/r/udmpro/6.0.17>) | [c74a-UDMPRO-6.0.17-e4f9d1bf-1fb4-481b-a0c2-dbde4f720e90.bin](<https://fw-download.ubnt.com/data/unifi-dream/c74a-UDMPRO-6.0.17-e4f9d1bf-1fb4-481b-a0c2-dbde4f720e90.bin>) |

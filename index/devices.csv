@@ -76,7 +76,7 @@ bullet-2-hp,Bullet 2 HP,Bullet 2 HP,airMAX®,,https://ui.com/download/software/b
 bullet-5,Bullet 5,Bullet 5,airMAX®,,https://ui.com/download/software/bullet-5,1,v4.0.4,2015-07-27
 bullet-m,Bullet M,Bullet M,airMAX®,,https://ui.com/download/software/bullet-m,0,,
 bulletac-ip67,BulletAC-IP67,airMAX Bullet AC IP67,airMAX®,,https://ui.com/download/software/bulletac-ip67,22,8.7.25,2026-08-06
-ck-enterprise,CK-Enterprise,Cloud Key Enterprise,UniFi®,,https://ui.com/download/software/ck-enterprise,30,6.1.12,2026-12-28
+ck-enterprise,CK-Enterprise,Cloud Key Enterprise,UniFi®,,https://ui.com/download/software/ck-enterprise,31,6.1.13,2026-12-29
 ckg2-rm,CKG2-RM,Cloud Key Rack Mount,UniFi®,,https://ui.com/download/software/ckg2-rm,0,,
 e7,E7,E7,UniFi®,ACCESS_POINT,https://ui.com/download/software/e7,13,8.8.16,2026-12-08
 e7-audience,E7-Audience,E7 Audience,UniFi®,ACCESS_POINT,https://ui.com/download/software/e7-audience,11,8.8.16,2026-12-08
@@ -92,11 +92,11 @@ ecs-48s,ECS-48S,ECS 48S,UniFi® Switching,SWITCH,https://ui.com/download/softwar
 ecs-48s-poe,ECS-48S-PoE,ECS 48S PoE,UniFi® Switching,SWITCH,https://ui.com/download/software/ecs-48s-poe,1,7.4.119,2026-09-03
 ecs-aggregation,ECS-Aggregation,Enterprise Campus Aggregation,UniFi® Switching,SWITCH,https://ui.com/download/software/ecs-aggregation,7,4.0.4,2026-12-17
 ecs-core,ECS-Core,Enterprise Campus Core,UniFi® Switching,SWITCH,https://ui.com/download/software/ecs-core,3,4.0.4,2026-12-17
-ef-core,EF-Core,Enterprise Firewall Core,UniFi® Routing,CONSOLE,https://ui.com/download/software/ef-core,10,6.1.12,2026-12-28
-efg,EFG,Enterprise Fortress Gateway,UniFi® Routing,CONSOLE,https://ui.com/download/software/efg,22,6.1.12,2026-12-28
-enas,ENAS,ENAS,UniFi®,CONSOLE,https://ui.com/download/software/enas,9,6.1.12,2026-12-28
-envr,ENVR,Enterprise Network Video Recorder,UniFi® Protect,,https://ui.com/download/software/envr,24,6.1.12,2026-12-28
-envr-core,ENVR-Core,Enterprise Network Video Recorder Core,UniFi® Protect,CONSOLE,https://ui.com/download/software/envr-core,13,6.1.12,2026-12-28
+ef-core,EF-Core,Enterprise Firewall Core,UniFi® Routing,CONSOLE,https://ui.com/download/software/ef-core,11,6.1.13,2026-12-29
+efg,EFG,Enterprise Fortress Gateway,UniFi® Routing,CONSOLE,https://ui.com/download/software/efg,23,6.1.13,2026-12-29
+enas,ENAS,ENAS,UniFi®,CONSOLE,https://ui.com/download/software/enas,10,6.1.13,2026-12-29
+envr,ENVR,Enterprise Network Video Recorder,UniFi® Protect,,https://ui.com/download/software/envr,25,6.1.13,2026-12-29
+envr-core,ENVR-Core,Enterprise Network Video Recorder Core,UniFi® Protect,CONSOLE,https://ui.com/download/software/envr-core,14,6.1.13,2026-12-29
 ep24v72w,EP-24V-72W,EdgePower Supply,Accessories,,https://ui.com/download/software/ep24v72w,14,1.14.0,2025-07-30
 ep-54v-150w,EP-54V-150W,EdgePower Supply,Accessories,,https://ui.com/download/software/ep-54v-150w,14,1.14.0,2025-07-30
 ep-54v-72w,EP-54V-72W,EdgePower Supply,Accessories,,https://ui.com/download/software/ep-54v-72w,13,1.14.0,2025-07-30
@@ -357,13 +357,13 @@ uapxg,UAP-XG,XG,UniFi®,ACCESS_POINT,https://ui.com/download/software/uapxg,39,6
 ubb,UBB,Building Bridge,UniFi®,ACCESS_POINT,https://ui.com/download/software/ubb,13,3.3.1,2026-11-23
 ubb-xg,UBB-XG,Building Bridge XG,UniFi®,ACCESS_POINT,https://ui.com/download/software/ubb-xg,10,2.2.1,2026-11-12
 uc-ck,UC-CK,Cloud Key,UniFi®,,https://ui.com/download/software/uc-ck,10,1.1.19,2021-04-06
-ucg-fiber,UCG-Fiber,Cloud Gateway Fiber,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ucg-fiber,19,6.1.12,2026-12-28
+ucg-fiber,UCG-Fiber,Cloud Gateway Fiber,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ucg-fiber,20,6.1.13,2026-12-29
 ucg-industrial,UCG-Industrial,Cloud Gateway Industrial,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ucg-industrial,12,6.1.12,2026-12-28
-ucg-max,UCG-Max,Cloud Gateway Max,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ucg-max,21,6.1.12,2026-12-28
-ucg-ultra,UCG-Ultra,Cloud Gateway Ultra,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ucg-ultra,24,6.1.12,2026-12-28
+ucg-max,UCG-Max,Cloud Gateway Max,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ucg-max,22,6.1.13,2026-12-29
+ucg-ultra,UCG-Ultra,Cloud Gateway Ultra,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ucg-ultra,25,6.1.13,2026-12-29
 uci,UCI,UCI,UniFi®,SWITCH,https://ui.com/download/software/uci,5,1.5.3,2026-11-05
-uck-g2,UCK-G2,Cloud Key Gen2,UniFi®,,https://ui.com/download/software/uck-g2,57,6.1.12,2026-12-28
-uck-g2-plus,UCK-G2-PLUS,Cloud Key G2 Plus,UniFi®,,https://ui.com/download/software/uck-g2-plus,57,6.1.12,2026-12-28
+uck-g2,UCK-G2,Cloud Key Gen2,UniFi®,,https://ui.com/download/software/uck-g2,58,6.1.13,2026-12-29
+uck-g2-plus,UCK-G2-PLUS,Cloud Key G2 Plus,UniFi®,,https://ui.com/download/software/uck-g2-plus,58,6.1.13,2026-12-29
 udb,UDB,Device Bridge,UniFi®,ACCESS_POINT,https://ui.com/download/software/udb,2,6.5.87,2024-12-18
 udb-iot,UDB-IoT,Device Bridge IoT,UniFi®,ACCESS_POINT,https://ui.com/download/software/udb-iot,2,6.7.59,2026-11-27
 udb-pro,UDB-Pro,Device Bridge Pro,UniFi®,ACCESS_POINT,https://ui.com/download/software/udb-pro,9,1.5.3,2026-11-12
@@ -372,15 +372,15 @@ udb-switch,UDB-Switch,Device Bridge Switch,UniFi®,SWITCH,https://ui.com/downloa
 udc-1,UDC-1,10 Gbps Direct Attach Copper Cable,Accessories,,https://ui.com/download/software/udc-1,0,,
 udc-2,UDC-2,10 Gbps Direct Attach Copper Cable,Accessories,,https://ui.com/download/software/udc-2,0,,
 udc-3,UDC-3,10 Gbps Direct Attach Copper Cable,Accessories,,https://ui.com/download/software/udc-3,0,,
-udm,UDM,Dream Machine,UniFi®,CONSOLE,https://ui.com/download/software/udm,46,6.1.12,2026-12-28
-udm-beast,UDM-Beast,Dream Machine Beast,UniFi®,CONSOLE,https://ui.com/download/software/udm-beast,12,6.1.12,2026-12-28
-udm-pro,UDM-Pro,Dream Machine Pro,UniFi®,CONSOLE,https://ui.com/download/software/udm-pro,51,6.1.12,2026-12-28
-udm-pro-max,UDM-Pro-Max,Dream Machine Pro Max,UniFi®,CONSOLE,https://ui.com/download/software/udm-pro-max,22,6.1.12,2026-12-28
-udm-se,UDM-SE,Dream Machine Special Edition,UniFi®,CONSOLE,https://ui.com/download/software/udm-se,36,6.1.12,2026-12-28
-udr,UDR,Dream Router,UniFi®,CONSOLE,https://ui.com/download/software/udr,30,6.1.12,2026-12-28
-udr-5g-max,UDR-5G-Max,Dream Router 5G Max,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/udr-5g-max,11,6.1.12,2026-12-28
-udr7,UDR7,Dream Router 7,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/udr7,19,6.1.12,2026-12-28
-udw,UDW,Dream Wall,UniFi®,CONSOLE,https://ui.com/download/software/udw,26,6.1.12,2026-12-28
+udm,UDM,Dream Machine,UniFi®,CONSOLE,https://ui.com/download/software/udm,47,6.1.13,2026-12-29
+udm-beast,UDM-Beast,Dream Machine Beast,UniFi®,CONSOLE,https://ui.com/download/software/udm-beast,13,6.1.13,2026-12-29
+udm-pro,UDM-Pro,Dream Machine Pro,UniFi®,CONSOLE,https://ui.com/download/software/udm-pro,52,6.1.13,2026-12-29
+udm-pro-max,UDM-Pro-Max,Dream Machine Pro Max,UniFi®,CONSOLE,https://ui.com/download/software/udm-pro-max,23,6.1.13,2026-12-29
+udm-se,UDM-SE,Dream Machine Special Edition,UniFi®,CONSOLE,https://ui.com/download/software/udm-se,37,6.1.13,2026-12-29
+udr,UDR,Dream Router,UniFi®,CONSOLE,https://ui.com/download/software/udr,31,6.1.13,2026-12-29
+udr-5g-max,UDR-5G-Max,Dream Router 5G Max,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/udr-5g-max,12,6.1.13,2026-12-29
+udr7,UDR7,Dream Router 7,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/udr7,20,6.1.13,2026-12-29
+udw,UDW,Dream Wall,UniFi®,CONSOLE,https://ui.com/download/software/udw,27,6.1.13,2026-12-29
 uf-adapter-apc,UF-ADAPTER-APC,UFiber APC Adapter,Accessories,,https://ui.com/download/software/uf-adapter-apc,0,,
 uf-ae,UF-AE,UFiber Active Ethernet,UFiber®,,https://ui.com/download/software/uf-ae,0,,
 uf-gp-b,UF-GP-B+,GPON OLT SFP Modules,Accessories,,https://ui.com/download/software/uf-gp-b,0,,
@@ -416,19 +416,19 @@ uisp-s-plus,UISP-S-Plus,UISP Switch Plus,UISP Switch,SWITCH,https://ui.com/downl
 uisp-s-pro,UISP-S-Pro,UISP Switch Pro,UISP Switch,SWITCH,https://ui.com/download/software/uisp-s-pro,9,1.12.2,2026-12-04
 uk-ultra,UK-Ultra,Swiss Army Knife Ultra,UniFi®,ACCESS_POINT,https://ui.com/download/software/uk-ultra,5,6.8.2,2026-02-10
 uma-d,UMA-D,AP Mesh Dual-Band Antenna,UniFi®,,https://ui.com/download/software/uma-d,0,,
-unas-2,UNAS-2,UNAS-2,UniFi®,CONSOLE,https://ui.com/download/software/unas-2,6,6.1.12,2026-12-28
-unas-4,UNAS-4,UNAS-4,UniFi®,CONSOLE,https://ui.com/download/software/unas-4,14,6.1.12,2026-12-28
-unas-pro,UNAS-Pro,UNAS-Pro,UniFi®,CONSOLE,https://ui.com/download/software/unas-pro,34,6.1.12,2026-12-28
-unas-pro-4,UNAS-Pro-4,UNAS-Pro-4,UniFi®,CONSOLE,https://ui.com/download/software/unas-pro-4,14,6.1.12,2026-12-28
-unas-pro-8,UNAS-Pro-8,UNAS-Pro-8,UniFi®,CONSOLE,https://ui.com/download/software/unas-pro-8,15,6.1.12,2026-12-28
+unas-2,UNAS-2,UNAS-2,UniFi®,CONSOLE,https://ui.com/download/software/unas-2,7,6.1.13,2026-12-29
+unas-4,UNAS-4,UNAS-4,UniFi®,CONSOLE,https://ui.com/download/software/unas-4,15,6.1.13,2026-12-29
+unas-pro,UNAS-Pro,UNAS-Pro,UniFi®,CONSOLE,https://ui.com/download/software/unas-pro,35,6.1.13,2026-12-29
+unas-pro-4,UNAS-Pro-4,UNAS-Pro-4,UniFi®,CONSOLE,https://ui.com/download/software/unas-pro-4,15,6.1.13,2026-12-29
+unas-pro-8,UNAS-Pro-8,UNAS-Pro-8,UniFi®,CONSOLE,https://ui.com/download/software/unas-pro-8,16,6.1.13,2026-12-29
 unifi-os-server,UniFi OS Server,UniFi OS Server,UniFi®,CONSOLE,https://ui.com/download/software/unifi-os-server,0,,
 unifi-ma,UniFi-MA,unifi-ma,UniFi® Protect,,https://ui.com/download/software/unifi-ma,0,,
 universal-arm-bracket,Universal Arm Bracket,Universal Antenna Mount,Accessories,,https://ui.com/download/software/universal-arm-bracket,0,,
-unvr,UNVR,Network Video Recorder,UniFi® Protect,,https://ui.com/download/software/unvr,50,6.1.12,2026-12-28
-unvr-g2,UNVR-G2,Network Video Recorder G2,UniFi® Protect,CONSOLE,https://ui.com/download/software/unvr-g2,12,6.1.12,2026-12-28
-unvr-g2-pro,UNVR-G2-Pro,Network Video Recorder G2 Pro,UniFi® Protect,CONSOLE,https://ui.com/download/software/unvr-g2-pro,12,6.1.12,2026-12-28
-unvr-instant,UNVR-Instant,Network Video Recorder Instant,UniFi® Protect,CONSOLE,https://ui.com/download/software/unvr-instant,18,6.1.12,2026-12-28
-unvr-pro,UNVR-Pro,Network Video Recorder Professional,UniFi® Protect,,https://ui.com/download/software/unvr-pro,47,6.1.12,2026-12-28
+unvr,UNVR,Network Video Recorder,UniFi® Protect,,https://ui.com/download/software/unvr,51,6.1.13,2026-12-29
+unvr-g2,UNVR-G2,Network Video Recorder G2,UniFi® Protect,CONSOLE,https://ui.com/download/software/unvr-g2,13,6.1.13,2026-12-29
+unvr-g2-pro,UNVR-G2-Pro,Network Video Recorder G2 Pro,UniFi® Protect,CONSOLE,https://ui.com/download/software/unvr-g2-pro,13,6.1.13,2026-12-29
+unvr-instant,UNVR-Instant,Network Video Recorder Instant,UniFi® Protect,CONSOLE,https://ui.com/download/software/unvr-instant,19,6.1.13,2026-12-29
+unvr-pro,UNVR-Pro,Network Video Recorder Professional,UniFi® Protect,,https://ui.com/download/software/unvr-pro,48,6.1.13,2026-12-29
 uoc-05,UOC-0.5,10 Gbps OM3 Duplex LC Cable,Accessories,,https://ui.com/download/software/uoc-05,0,,
 uoc-1,UOC-1,10 Gbps OM3 Duplex LC Cable,Accessories,,https://ui.com/download/software/uoc-1,0,,
 uoc-2,UOC-2,10 Gbps OM3 Duplex LC Cable,Accessories,,https://ui.com/download/software/uoc-2,0,,
@@ -528,8 +528,8 @@ uvp-touch,UVP-TOUCH,Phone Touch,UniFi® Talk,,https://ui.com/download/software/u
 uvp-touchmax,UVP-TouchMax,Phone Touch Max,UniFi® Talk,,https://ui.com/download/software/uvp-touchmax,0,,
 uwbxg,UWB-XG,WiFi BaseStation XG,UniFi®,ACCESS_POINT,https://ui.com/download/software/uwbxg,40,6.8.2,2026-02-11
 uwbxgbk,UWB-XG-BK,WiFi BaseStation XG,UniFi®,ACCESS_POINT,https://ui.com/download/software/uwbxgbk,40,6.8.2,2026-02-11
-ux,UX,Express,UniFi®,CONSOLE,https://ui.com/download/software/ux,16,4.0.26,2026-12-09
-ux7,UX7,Express 7,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ux7,16,5.2.17,2026-12-01
+ux,UX,Express,UniFi®,CONSOLE,https://ui.com/download/software/ux,17,4.0.28,2026-12-29
+ux7,UX7,Express 7,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ux7,17,5.2.18,2026-12-29
 uxg-enterprise,UXG-Enterprise,Gateway Enterprise,UniFi® Routing,GATEWAY,https://ui.com/download/software/uxg-enterprise,10,6.0.19,2026-12-01
 uxg-fiber,UXG-Fiber,Gateway Fiber,UniFi® Routing,GATEWAY,https://ui.com/download/software/uxg-fiber,9,6.0.19,2026-12-01
 uxg-lite,UXG-Lite,Gateway Lite,UniFi® Routing,GATEWAY,https://ui.com/download/software/uxg-lite,16,6.0.19,2026-12-01

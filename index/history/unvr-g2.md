@@ -1,9 +1,10 @@
 # UNVR-G2 · Network Video Recorder G2
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/unvr-g2) · 2026-12-29
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/unvr-g2) · 2026-12-30
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | 6.1.13 | 5140 | [Notes](<https://community.ui.com/releases/r/unvrai4/6.1.13>) | [fdbc-UNVRAI8-6.1.13-be06f777-e137-5f0b-87c6-b475babdf518.bin](<https://fw-download.ubnt.com/data/unifi-nvr/fdbc-UNVRAI8-6.1.13-be06f777-e137-5f0b-87c6-b475babdf518.bin>) |
 | 2026-12-28 | 6.1.12 | 5109 | [Notes](<https://community.ui.com/releases/r/unvrai4/6.1.12>) | [a176-UNVRAI8-6.1.12-c84e4aa8-1615-5fc0-ae27-6bd11098ae05.bin](<https://fw-download.ubnt.com/data/unifi-nvr/a176-UNVRAI8-6.1.12-c84e4aa8-1615-5fc0-ae27-6bd11098ae05.bin>) |
 | 2026-12-08 | 6.1.7 | 5056 | [Notes](<https://community.ui.com/releases/r/unvrai4/6.1.7>) | [5934-UNVRAI4-6.1.7-75a27487-6d17-52d2-9c31-dd80c001b8f6.bin](<https://fw-download.ubnt.com/data/unifi-nvr/5934-UNVRAI4-6.1.7-75a27487-6d17-52d2-9c31-dd80c001b8f6.bin>) |
 | 2026-11-26 | 6.0.19 | 5012 | [Notes](<https://community.ui.com/releases/r/unvrai4/6.0.19>) | [dec2-UNVRAI4-6.0.19-48711674-5d4c-5eb3-b064-6fc9da7ae0e8.bin](<https://fw-download.ubnt.com/data/unifi-nvr/dec2-UNVRAI4-6.0.19-48711674-5d4c-5eb3-b064-6fc9da7ae0e8.bin>) |

@@ -1,9 +1,10 @@
 # UDM-Pro-Max · Dream Machine Pro Max
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udm-pro-max) · 2026-12-28
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udm-pro-max) · 2026-12-30
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | 6.1.13 | 5151 | [Notes](<https://community.ui.com/releases/r/udmpromax/6.1.13>) | [9986-UDMPROMAX-6.1.13-420fb025-c288-56c7-8c50-a106296ac553.bin](<https://fw-download.ubnt.com/data/unifi-dream/9986-UDMPROMAX-6.1.13-420fb025-c288-56c7-8c50-a106296ac553.bin>) |
 | 2026-12-28 | 6.1.12 | 5124 | [Notes](<https://community.ui.com/releases/r/udmpromax/6.1.12>) | [e7d8-UDMPROMAX-6.1.12-1b5f29a6-e397-53f7-b61c-c7b713e40212.bin](<https://fw-download.ubnt.com/data/unifi-dream/e7d8-UDMPROMAX-6.1.12-1b5f29a6-e397-53f7-b61c-c7b713e40212.bin>) |
 | 2026-11-26 | 6.0.19 | 4997 | [Notes](<https://community.ui.com/releases/r/udmpromax/6.0.19>) | [bcd6-UDMPROMAX-6.0.19-c00946a0-6701-5506-889a-0811de6a5696.bin](<https://fw-download.ubnt.com/data/unifi-dream/bcd6-UDMPROMAX-6.0.19-c00946a0-6701-5506-889a-0811de6a5696.bin>) |
 | 2026-11-10 | 6.0.17 | 4967 | [Notes](<https://community.ui.com/releases/r/udmpromax/6.0.17>) | [00e4-UDMPROMAX-6.0.17-539f018d-94ab-4795-b971-a3c64e7e3d27.bin](<https://fw-download.ubnt.com/data/unifi-dream/00e4-UDMPROMAX-6.0.17-539f018d-94ab-4795-b971-a3c64e7e3d27.bin>) |

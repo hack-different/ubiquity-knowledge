@@ -1,9 +1,10 @@
 # ENVR-Core · Enterprise Network Video Recorder Core
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/envr-core) · 2026-12-28
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/envr-core) · 2026-12-30
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | 6.1.13 | 5139 | [Notes](<https://community.ui.com/releases/r/envrcore/6.1.13>) | [cd37-ENVRCORE-6.1.13-9505e373-9cb1-5694-a287-df77ddec6362.bin](<https://fw-download.ubnt.com/data/unifi-nvr/cd37-ENVRCORE-6.1.13-9505e373-9cb1-5694-a287-df77ddec6362.bin>) |
 | 2026-12-28 | 6.1.12 | 5108 | [Notes](<https://community.ui.com/releases/r/envrcore/6.1.12>) | [a332-ENVRCORE-6.1.12-fea30921-47c0-56d8-aa17-9819f988e6ae.bin](<https://fw-download.ubnt.com/data/unifi-nvr/a332-ENVRCORE-6.1.12-fea30921-47c0-56d8-aa17-9819f988e6ae.bin>) |
 | 2026-12-08 | 6.1.7 | 5057 | [Notes](<https://community.ui.com/releases/r/envrcore/6.1.7>) | [d634-ENVRCORE-6.1.7-ac0054ae-cff3-57ce-911e-97e5a59a94e9.bin](<https://fw-download.ubnt.com/data/unifi-nvr/d634-ENVRCORE-6.1.7-ac0054ae-cff3-57ce-911e-97e5a59a94e9.bin>) |
 | 2026-11-26 | 6.0.19 | 5013 | [Notes](<https://community.ui.com/releases/r/envrcore/6.0.19>) | [09c0-ENVRCORE-6.0.19-4ccf35d5-32d7-5375-8bd8-59f4ceb69d51.bin](<https://fw-download.ubnt.com/data/unifi-nvr/09c0-ENVRCORE-6.0.19-4ccf35d5-32d7-5375-8bd8-59f4ceb69d51.bin>) |
