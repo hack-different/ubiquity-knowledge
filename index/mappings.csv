@@ -6263,6 +6263,7 @@ uc-ck,2221
 uc-ck,2168
 uc-ck,2141
 uc-ck,2115
+ucg-fiber,5171
 ucg-fiber,5134
 ucg-fiber,5103
 ucg-fiber,5018
@@ -6283,6 +6284,7 @@ ucg-fiber,4060
 ucg-fiber,3994
 ucg-fiber,3948
 ucg-fiber,3917
+ucg-industrial,5131
 ucg-industrial,5100
 ucg-industrial,5021
 ucg-industrial,4943
@@ -6295,6 +6297,7 @@ ucg-industrial,4579
 ucg-industrial,4553
 ucg-industrial,4418
 ucg-industrial,4379
+ucg-max,5170
 ucg-max,5133
 ucg-max,5102
 ucg-max,5019
@@ -6317,6 +6320,7 @@ ucg-max,3947
 ucg-max,3874
 ucg-max,3776
 ucg-max,3706
+ucg-ultra,5169
 ucg-ultra,5132
 ucg-ultra,5101
 ucg-ultra,5020
@@ -6660,6 +6664,7 @@ udm-se,3087
 udm-se,3013
 udm-se,3006
 udm-se,2988
+udr,5166
 udr,5145
 udr,5115
 udr,5006
@@ -6703,6 +6708,7 @@ udr-5g-max,4639
 udr-5g-max,4583
 udr-5g-max,4549
 udr-5g-max,4429
+udr7,5167
 udr7,5144
 udr7,5114
 udr7,5007

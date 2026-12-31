@@ -1,6 +1,6 @@
 # Ubiquiti devices and firmware
 
-Snapshot 2026-12-30 · 549 products · 419 with firmware · 2,772 distinct listings
+Snapshot 2026-12-31 · 549 products · 419 with firmware · 2,778 distinct listings
 
 Select a model for its release history. Models with zero listings link to the vendor page. Dates reflect publication order. Several images may share a date.
 
@@ -241,7 +241,7 @@ Select a model for its release history. Models with zero listings link to the ve
 | [UDM-Pro](<history/udm-pro.md>) | Dream Machine Pro | 52 | 6.1.13 | 2026-12-29 |
 | [UDM-Pro-Max](<history/udm-pro-max.md>) | Dream Machine Pro Max | 23 | 6.1.13 | 2026-12-29 |
 | [UDM-SE](<history/udm-se.md>) | Dream Machine Special Edition | 37 | 6.1.13 | 2026-12-29 |
-| [UDR](<history/udr.md>) | Dream Router | 31 | 6.1.13 | 2026-12-29 |
+| [UDR](<history/udr.md>) | Dream Router | 32 | 6.1.14 | 2026-12-31 |
 | [UDW](<history/udw.md>) | Dream Wall | 27 | 6.1.13 | 2026-12-29 |
 | [UK-Ultra](<history/uk-ultra.md>) | Swiss Army Knife Ultra | 5 | 6.8.2 | 2026-02-10 |
 | [UMA-D](<https://ui.com/download/software/uma-d>) | AP Mesh Dual-Band Antenna | 0 |  |  |
@@ -403,12 +403,12 @@ Select a model for its release history. Models with zero listings link to the ve
 
 | Model | Name | Listings | Most recent | Published |
 | --- | --- | ---: | --- | --- |
-| [UCG-Fiber](<history/ucg-fiber.md>) | Cloud Gateway Fiber | 20 | 6.1.13 | 2026-12-29 |
-| [UCG-Industrial](<history/ucg-industrial.md>) | Cloud Gateway Industrial | 12 | 6.1.12 | 2026-12-28 |
-| [UCG-Max](<history/ucg-max.md>) | Cloud Gateway Max | 22 | 6.1.13 | 2026-12-29 |
-| [UCG-Ultra](<history/ucg-ultra.md>) | Cloud Gateway Ultra | 25 | 6.1.13 | 2026-12-29 |
+| [UCG-Fiber](<history/ucg-fiber.md>) | Cloud Gateway Fiber | 21 | 6.1.14 | 2026-12-31 |
+| [UCG-Industrial](<history/ucg-industrial.md>) | Cloud Gateway Industrial | 13 | 6.1.13 | 2026-12-29 |
+| [UCG-Max](<history/ucg-max.md>) | Cloud Gateway Max | 23 | 6.1.14 | 2026-12-31 |
+| [UCG-Ultra](<history/ucg-ultra.md>) | Cloud Gateway Ultra | 26 | 6.1.14 | 2026-12-31 |
 | [UDR-5G-Max](<history/udr-5g-max.md>) | Dream Router 5G Max | 12 | 6.1.13 | 2026-12-29 |
-| [UDR7](<history/udr7.md>) | Dream Router 7 | 20 | 6.1.13 | 2026-12-29 |
+| [UDR7](<history/udr7.md>) | Dream Router 7 | 21 | 6.1.14 | 2026-12-31 |
 | [UX7](<history/ux7.md>) | Express 7 | 17 | 5.2.18 | 2026-12-29 |
 
 ## UniFi® Talk
