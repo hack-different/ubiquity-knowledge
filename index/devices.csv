@@ -358,7 +358,7 @@ ubb,UBB,Building Bridge,UniFi®,ACCESS_POINT,https://ui.com/download/software/ub
 ubb-xg,UBB-XG,Building Bridge XG,UniFi®,ACCESS_POINT,https://ui.com/download/software/ubb-xg,10,2.2.1,2026-11-12
 uc-ck,UC-CK,Cloud Key,UniFi®,,https://ui.com/download/software/uc-ck,10,1.1.19,2021-04-06
 ucg-fiber,UCG-Fiber,Cloud Gateway Fiber,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ucg-fiber,21,6.1.14,2026-12-31
-ucg-industrial,UCG-Industrial,Cloud Gateway Industrial,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ucg-industrial,13,6.1.13,2026-12-29
+ucg-industrial,UCG-Industrial,Cloud Gateway Industrial,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ucg-industrial,14,6.1.14,2026-12-31
 ucg-max,UCG-Max,Cloud Gateway Max,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ucg-max,23,6.1.14,2026-12-31
 ucg-ultra,UCG-Ultra,Cloud Gateway Ultra,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/ucg-ultra,26,6.1.14,2026-12-31
 uci,UCI,UCI,UniFi®,SWITCH,https://ui.com/download/software/uci,5,1.5.3,2026-11-05
@@ -378,7 +378,7 @@ udm-pro,UDM-Pro,Dream Machine Pro,UniFi®,CONSOLE,https://ui.com/download/softwa
 udm-pro-max,UDM-Pro-Max,Dream Machine Pro Max,UniFi®,CONSOLE,https://ui.com/download/software/udm-pro-max,23,6.1.13,2026-12-29
 udm-se,UDM-SE,Dream Machine Special Edition,UniFi®,CONSOLE,https://ui.com/download/software/udm-se,37,6.1.13,2026-12-29
 udr,UDR,Dream Router,UniFi®,CONSOLE,https://ui.com/download/software/udr,32,6.1.14,2026-12-31
-udr-5g-max,UDR-5G-Max,Dream Router 5G Max,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/udr-5g-max,12,6.1.13,2026-12-29
+udr-5g-max,UDR-5G-Max,Dream Router 5G Max,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/udr-5g-max,13,6.1.14,2026-12-31
 udr7,UDR7,Dream Router 7,UniFi® Switching & Routing,CONSOLE,https://ui.com/download/software/udr7,21,6.1.14,2026-12-31
 udw,UDW,Dream Wall,UniFi®,CONSOLE,https://ui.com/download/software/udw,27,6.1.13,2026-12-29
 uf-adapter-apc,UF-ADAPTER-APC,UFiber APC Adapter,Accessories,,https://ui.com/download/software/uf-adapter-apc,0,,

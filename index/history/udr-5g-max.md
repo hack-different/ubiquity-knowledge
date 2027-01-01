@@ -1,9 +1,10 @@
 # UDR-5G-Max · Dream Router 5G Max
 
-[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udr-5g-max) · 2026-12-30
+[All devices](../README.md) · [Vendor page](https://ui.com/download/software/udr-5g-max) · 2027-01-01
 
 | Published | Version | Release | Notes | File |
 | --- | --- | --- | --- | --- |
+| 2026-12-31 | 6.1.14 | 5168 | [Notes](<https://community.ui.com/releases/r/udr5g/6.1.14>) | [b5d3-UDR5G-6.1.14-ad3166f1-a3a2-5142-8d12-2aec3dfe8f1c.bin](<https://fw-download.ubnt.com/data/unifi-dream/b5d3-UDR5G-6.1.14-ad3166f1-a3a2-5142-8d12-2aec3dfe8f1c.bin>) |
 | 2026-12-29 | 6.1.13 | 5146 | [Notes](<https://community.ui.com/releases/r/udr5g/6.1.13>) | [f49e-UDR5G-6.1.13-2ae1310f-c5b8-5c88-a38e-15a0b881b506.bin](<https://fw-download.ubnt.com/data/unifi-dream/f49e-UDR5G-6.1.13-2ae1310f-c5b8-5c88-a38e-15a0b881b506.bin>) |
 | 2026-12-28 | 6.1.12 | 5116 | [Notes](<https://community.ui.com/releases/r/udr5g/6.1.12>) | [9d26-UDR5G-6.1.12-dff9bd31-f749-588a-acda-d6dc335d1d8f.bin](<https://fw-download.ubnt.com/data/unifi-dream/9d26-UDR5G-6.1.12-dff9bd31-f749-588a-acda-d6dc335d1d8f.bin>) |
 | 2026-11-26 | 6.0.19 | 5005 | [Notes](<https://community.ui.com/releases/r/udr5g/6.0.19>) | [da97-UDR5G-6.0.19-30fc829a-3697-5ba2-94d6-18bc90a13450.bin](<https://fw-download.ubnt.com/data/unifi-dream/da97-UDR5G-6.0.19-30fc829a-3697-5ba2-94d6-18bc90a13450.bin>) |
